@@ -42,6 +42,8 @@
     .sp-list { margin-top: 16px; display: grid; gap: 10px; }
     .sp-pay { display: block; padding: 16px 20px; border-radius: 16px; text-align: center; text-decoration: none; font: 600 1rem 'Be Vietnam Pro', sans-serif; color: var(--text); background: var(--glass); box-shadow: inset 0 0 0 1px var(--glass-border); }
     .sp-pay:hover, .sp-pay:focus-visible { color: var(--cyan); box-shadow: inset 0 0 0 1px var(--cyan); }
+    .sp-acc > a.ok img { animation: sp-ok .45s ease; }
+    @keyframes sp-ok { 40% { transform: scale(.94); box-shadow: 0 0 0 4px rgba(55,240,207,.6); } }
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -134,30 +136,48 @@
     const p = tlv('00', '01') + tlv('01', '11') + tlv('38', acc) + tlv('53', '704') + tlv('58', 'VN') + '6304';
     return p + crc16(p);
   }
-  let qrSvg = '';
+  let qrSvg = '', qrFile = null, qrLast = 0;
   function renderQR() {
     if (qrSvg || typeof window.qrcode !== 'function' || ACC.bank !== 'bidv') return;
     try {
       const q = window.qrcode(0, 'M'); q.addData(vietqr()); q.make();
       qrSvg = q.createSvgTag({ cellSize: 8, margin: 4, scalable: true });
       $('qr').src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(qrSvg);
+      makePNG();
     } catch {}
   }
-  // Tải ảnh: xuất đúng mã đang hiện ra PNG (app ngân hàng quét từ thư viện ảnh không đọc SVG).
-  $('qr-link').addEventListener('click', (e) => {
-    if (!qrSvg) return;
-    e.preventDefault();
+  /* 30/11/2026: dựng sẵn ảnh PNG 720px ngay khi mã hiện (trước đây dựng lúc chạm, tải về trễ, không thấy gì:
+     27/11 một người xem Android chạm mã ~60 lần trong 80 giây). Có PNG thì: ảnh trên trang là PNG (giữ lâu để lưu
+     ảnh được), link tải trỏ thẳng vào PNG, điện thoại mở bảng chia sẻ (Lưu ảnh → app ngân hàng quét từ thư viện ảnh). */
+  function makePNG() {
     const img = new Image();
     img.onload = () => {
       const c = document.createElement('canvas'); c.width = c.height = 720;
       const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 720, 720); g.drawImage(img, 0, 0, 720, 720);
       c.toBlob((b) => {
-        const a = document.createElement('a'); a.href = URL.createObjectURL(b);
-        a.download = 'Bienac-QR-BIDV.png'; document.body.appendChild(a); a.click(); a.remove();
-        setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        if (!b) return;
+        const url = URL.createObjectURL(b);
+        $('qr').src = url; $('qr-link').href = url;
+        try { qrFile = new File([b], 'Bienac-QR-BIDV.png', { type: 'image/png' }); } catch {}
       }, 'image/png');
     };
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(qrSvg);
+  }
+  $('qr-link').addEventListener('click', (e) => {
+    const a = $('qr-link'), now = Date.now();
+    a.classList.remove('ok'); void a.offsetWidth; a.classList.add('ok');
+    if (now - qrLast < 2500) { e.preventDefault(); return; } // chạm lặp: không tải thêm bản nữa
+    qrLast = now;
+    const touch = matchMedia('(pointer: coarse)').matches;
+    if (touch && qrFile && navigator.canShare && navigator.canShare({ files: [qrFile] })) {
+      e.preventDefault();
+      navigator.share({ files: [qrFile] }).catch((err) => {
+        if (err && err.name === 'AbortError') return; // người xem tự đóng bảng chia sẻ
+        const d = document.createElement('a'); d.href = a.href; d.download = 'Bienac-QR-BIDV.png';
+        document.body.appendChild(d); d.click(); d.remove();
+      });
+    }
+    // Còn lại: để link tải mặc định (href là PNG, có thuộc tính download).
   });
 
   /* Đếm lượt chạm (MoMo, PayPal, Hội viên, sao chép, tải QR): /support/tap/<tên> */
