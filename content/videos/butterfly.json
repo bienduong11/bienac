@@ -4,7 +4,7 @@
   "title": "Hiệu Ứng Cánh Bướm",
   "description": "Hiệu ứng cánh bướm khiến tương lai khó đoán",
   "date": "2025-05-31",
-  "summary": "Hiệu ứng cánh bướm khiến tương lai khó đoán",
+  "summary": "Laplace từng hình dung một trí tuệ biết hết vị trí và vận tốc của mọi thứ thì sẽ đoán được cả tương lai. Video đi từ hình dung ấy qua hệ động lực, không gian pha của con lắc, rồi tới bài toán ba vật thể mà từ thời Newton không ai giải được bằng một công thức.\n\nRồi Edward Lorenz chạy lại mô hình thời tiết với số liệu chỉ bị làm tròn ở chữ số thứ tư và nhận về một kết quả khác hẳn. Từ đó ra hệ Lorenz, bộ hút lạ, phân dạng như tập Mandelbrot hay bông tuyết Koch, cái tên \"hiệu ứng cánh bướm\", và chân trời dự đoán: vì sao dự báo thời tiết quá một tuần chẳng khác gì đoán. Phần kết nói về cách sống khi tương lai không đoán trước được.",
   "chapters": [
     {
       "time": "0:00",
