@@ -1,4 +1,7 @@
-import { ANIMATIONS } from './animations.js';
+// Hoạt hoạ (~200 KB) chỉ tải khi cần: lúc mở sự kiện đầu tiên, hoặc khi trình duyệt rảnh.
+let animsP = null;
+const loadAnims = () => animsP || (animsP = import('./animations.js').then(m => m.ANIMATIONS));
+let openId = 0;
 import { formatYear } from './timeline.js';
 
 let rafId = null;
@@ -10,7 +13,8 @@ function stopAnimation() {
   }
 }
 
-export function openModal(ev) {
+export async function openModal(ev) {
+  const id = ++openId;
   const overlay = document.getElementById('modal-overlay');
   document.getElementById('modal-year').textContent = formatYear(ev.year);
   document.getElementById('modal-title').textContent = ev.title;
@@ -27,6 +31,10 @@ export function openModal(ev) {
   canvas.height = Math.round(cssH * dpr);
 
   const ctx = canvas.getContext('2d');
+  stopAnimation();
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const ANIMATIONS = await loadAnims();
+  if (id !== openId || overlay.classList.contains('hidden')) return;
   const anim = ANIMATIONS[ev.anim] || ANIMATIONS.fallback;
   const t0 = performance.now();
 
@@ -48,6 +56,7 @@ export function closeModal() {
 }
 
 export function initModal() {
+  (window.requestIdleCallback || ((f) => setTimeout(f, 3000)))(() => loadAnims());
   const overlay = document.getElementById('modal-overlay');
   document.getElementById('modal-close').addEventListener('click', closeModal);
   overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });

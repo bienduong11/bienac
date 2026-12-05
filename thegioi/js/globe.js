@@ -94,7 +94,8 @@ export async function createGlobe(container, events) {
   camera.position.set(0, 60, 320);
 
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  // Màn hình nhỏ: 1,5x là đủ nét, đỡ nặng GPU điện thoại.
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, window.innerWidth < 768 ? 1.5 : 2));
   renderer.setSize(container.clientWidth, container.clientHeight);
   container.appendChild(renderer.domElement);
 
@@ -107,29 +108,30 @@ export async function createGlobe(container, events) {
   scene.add(createAtmosphere());
 
   const loader = new THREE.TextureLoader();
-  const [dayMap, nightMap, bumpMap] = await Promise.all([
-    loader.loadAsync('assets/earth-day.webp'),
-    loader.loadAsync('assets/earth-night.webp'),
-    loader.loadAsync('assets/earth-topology.webp')
-  ]);
+  // Chỉ chờ ảnh ban ngày; ảnh đèn đêm và địa hình nạp sau khi địa cầu đã hiện.
+  const dayMap = await loader.loadAsync('assets/earth-day.webp');
   dayMap.colorSpace = THREE.SRGBColorSpace;
-  nightMap.colorSpace = THREE.SRGBColorSpace;
   dayMap.anisotropy = renderer.capabilities.getMaxAnisotropy();
 
   const earth = new THREE.Mesh(
     new THREE.SphereGeometry(GLOBE_RADIUS, 96, 96),
     new THREE.MeshPhongMaterial({
       map: dayMap,
-      bumpMap,
       bumpScale: 1.4,
-      emissiveMap: nightMap,
       emissive: new THREE.Color(0xffddaa),
-      emissiveIntensity: 0.28,
+      emissiveIntensity: 0,
       specular: new THREE.Color(0x1f2a3a),
       shininess: 9
     })
   );
   scene.add(earth);
+  Promise.all([loader.loadAsync('assets/earth-night.webp'), loader.loadAsync('assets/earth-topology.webp')]).then(([nightMap, bumpMap]) => {
+    nightMap.colorSpace = THREE.SRGBColorSpace;
+    earth.material.emissiveMap = nightMap;
+    earth.material.bumpMap = bumpMap;
+    earth.material.emissiveIntensity = 0.28;
+    earth.material.needsUpdate = true;
+  }).catch(() => {});
 
   // ----- Marker sự kiện -----
   const markerTexture = createMarkerTexture();
