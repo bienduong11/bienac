@@ -33,6 +33,8 @@ chạy trên **Cloudflare Pages** kèm vài Pages Functions và một cơ sở d
 | `js/` | `effects.js` (WebGL), `nen-logo.js` (mưa nhị phân), `nen-ung-dung.js` (nền ứng dụng), `nhac-nen.js` (nhạc ambient), `tim-kiem.js` |
 | `css/` | `style.css` → `theme.css` → `ung-dung.css` |
 
+- **Link sản phẩm `/go/<tên>` (5/12/2026):** chuyển 302 sang link Shopee affiliate, đếm lượt (kind `shop`). Danh sách ở `lib/shop-links.js`, dùng trong bình luận YouTube. Tên đã đăng thì không đổi, chỉ sửa link đích.
+
 ## Tự động hóa (GitHub Actions)
 
 | Workflow | Việc |
