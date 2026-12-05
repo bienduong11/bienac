@@ -181,6 +181,14 @@ function related(p, posts) {
   }
   return out.slice(0, 4);
 }
+// Ứng dụng tương tác liên quan tới từng video (slug video → slug ứng dụng). Hiện thành khối "Thử tận tay".
+const APP_NAMES = {"gas": "Hộp khí", "galton": "Bàn Galton", "su-song": "Trò chơi sự sống", "hai-khe": "Thí nghiệm hai khe", "ripple": "Bể sóng", "pho-anh-sang": "Phổ điện từ", "elements": "Bảng tuần hoàn", "phong-xa": "Phân rã phóng xạ", "orbits": "Quỹ đạo", "he-mat-troi": "Hệ Mặt Trời thu nhỏ", "thegioi": "Hành trình nhân loại", "dong-thoi-gian": "Dòng thời gian Đông Tây", "lich-vu-tru": "Lịch vũ trụ", "ngon-lua": "Ngọn lửa màu", "dan-chim": "Đàn chim", "turing": "Vân Turing", "canh-buom": "Hiệu ứng cánh bướm", "con-lac": "Con lắc kép", "mandelbrot": "Tập Mandelbrot", "tron-mau": "Trộn ánh sáng", "thang-vu-tru": "Thang vũ trụ", "light-speed": "Chờ ánh sáng"};
+const VIDEO_APPS = {"entropy": ["gas", "galton", "su-song"], "reality": ["hai-khe", "ripple", "pho-anh-sang"], "particles": ["elements", "phong-xa", "thang-vu-tru"], "forces": ["orbits", "he-mat-troi", "light-speed"], "humans": ["thegioi", "lich-vu-tru", "dong-thoi-gian"], "silk": ["dong-thoi-gian", "thegioi"], "elements": ["elements", "ngon-lua"], "atomic-bomb": ["phong-xa", "elements"], "atomic-power": ["phong-xa"], "emergence": ["dan-chim", "su-song", "turing"], "butterfly": ["canh-buom", "con-lac", "mandelbrot"], "color": ["tron-mau", "pho-anh-sang"], "blue-led": ["tron-mau", "pho-anh-sang"], "borax-flame": ["ngon-lua", "elements"], "haber": ["elements"], "lead": ["elements"], "borax": ["elements"]};
+function appsHtml(slug) {
+  const list = VIDEO_APPS[slug];
+  if (!list) return '';
+  return `<section class="post-apps"><h2>Thử tận tay</h2><div class="post-apps-list">${list.map((a) => `<a href="/${a === 'elements' ? 'elements' : a + '/'}">${esc(APP_NAMES[a])}</a>`).join('')}</div></section>`;
+}
 function relatedHtml(list) {
   if (!list.length) return '';
   return `<section class="post-related"><h2>Video liên quan</h2><ul>${list
@@ -470,6 +478,7 @@ async function main() {
       ${p.bodyText ? `<div class="post-body">${p.html}</div>` : ''}
       ${p.nguonHtml ? `<section class="post-refs" id="references"><h2>Tài liệu tham khảo</h2>${p.nguonHtml}</section>` : ''}
       ${p.hinhAnhHtml ? `<section class="post-credits post-refs" id="footage"><h2>Hình ảnh, video, âm thanh</h2>${p.hinhAnhHtml}</section>` : ''}
+      ${appsHtml(p.slug)}
       ${relatedHtml(related(p, posts))}
       ${exploreHtml(p)}
       <section class="post-comments">

@@ -57,6 +57,11 @@ await Promise.all(Array.from({ length: 12 }, async () => {
     if (s === 404 || s === 410 || s === 0) dead.push([s, u]);
   }
 }));
+// Link "không kết nối được" hay là lỗi mạng nhất thời (đã báo nhầm 2/12/2026): chờ 90 giây rồi thử lại từng link một.
+if (dead.some(([s]) => s === 0)) {
+  await new Promise((r) => setTimeout(r, 90000));
+  for (let i = dead.length - 1; i >= 0; i--) if (dead[i][0] === 0) { const s = await status(dead[i][1]); if (s !== 0 && s !== 404 && s !== 410) dead.splice(i, 1); else dead[i][0] = s; }
+}
 
 const stamp = new Date().toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
 if (dead.length) {
