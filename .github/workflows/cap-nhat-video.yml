@@ -23,14 +23,17 @@ jobs:
       - name: Lấy video mới từ YouTube
         run: node scripts/fetch-videos.mjs
 
+      - name: Video nào đang chỉ dành cho hội viên
+        run: node scripts/fetch-members.mjs || true
+
       - name: Lưu nếu có thay đổi
         run: |
           git config user.name "bienac-bot"
           git config user.email "bienac-bot@users.noreply.github.com"
-          git add data/videos.json data/tat-ca-video.json
+          git add data/videos.json data/tat-ca-video.json data/members.json
           if git diff --cached --quiet; then
             echo "Không có video mới."
           else
-            git commit -m "Cập nhật danh sách video"
+            git commit -m "Cập nhật danh sách video / video hội viên"
             git push
           fi

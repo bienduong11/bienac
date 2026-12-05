@@ -161,6 +161,8 @@ const CHAPTER_JS = `
 
 let CFG = {};
 let MANG = { video: {} };
+let MEMBERS = {};   // slug → gói hội viên YouTube (data/members.json, CI cập nhật 6 tiếng/lần)
+const JOIN = 'https://www.youtube.com/@bienac/join';
 const TITLES = {};   // id video → tiêu đề (data/tat-ca-video.json)
 const DOVUI = {};    // id video → số câu Đố vui trỏ tới video đó
 
@@ -347,6 +349,7 @@ async function readJsonVideos() {
 async function main() {
   try { CFG = JSON.parse(await readFile(path.join(ROOT, 'data', 'config.json'), 'utf8')); } catch {}
   try { MANG = JSON.parse(await readFile(path.join(ROOT, 'data', 'mang-tri-thuc.json'), 'utf8')); } catch {}
+  try { MEMBERS = JSON.parse(await readFile(path.join(ROOT, 'data', 'members.json'), 'utf8')); } catch {}
   try { for (const v of JSON.parse(await readFile(path.join(ROOT, 'data', 'tat-ca-video.json'), 'utf8'))) TITLES[v.id] = v.title; } catch {}
   try {
     const dv = await readFile(path.join(ROOT, 'do-vui', 'index.html'), 'utf8');
@@ -422,6 +425,7 @@ async function main() {
       hinhAnh: foot.length ? '' : md ? md.hinhAnh : '',
       hinhAnhHtml: foot.length ? groupedHtml(foot, 'ul') : md ? md.hinhAnhHtml : '',
       footageList: foot,
+      members: MEMBERS[d.slug] || '',
     });
   }
   // Slug mới trùng link cũ của một bài .md khác video: bỏ trang mới (không để link cũ bị đè).
@@ -444,7 +448,12 @@ async function main() {
     const url = SITE + p.url;
     const thumb = p.video ? `https://i.ytimg.com/vi/${p.video}/hqdefault.jpg` : '';
     // Khung YouTube nặng ~1 MB: chỉ tải khi người xem bấm phát (hoặc bấm một chương).
-    const player = p.video
+    const watch = `https://www.youtube.com/watch?v=${esc(p.video)}`;
+    // Video hội viên: khung nhúng không phát được với người chưa tham gia, nên mở thẳng trên YouTube.
+    const player = p.video && p.members
+      ? `<div class="post-player post-player-members"><a class="post-play" href="${watch}" target="_blank" rel="noopener" aria-label="Xem ${esc(p.title)} trên YouTube (video hội viên)"><img src="https://i.ytimg.com/vi/${esc(p.video)}/hqdefault.jpg" alt="" width="480" height="360" fetchpriority="high" /><span class="post-play-ico" aria-hidden="true"></span><span class="post-lock">Hội viên ${esc(p.members)}</span></a></div>
+      <aside class="post-members"><p class="post-fix-k">Video hội viên</p><p>Video này hiện chỉ xem được khi là hội viên kênh${/^[A-Z]/.test(p.members) ? `, gói <b>${esc(p.members)}</b> trở lên` : ''}. Tóm tắt, tài liệu và tư liệu trên trang này vẫn mở cho mọi người.</p><p class="post-members-btns"><a class="btn btn-primary" href="${JOIN}" target="_blank" rel="noopener">Tham gia hội viên</a> <a class="btn btn-ghost" href="${watch}" target="_blank" rel="noopener">Đã là hội viên: xem trên YouTube</a></p></aside>`
+      : p.video
       ? `<div class="post-player" id="player-box" data-id="${esc(p.video)}" data-title="${esc(p.title)}"><button class="post-play" type="button" aria-label="Phát video ${esc(p.title)}"><img src="https://i.ytimg.com/vi/${esc(p.video)}/hqdefault.jpg" alt="" width="480" height="360" fetchpriority="high" /><span class="post-play-ico" aria-hidden="true"></span></button></div>`
       : '';
     const jsonld = JSON.stringify({
@@ -453,14 +462,14 @@ async function main() {
       [p.kind === 'video' ? 'name' : 'headline']: p.title,
       description: p.description,
       ...(p.kind === 'video'
-        ? { thumbnailUrl: thumb, embedUrl: `https://www.youtube.com/embed/${p.video}`, uploadDate: p.date || undefined, contentUrl: `https://www.youtube.com/watch?v=${p.video}` }
+        ? { thumbnailUrl: thumb, embedUrl: `https://www.youtube.com/embed/${p.video}`, uploadDate: p.date || undefined, contentUrl: `https://www.youtube.com/watch?v=${p.video}`, ...(p.members ? { isAccessibleForFree: false } : {}) }
         : { datePublished: p.date, image: thumb || undefined }),
       inLanguage: 'vi',
       author: { '@type': 'Person', name: 'Dương Văn Biên' },
       publisher: { '@type': 'Organization', name: 'Bienac', url: SITE },
       mainEntityOfPage: url,
     });
-    const meta = [p.date && fmtDate(p.date), p.minutes && p.bodyText ? `${p.minutes} phút đọc` : '', ...p.tags.map(esc)].filter(Boolean).join(' · ');
+    const meta = [p.date && fmtDate(p.date), p.members && 'Hội viên', p.minutes && p.bodyText ? `${p.minutes} phút đọc` : '', ...p.tags.map(esc)].filter(Boolean).join(' · ');
     const jumps = [p.nguonHtml && '<a href="#references">Tài liệu tham khảo</a>', p.hinhAnhHtml && '<a href="#footage">Tư liệu</a>'].filter(Boolean).join(' · ');
     const body = `
     <article class="post">
@@ -491,7 +500,7 @@ async function main() {
         <a class="btn btn-primary" href="https://www.youtube.com/@bienac?sub_confirmation=1" target="_blank" rel="noopener">Đăng ký kênh</a>
       </footer>
     </article>
-    <script type="application/ld+json">${jsonld}</script>${p.video ? CHAPTER_JS : ''}`;
+    <script type="application/ld+json">${jsonld}</script>${p.video && !p.members ? CHAPTER_JS : ''}`;
     const dir = p.kind === 'video' ? path.join(VIDEO_OUT, p.slug) : path.join(OUT, p.slug);
     await mkdir(dir, { recursive: true });
     await writeFile(path.join(dir, 'mo-ta.txt'), youtubeDescription(p));
@@ -505,7 +514,7 @@ async function main() {
         <li><a class="post-item" href="${p.url}">
           ${p.video ? `<img class="post-item-thumb" src="https://i.ytimg.com/vi/${p.video}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />` : ''}
           <div class="post-item-text">
-            ${p.date ? `<p class="post-meta">${fmtDate(p.date)}</p>` : ''}
+            ${p.date || p.members ? `<p class="post-meta">${[p.date && fmtDate(p.date), p.members && '<span class="post-tag-members">Hội viên</span>'].filter(Boolean).join(' · ')}</p>` : ''}
             <h2>${esc(p.title)}</h2>
             ${p.description ? `<p>${esc(p.description)}</p>` : ''}
           </div>
@@ -587,7 +596,7 @@ async function main() {
   await writeFile(path.join(ROOT, '_redirects'), [...new Set(redirects)].join('\n') + '\n');
 
   // 7. Dữ liệu cho ô tìm kiếm, Mạng tri thức
-  await writeFile(path.join(OUT, 'muc-luc.json'), JSON.stringify(posts.map((p) => ({ slug: p.slug, url: p.url, title: p.title, description: p.description, video: p.video }))));
+  await writeFile(path.join(OUT, 'muc-luc.json'), JSON.stringify(posts.map((p) => ({ slug: p.slug, url: p.url, title: p.title, description: p.description, video: p.video, ...(p.members ? { members: p.members } : {}) }))));
   await writeFile(path.join(OUT, 'ho-so.json'), JSON.stringify(Object.fromEntries(posts.filter((p) => p.video).map((p) => [p.video, p.url]))));
 
   // 8. Sitemap

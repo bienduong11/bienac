@@ -86,7 +86,10 @@ for (const [name, to] of Object.entries(LINKS)) {
 // 3. Trang từng video (mọi file content/videos/*.json) và link cũ /v/<tên Việt>
 let slugs = [];
 try { slugs = (await readdir(path.join(ROOT, 'content', 'videos'))).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => f.slice(0, -5)); } catch {}
-for (const s of slugs) await hit(`/v/${s}/`, { expect: ok200, contains: ['id="player-box"'] });
+let members = {};
+try { members = JSON.parse(await readFile(path.join(ROOT, 'data', 'members.json'), 'utf8')); } catch {}
+// Video hội viên: không nhúng khung YouTube, thay bằng hộp "Video hội viên" + nút tham gia.
+for (const s of slugs) await hit(`/v/${s}/`, { expect: ok200, contains: members[s] ? ['class="post-members"', '@bienac/join'] : ['id="player-box"'] });
 for (const f of (await readdir(path.join(ROOT, 'posts'))).filter((f) => f.endsWith('.md') && !f.startsWith('_'))) {
   const raw = await readFile(path.join(ROOT, 'posts', f), 'utf8');
   if (/^draft:\s*true/m.test(raw)) continue;
