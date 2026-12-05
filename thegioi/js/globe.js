@@ -109,7 +109,9 @@ export async function createGlobe(container, events) {
 
   const loader = new THREE.TextureLoader();
   // Chỉ chờ ảnh ban ngày; ảnh đèn đêm và địa hình nạp sau khi địa cầu đã hiện.
-  const dayMap = await loader.loadAsync('assets/earth-day.webp');
+  // Màn nhỏ dùng ảnh 2048 px (~180 KB thay vì ~715 KB): quả cầu trên điện thoại không cần nét hơn.
+  const SZ = window.innerWidth < 1024 ? '-2k' : '';
+  const dayMap = await loader.loadAsync(`assets/earth-day${SZ}.webp`);
   dayMap.colorSpace = THREE.SRGBColorSpace;
   dayMap.anisotropy = renderer.capabilities.getMaxAnisotropy();
 
@@ -125,7 +127,7 @@ export async function createGlobe(container, events) {
     })
   );
   scene.add(earth);
-  Promise.all([loader.loadAsync('assets/earth-night.webp'), loader.loadAsync('assets/earth-topology.webp')]).then(([nightMap, bumpMap]) => {
+  Promise.all([loader.loadAsync(`assets/earth-night${SZ}.webp`), loader.loadAsync('assets/earth-topology.webp')]).then(([nightMap, bumpMap]) => {
     nightMap.colorSpace = THREE.SRGBColorSpace;
     earth.material.emissiveMap = nightMap;
     earth.material.bumpMap = bumpMap;
