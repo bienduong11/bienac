@@ -12,15 +12,23 @@
   },
   {
    "time": "2:45",
-   "title": "Ánh sáng đóng hộp"
+   "title": "Entropy"
+  },
+  {
+   "time": "6:36",
+   "title": "Quang hợp"
+  },
+  {
+   "time": "9:48",
+   "title": "Đóng gói năng lượng"
   },
   {
    "time": "15:29",
-   "title": "Hạt đường có gì"
+   "title": "Đường là gì?"
   },
   {
    "time": "24:12",
-   "title": "Xăng của cơ thể"
+   "title": "Nhiên liệu cơ thể"
   },
   {
    "time": "31:43",
@@ -28,23 +36,23 @@
   },
   {
    "time": "37:17",
-   "title": "Chìa khoá hòn đảo"
+   "title": "Tiểu đường"
   },
   {
    "time": "44:10",
-   "title": "Cây sậy đến hạt sỏi"
+   "title": "Lịch sử đường"
   },
   {
    "time": "50:16",
-   "title": "Khi đường là vàng"
+   "title": "Quý như vàng"
   },
   {
    "time": "57:31",
-   "title": "Lợi và Hại"
+   "title": "Sức khoẻ"
   },
   {
    "time": "1:14:33",
-   "title": "Từ hũ rượu đến bình xăng"
+   "title": "Rượu và xăng"
   },
   {
    "time": "1:22:39",
@@ -58,72 +66,72 @@
    "url": "https://en.wikipedia.org/wiki/Sugar"
   },
   {
-   "group": "Ánh sáng đóng hộp",
+   "group": "Entropy",
    "text": "E. Schrödinger, What Is Life?, Cambridge University Press (1944)",
    "url": "https://en.wikipedia.org/wiki/What_Is_Life%3F"
   },
   {
-   "group": "Ánh sáng đóng hộp",
+   "group": "Entropy",
    "text": "C. B. Field et al., Primary production of the biosphere: integrating terrestrial and oceanic components, Science (1998)",
    "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102933"
   },
   {
-   "group": "Ánh sáng đóng hộp",
+   "group": "Entropy",
    "text": "Govindjee, Lighting the path: a tribute to Robert Emerson (1903–1959), Proceedings of the 12th International Congress on Photosynthesis (2001)",
    "url": "https://www.life.illinois.edu/govindjee/2001_Govindjee_Lighting_the_Path.pdf"
   },
   {
-   "group": "Ánh sáng đóng hộp",
+   "group": "Entropy",
    "text": "Wikipedia, Sun",
    "url": "https://en.wikipedia.org/wiki/Sun"
   },
   {
-   "group": "Ánh sáng đóng hộp",
+   "group": "Entropy",
    "text": "Wikipedia, Photosynthetic efficiency",
    "url": "https://en.wikipedia.org/wiki/Photosynthetic_efficiency"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "ScienceDaily, Sugar doesn't melt – it decomposes, scientists demonstrate, ScienceDaily (2011)",
    "url": "https://sciencedaily.com/releases/2011/07/110725123549.htm"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "Express & Star, Wolverhampton sugar doctor hits sweet spot, Express & Star (2015)",
    "url": "https://www.expressandstar.com/news/2015/03/23/wolverhampton-sugar-doctor-hits-sweet-spot"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "D. Geiger, Plant glucose transporter structure and function, Pflügers Archiv – European Journal of Physiology (2020)",
    "url": "https://opus.bibliothek.uni-wuerzburg.de/files/28064/s00424-020-02449-3.pdf"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "J. McMurry, Organic Chemistry – Chemistry Matters: Sweetness, OpenStax (2023)",
    "url": "https://openstax.org/books/organic-chemistry/pages/25-chemistry-matters-sweetness"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "EBSCO, Marggraf Extracts Sugar from Beets, EBSCO Research Starters",
    "url": "https://www.ebsco.com/research-starters/history/marggraf-extracts-sugar-beets"
   },
   {
-   "group": "Hạt đường có gì",
+   "group": "Đường là gì?",
    "text": "Wikipedia, Sucrose",
    "url": "https://en.wikipedia.org/wiki/Sucrose"
   },
   {
-   "group": "Xăng của cơ thể",
+   "group": "Nhiên liệu cơ thể",
    "text": "D. B. Sachar & N. Hirschhorn, The frog skin that saved fifty million lives – from the bench-side to world-wide, Gastroenterology and Hepatology from Bed to Bench (2019)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6441477"
   },
   {
-   "group": "Xăng của cơ thể",
+   "group": "Nhiên liệu cơ thể",
    "text": "BioNumbers, BNID 106245 – Glucose in human blood, Harvard Medical School",
    "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106245"
   },
   {
-   "group": "Xăng của cơ thể",
+   "group": "Nhiên liệu cơ thể",
    "text": "Wikipedia, TAS1R2",
    "url": "https://en.wikipedia.org/wiki/TAS1R2"
   },
@@ -143,162 +151,162 @@
    "url": "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_(Boundless)/05%3A_Microbial_Metabolism/5.04%3A_Glycolysis/5.4C%3A_ATP_Yield"
   },
   {
-   "group": "Chìa khoá hòn đảo",
+   "group": "Tiểu đường",
    "text": "Wikipedia, Pancreatic islet",
    "url": "https://en.wikipedia.org/wiki/Pancreatic_islet"
   },
   {
-   "group": "Chìa khoá hòn đảo",
+   "group": "Tiểu đường",
    "text": "Wikipedia, Insulin",
    "url": "https://en.wikipedia.org/wiki/Insulin"
   },
   {
-   "group": "Chìa khoá hòn đảo",
+   "group": "Tiểu đường",
    "text": "Wikipedia, Glycogen",
    "url": "https://en.wikipedia.org/wiki/Glycogen"
   },
   {
-   "group": "Cây sậy đến hạt sỏi",
+   "group": "Lịch sử đường",
    "text": "S. Mazumdar, Sugar and Society in China: Peasants, Technology, and the World Market, Harvard University Press (1998)",
    "url": "https://history.duke.edu/books/sugar-and-society-china-peasants-technology-and-world-market"
   },
   {
-   "group": "Cây sậy đến hạt sỏi",
+   "group": "Lịch sử đường",
    "text": "Online Etymology Dictionary, sugar",
    "url": "https://www.etymonline.com/word/sugar"
   },
   {
-   "group": "Cây sậy đến hạt sỏi",
+   "group": "Lịch sử đường",
    "text": "Dong Chinese, 糖",
    "url": "https://dong-chinese.com/wiki/糖"
   },
   {
-   "group": "Cây sậy đến hạt sỏi",
+   "group": "Lịch sử đường",
    "text": "Wikipedia, History of sugar",
    "url": "https://en.wikipedia.org/wiki/History_of_sugar"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "E. Williams, Capitalism and Slavery, University of North Carolina Press (1944)",
    "url": "https://en.wikipedia.org/wiki/Capitalism_and_Slavery"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "S. W. Mintz, Sweetness and Power: The Place of Sugar in Modern History, Viking (1985)",
    "url": "https://en.wikipedia.org/wiki/Sweetness_and_Power"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "J. Munro, Prices of Spices in Antwerp, London, and Oxford in 1438–39, University of Toronto (2011)",
    "url": "https://www.economics.utoronto.ca/munro5/SpicePrices15thCentToronto2.pdf"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "USDA Foreign Agricultural Service, Sugar: World Markets and Trade (2024)",
    "url": "https://www.fas.usda.gov/sites/default/files/2024-05/sugar.pdf"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "Historic UK, Tudor Health – Dentistry",
    "url": "https://historic-uk.com/CultureUK/Tudor-Health-Dentistry"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "SlaveVoyages, Introductory Maps to the Transatlantic Slave Trade, Emory University",
    "url": "https://legacy.slavevoyages.org/blog/all-intro-maps"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "BnF, The 1802 Expedition to Saint-Domingue (Haiti) and the Louisiana Purchase, Patrimoines Partagés – France Amériques",
    "url": "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "Fondation Napoléon, La bataille du sucre, napoleon.org",
    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-bataille-du-sucre/"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "The National WWII Museum, Rationing during WWII",
    "url": "https://www.nationalww2museum.org/war/articles/rationing-during-wwii"
   },
   {
-   "group": "Khi đường là vàng",
+   "group": "Quý như vàng",
    "text": "Wikipedia, Rationing in the United Kingdom",
    "url": "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "J. Yudkin, Pure, White and Deadly, Davis-Poynter (1972)",
    "url": "https://en.wikipedia.org/wiki/Pure,_White_and_Deadly"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "V. M. Monnier & A. Cerami, Nonenzymatic browning in vivo: possible process for aging of long-lived proteins, Science (1981)",
    "url": "https://doi.org/10.1126/science.6779377"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "N. M. Avena et al., Evidence for sugar addiction: behavioral and neurochemical effects of intermittent, excessive sugar intake, Neuroscience & Biobehavioral Reviews (2008)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2235907"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "WHO, WHO calls on countries to reduce sugars intake among adults and children, World Health Organization (2015)",
    "url": "https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "F. Imamura et al., Consumption of sugar sweetened beverages, artificially sweetened beverages, and fruit juice and incidence of type 2 diabetes, BMJ (2015)",
    "url": "https://pubmed.ncbi.nlm.nih.gov/26199070/"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "C. E. Kearns et al., Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents, JAMA Internal Medicine (2016)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "M. L. Westwater et al., Sugar addiction: the state of the science, European Journal of Nutrition (2016)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5174153/"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "M. A. Colchero et al., In Mexico, Evidence Of Sustained Consumer Response Two Years After Implementing A Sugar-Sweetened Beverage Tax, Health Affairs (2017)",
    "url": "https://cpc.unc.edu/resources/publications/bib/9930"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "International Diabetes Federation, IDF Diabetes Atlas, 10th edition (2021)",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK581940/"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "WHO/PAHO, WHO advises not to use non-sugar sweeteners for weight control in newly released guideline (2023)",
    "url": "https://www.paho.org/en/news/15-5-2023-who-advises-not-use-non-sugar-sweeteners-weight-control-newly-released-guideline"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "R. Manikat et al., Up-to-date global epidemiology of nonalcoholic fatty liver disease, HepatoBiliary Surgery and Nutrition (2023)",
    "url": "https://hbsn.amegroups.org/article/view/118927/html"
   },
   {
-   "group": "Lợi và Hại",
+   "group": "Sức khoẻ",
    "text": "Action on Sugar, Soft Drinks Industry Levy",
    "url": "https://www.actiononsugar.org/reformulation-/soft-drinks-industry-levy"
   },
   {
-   "group": "Từ hũ rượu đến bình xăng",
+   "group": "Rượu và xăng",
    "text": "Wikipedia, Jiahu",
    "url": "https://en.wikipedia.org/wiki/Jiahu"
   },
   {
-   "group": "Từ hũ rượu đến bình xăng",
+   "group": "Rượu và xăng",
    "text": "Wikipedia, Eduard Buchner",
    "url": "https://en.wikipedia.org/wiki/Eduard_Buchner"
   },
   {
-   "group": "Từ hũ rượu đến bình xăng",
+   "group": "Rượu và xăng",
    "text": "Wikipedia, Ethanol fuel in Brazil",
    "url": "https://en.wikipedia.org/wiki/Ethanol_fuel_in_Brazil"
   }
