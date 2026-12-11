@@ -1,0 +1,34 @@
+# One-off: export old giscus comments (GitHub Discussions) to data/giscus-export.json,
+# so they can be imported into the site's own comment system (D1 table "comments").
+name: export-giscus
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  discussions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const q = `query($after:String){ repository(owner:"bienduong11", name:"bienac"){ discussions(first:50, after:$after){ pageInfo{hasNextPage endCursor} nodes{ number title category{name}
+              comments(first:100){ nodes{ author{login} body createdAt isMinimized
+                replies(first:100){ nodes{ author{login} body createdAt isMinimized } } } } } } } }`;
+            let after = null, out = [];
+            do {
+              const r = await github.graphql(q, { after });
+              const d = r.repository.discussions;
+              out.push(...d.nodes);
+              after = d.pageInfo.hasNextPage ? d.pageInfo.endCursor : null;
+            } while (after);
+            require('fs').writeFileSync('data/giscus-export.json', JSON.stringify(out, null, 1));
+            core.info(`${out.length} discussions`);
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/giscus-export.json
+          git commit -m "Export giscus comments" || echo "no change"
+          git push
