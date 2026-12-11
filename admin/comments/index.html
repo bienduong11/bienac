@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Quản lý bình luận · Bienac</title>
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <link rel="stylesheet" href="/css/theme.css" />
+  <style>
+    body { background: #06070b; color: var(--text); font-family: var(--display); margin: 0; }
+    main { max-width: 860px; margin: 0 auto; padding: 24px 16px 80px; }
+    h1 { font-size: 1.4rem; margin: 0 0 16px; }
+    .key { display: flex; gap: 8px; margin-bottom: 16px; }
+    .key input { flex: 1; font: inherit; color: var(--text); background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.15); border-radius: 10px; padding: 10px 12px; }
+    button { font: 600 .85rem var(--display); color: var(--text); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+    button.primary { color: var(--ink); background: var(--cyan); border-color: var(--cyan); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tabs button[aria-pressed="true"] { color: var(--ink); background: var(--cyan); border-color: var(--cyan); }
+    .row { display: grid; grid-template-columns: 36px 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.08); }
+    .meta { font-size: .8rem; color: var(--text-dim); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+    .meta a { color: var(--cyan); }
+    .st { font-weight: 700; }
+    .s0 { color: var(--brass); } .s1 { color: var(--cyan); } .s2 { color: #ff8f80; } .s3 { color: var(--text-dim); }
+    .body { margin: 4px 0 8px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55; }
+    .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+    .note { color: var(--text-dim); font-size: .85rem; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Quản lý bình luận</h1>
+  <p class="note">Khóa được nhớ trên máy này. Khi đã nhập khóa, mọi ô bình luận trên bienac.com đăng dưới tên <b>Bienac</b> và có nút Ẩn.</p>
+  <form class="key" id="kf"><input id="key" type="password" placeholder="Khóa quản trị" autocomplete="current-password"><button class="primary">Lưu</button><button type="button" id="out">Thoát</button></form>
+  <div class="tabs" id="tabs">
+    <button data-s="all" aria-pressed="true">Tất cả</button>
+    <button data-s="0" aria-pressed="false">Chờ duyệt</button>
+    <button data-s="2" aria-pressed="false">Bị chặn</button>
+    <button data-s="1" aria-pressed="false">Đang hiện</button>
+    <button data-s="3" aria-pressed="false">Đã ẩn</button>
+  </div>
+  <div id="list"><p class="note">Nhập khóa để xem.</p></div>
+</main>
+<script>
+(function () {
+  var K = 'bienac-admin-key', key = ''; try { key = localStorage.getItem(K) || ''; } catch (e) {}
+  var items = [], filter = 'all';
+  var ST = { 0: 'Chờ duyệt', 1: 'Đang hiện', 2: 'Bị chặn', 3: 'Đã ẩn' };
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var day = function (ts) { var d = new Date(ts); return d.toLocaleString('vi-VN'); };
+  var list = document.getElementById('list');
+  document.getElementById('key').value = key;
+  document.getElementById('kf').onsubmit = function (e) { e.preventDefault(); key = document.getElementById('key').value.trim(); try { localStorage.setItem(K, key); } catch (x) {} load(); };
+  document.getElementById('out').onclick = function () { key = ''; try { localStorage.removeItem(K); } catch (x) {} document.getElementById('key').value = ''; list.innerHTML = '<p class="note">Đã thoát.</p>'; };
+  document.getElementById('tabs').onclick = function (e) { var b = e.target.closest('[data-s]'); if (!b) return; filter = b.dataset.s; this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); render(); };
+  function load() {
+    if (!key) return;
+    fetch('/api/comments?admin=1', { headers: { 'x-admin-key': key } }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.ok) { list.innerHTML = '<p class="note">Khóa không đúng.</p>'; return; }
+      items = j.items; render();
+    });
+  }
+  function render() {
+    var rows = items.filter(function (c) { return filter === 'all' || String(c.status) === filter; });
+    list.innerHTML = rows.length ? rows.map(function (c) {
+      return '<div class="row"><span>' + (c.admin ? '★' : '') + '</span><div><p class="meta"><b>' + esc(c.name) + '</b><span class="st s' + c.status + '">' + ST[c.status] + (c.reason ? ' · ' + esc(c.reason) : '') + '</span><span>' + day(c.ts) + '</span><span>' + esc(c.country) + '</span><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.page) + '</a>' + (c.parent ? '<span>trả lời #' + c.parent + '</span>' : '') + '</p>' +
+        '<p class="body">' + esc(c.body) + '</p><div class="acts">' +
+        (c.status !== 1 ? '<button data-a="show" data-id="' + c.id + '">Hiện</button>' : '') +
+        (c.status === 1 ? '<button data-a="hide" data-id="' + c.id + '">Ẩn</button>' : '') +
+        '<button data-a="delete" data-id="' + c.id + '">Xóa hẳn</button></div></div></div>';
+    }).join('') : '<p class="note">Không có bình luận nào.</p>';
+  }
+  list.onclick = function (e) {
+    var b = e.target.closest('[data-a]'); if (!b) return;
+    var a = b.dataset.a, id = +b.dataset.id;
+    if (a === 'delete' && !window.confirm('Xóa hẳn bình luận này (và các câu trả lời)? Không khôi phục được.')) return;
+    b.disabled = true;
+    fetch('/api/comments', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ act: a, id: id, key: key }) })
+      .then(function (r) { return r.json(); }).then(function (j) { if (j.ok) load(); else b.disabled = false; });
+  };
+  load();
+})();
+</script>
+</body>
+</html>

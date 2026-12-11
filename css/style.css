@@ -687,7 +687,6 @@ body {
               radial-gradient(ellipse at 20% 100%, rgba(30, 227, 227, 0.08) 0%, transparent 60%);
   pointer-events: none;
 }
-.giscus, .giscus-frame { width: 100%; }
 
 /* -------------------------------------------------- Reduced motion */
 @media (prefers-reduced-motion: reduce) {

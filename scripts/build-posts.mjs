@@ -406,7 +406,7 @@ async function main() {
       url: `/v/${d.slug}/`,
       link: `/v/${d.slug}`,
       legacy: md ? [...new Set([md.short, md.slug, ...md.alias])] : [],
-      // Thảo luận cũ (giscus) gắn theo đường dẫn /bai-viet/<tên>/: giữ nguyên để không mất bình luận.
+      // Đường dẫn bài .md cũ đã gộp vào trang video (dùng để chuyển hướng /bai-viet/<tên>/ sang /v/<slug>/).
       talk: md ? `bai-viet/${md.slug}/` : `v/${d.slug}`,
       alias: [],
       lienQuan: list(d.related).concat(md ? md.lienQuan : []),
@@ -491,9 +491,8 @@ async function main() {
       ${relatedHtml(related(p, posts))}
       ${exploreHtml(p)}
       <section class="post-comments">
-        <h2>Thảo luận</h2>
-        <div class="giscus"></div>
-        <script src="https://giscus.app/client.js" data-repo="bienduong11/bienac" data-repo-id="R_kgDOVVi1CQ" data-category="General" data-category-id="DIC_kwDOVVi1Cc4DJfa2" data-mapping="specific" data-term="${esc(p.talk || `bai-viet/${p.slug}/`)}" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="transparent_dark" data-lang="vi" data-loading="lazy" crossorigin="anonymous" async></script>
+        <div class="cmt" id="comments" data-page="${p.kind === 'video' ? `v/${p.slug}` : `post/${p.slug}`}"></div>
+        <script src="/js/comments.js" defer></script>
       </section>
       <footer class="post-cta">
         <p>Trang này đi kèm video trên kênh Bienac. Đăng ký để không lỡ những câu chuyện tiếp theo.</p>

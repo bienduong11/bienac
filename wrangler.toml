@@ -7,3 +7,7 @@ compatibility_date = "2026-10-01"
 binding = "DB"
 database_name = "bienac-stats"
 database_id = "ccccba32-f6e2-458d-aa19-6f0ad752f502"
+
+# Workers AI: kiểm duyệt bình luận tự động (lib/moderate.js).
+[ai]
+binding = "AI"
