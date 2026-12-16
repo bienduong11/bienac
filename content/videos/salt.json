@@ -1,0 +1,3596 @@
+{
+  "slug": "salt",
+  "youtube_id": "mYdeo-8OiMw",
+  "title": "Sự Thật Về Muối",
+  "description": "Hiểu đúng về muối và tác động đến sức khoẻ: vì sao cơ thể cần muối, vì sao ăn mặn gây hại, và cuộc tranh cãi hơn một thế kỷ.",
+  "date": "2026-12-15",
+  "summary": "Muối là thứ ta rắc lên cơm mỗi ngày, nhưng cũng là thứ đã làm nên đế chế, gây ra chiến tranh và thúc đẩy ngành hoá học. Video đi từ câu hỏi ai đã làm mặn biển, qua bản chất hoá học của natri clorua, đến lý do cơ thể không thể sống thiếu muối.\n\nSau đó là mặt kia của câu chuyện: ăn quá nhiều muối làm gì với huyết áp và thận, vì sao các nhà khoa học tranh cãi suốt hơn một thế kỷ, và cách dùng muối cho đúng.",
+  "notes": "Video phổ biến kiến thức, không thay cho lời khuyên của bác sĩ. Người có bệnh thận, tim mạch hoặc huyết áp nên hỏi bác sĩ trước khi đổi lượng muối ăn.",
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Mở đầu"
+    },
+    {
+      "time": "3:33",
+      "title": "Ai làm mặn biển"
+    },
+    {
+      "time": "6:19",
+      "title": "Muối là gì"
+    },
+    {
+      "time": "14:30",
+      "title": "Biển trong cơ thể"
+    },
+    {
+      "time": "19:04",
+      "title": "Vì sao ta cần muối"
+    },
+    {
+      "time": "33:57",
+      "title": "Muối và nước"
+    },
+    {
+      "time": "49:30",
+      "title": "Chiếc tủ lạnh đầu tiên"
+    },
+    {
+      "time": "51:55",
+      "title": "Muối và quyền lực"
+    },
+    {
+      "time": "55:21",
+      "title": "Muối trong ngôn ngữ và tín ngưỡng"
+    },
+    {
+      "time": "58:32",
+      "title": "Muối mất ngôi"
+    },
+    {
+      "time": "1:01:35",
+      "title": "Ăn quá nhiều muối"
+    },
+    {
+      "time": "1:11:46",
+      "title": "Một thế kỷ tranh cãi"
+    },
+    {
+      "time": "1:16:21",
+      "title": "Dùng muối cho đúng"
+    },
+    {
+      "time": "1:27:21",
+      "title": "Kết"
+    }
+  ],
+  "references": [
+    {
+      "group": "Mở đầu",
+      "text": "Sodium reduction, WHO fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Rakova et al., Long-Term Space Flight Simulation Reveals Infradian Rhythmicity in Human Na+ Balance, Cell Metabolism 17 (2013)",
+      "url": "https://doi.org/10.1016/j.cmet.2012.11.013"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Clark et al., Effect of Coaching to Increase Water Intake on Kidney Function Decline in Adults With Chronic Kidney Disease: The CKD WIT Randomized Clinical Trial, JAMA 319 (2018)",
+      "url": "https://doi.org/10.1001/jama.2018.4930"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Heinz Valtin, \"Drink at least eight glasses of water a day.\" Really?, American Journal of Physiology 283 (2002)",
+      "url": "https://doi.org/10.1152/ajpregu.00365.2002"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Harnack et al., Sources of Sodium in US Adults From 3 Geographic Regions, Circulation 135 (2017)",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.116.024446"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease, Kidney International 105 (2024)",
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Intersalt Cooperative Research Group, Intersalt: an international study of electrolyte excretion and blood pressure, BMJ 297 (1988)",
+      "url": "https://doi.org/10.1136/bmj.297.6644.319"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Sacks et al., Effects on Blood Pressure of Reduced Dietary Sodium and the DASH Diet, New England Journal of Medicine 344 (2001)",
+      "url": "https://doi.org/10.1056/NEJM200101043440101"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "O'Donnell et al., Urinary Sodium and Potassium Excretion, Mortality, and Cardiovascular Events, New England Journal of Medicine 371 (2014)",
+      "url": "https://doi.org/10.1056/NEJMoa1311889"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Neal et al., Effect of Salt Substitution on Cardiovascular Events and Death, New England Journal of Medicine 385 (2021)",
+      "url": "https://doi.org/10.1056/NEJMoa2105675"
+    }
+  ],
+  "footage": [
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (gandhi-salt-march-1930-pdfootage) · PublicDomainFootage (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=khU_ttpedWU"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (gandhi-salt-march-1930-gandhiserve) · GandhiServe (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=POPdanf_F78"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Tombouctou-Arrivée d'une caravane de sel (AOF) · François-Edmond Fortier (1862-1928) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_(AOF).jpg"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Grenier à sel gravure sur bois · Unknown century 14th · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Grenier_%C3%A0_sel_gravure_sur_bois.jpg"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "epic.gsfc.nasa.gov (epic-earth-pacific-20160720) · NASA EPIC team (DSCOVR) · Public domain",
+      "url": "https://epic.gsfc.nasa.gov/?date=2016-07-20"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "epic.gsfc.nasa.gov (epic-earth-rotation-20160621-4k) · NASA EPIC Team (DSCOVR) · Public domain",
+      "url": "https://epic.gsfc.nasa.gov/?date=2016-06-21"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (fish-sauce-bottle-pour) · Bitit TV · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=0SKfaqTxKgM"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (tuong-ban-bowl) · Chợ Nhà Mình · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=AxD6k4hRZJU"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (ca-phao-pickled) · Bếp Nhà Hoàng · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=28ndl_KFF8A"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Video YouTube (gio-lua-slicing) · 2023 TV · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=UuBRLRTNLcc"
+    },
+    {
+      "group": "Mở đầu",
+      "text": "Lascaux-IV 01 · Traumrune · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux-IV_01.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Newport, R.I.- \"The Breakers\", residence of Mrs. Cornelius Vanderbilt LCCN2002699585 · Miscellaneous Items in High Demand, PPOC, Library of Congress · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Newport,_R.I.-_%22The_Breakers%22,_residence_of_Mrs._Cornelius_Vanderbilt_LCCN2002699585.tif"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "America's Cup Dinner. President Kennedy, Mrs. Kennedy, others. Newport, RI,\"The Breakers\". - NARA - 194248 · Cecil W. Stoughton · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:America%27s_Cup_Dinner._President_Kennedy,_Mrs._Kennedy,_others._Newport,_RI,%22The_Breakers%22._-_NARA_-_194248.tif"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Hovhannes Aivazovsky - The Ninth Wave - Google Art Project · Hovhannes Aivazovsky (1817 - 1900) – painter (Russian) Born in Rossiis · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Gustave Courbet - The Etretat Cliffs after the Storm - Google Art Project · Gustave Courbet · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Etretat_Cliffs_after_the_Storm_-_Google_Art_Project.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "\"The School of Athens\" by Raffaello Sanzio da Urbino · Raphael · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "David Teniers de Jonge - The Alchemist - 261 - Mauritshuis · David Teniers the Younger · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_The_Alchemist_-_261_-_Mauritshuis.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Vinci - Hammer 2A · Leonardo da Vinci (1452-1519) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Vinci_-_Hammer_2A.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Video YouTube (americas-cup-1962-myfootage) · My Footage (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=y-v9H_DMJSw"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Video YouTube (americas-cup-1962-weatherly-pathe) · British Pathé (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=CdJCch8MZVU"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Иван Константинович Айвазовский - Черное море (на Черном море начинает разыгрываться буря) - Google Art Project · Ivan Aivazovsky · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_-_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_(%D0%BD%D0%B0_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC_%D0%BC%D0%BE%D1%80%D0%B5_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82_%D1%80%D0%B0%D0%B7%D1%8B%D0%B3%D1%80%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F_%D0%B1%D1%83%D1%80%D1%8F)_-_Google_Art_Project.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Junotempel in Agrigent (1828-1830) - Caspar David Friedrich (MKK, Dortmund) · Caspar David Friedrich · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Junotempel_in_Agrigent_(1828-1830)_-_Caspar_David_Friedrich_(MKK,_Dortmund).jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Exekias Dionysos Staatliche Antikensammlungen 2044 · Exekias · CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Exekias_Dionysos_Staatliche_Antikensammlungen_2044.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Helios metope from Temple of Athena at Troy (Berlin Altes Museum LV 21.1) · Mark Landon · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Helios_metope_from_Temple_of_Athena_at_Troy_(Berlin_Altes_Museum_LV_21.1).jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Stabiae - Port Scene - MAN · WolfgangRieger · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Stabiae_-_Port_Scene_-_MAN.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Plinius, Naturalis historia, incunable, 1469 · Pliny the Elder · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Plinius,_Naturalis_historia,_incunable,_1469.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Apoxyomenos Pio-Clementino Inv1185 · Copy after Lysippos · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Apoxyomenos_Pio-Clementino_Inv1185.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Europa sett.le, plinio, naturalis historia, xiii sec., pluteo 82.1, 01 · Sailko · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Europa_sett.le,_plinio,_naturalis_historia,_xiii_sec.,_pluteo_82.1,_01.JPG"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Leonardo da Vinci - RCIN 912660, Studies of water c.1510-1512, 745082-1634741785 · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_RCIN_912660,_Studies_of_water_c.1510-1512,_745082-1634741785.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Panathenaic amphora British Museum B134 · Euphiletos Painter · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Panathenaic_amphora_British_Museum_B134.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Alkaios Sappho Staatliche Antikensammlungen 2416 full · Brygos Painter · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Alkaios_Sappho_Staatliche_Antikensammlungen_2416_full.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Mosaic-Sea monsters · Jerzy Strzelecki · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mosaic-Sea_monsters.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Halley isogonic 1701 · London, [W. and J. Mount, and T. Page] · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Halley_isogonic_1701.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Leonardo da Vinci - inv 8 P r · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_inv_8_P_r.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Leonardo da vinci, Map of Tuscany and the Chiana Valley · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Map_of_Tuscany_and_the_Chiana_Valley.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (halley-1715-saltness-ocean) · Halley, Edmund · Public domain",
+      "url": "https://archive.org/details/jstor-103060"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Carl Van Verden, Carte marine de la mer Caspiene (FL37807811 3018382) · Carl Van Verden · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_Van_Verden,_Carte_marine_de_la_mer_Caspiene_(FL37807811_3018382).jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Val di Chiana · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Val_di_Chiana.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (aristotle-meteorologicorum-1546-p3) · Aristotle; Vatable dịch; Gryphius (Lyon 1546) · Public domain",
+      "url": "https://archive.org/details/bub_gb_HMzPybH3yBkC/page/n2"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (aristotle-meteorologicorum-1546-title) · Aristotle; Vatable dịch; Gryphius (Lyon 1546) · Public domain",
+      "url": "https://archive.org/details/bub_gb_HMzPybH3yBkC/page/n0"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (aristotle-meteorologia-1512-liber-primus) · Aristotle; Lefèvre d'Étaples; Cochlaeus (Nuremberg 1512) · Public domain",
+      "url": "https://archive.org/details/meteorologiaaris00aris/page/n8"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (aristotle-meteorologia-1512-title) · Aristotle; Lefèvre d'Étaples; Cochlaeus (Nuremberg 1512) · Public domain",
+      "url": "https://archive.org/details/meteorologiaaris00aris/page/n4"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (leonardo-ms-g-folio48-facsimile-1890-full) · Leonardo da Vinci; Charles Ravaisson-Mollien (éd.), Les manuscrits de  · Public domain",
+      "url": "https://archive.org/details/lesmanuscritsdel05lo/page/n106"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Internet Archive (americas-cup-1962-weatherly-gretel-hearst-ia) · Hearst Metrotone News (News of the Day), 1962; UCLA/Internet Archive · chưa rõ giấy phép",
+      "url": "https://archive.org/details/unitednationsinsessions"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Video YouTube (jfk-americas-cup-dinner-speech-salt-sync_5nTG56U6Ya0) · White House film 14/9/1962 via YouTube channel HelmerReenberg · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=5nTG56U6Ya0"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Video YouTube (jfk-americas-cup-race-color-with-speech_00LowBUnlCo) · same as above; colour race film · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=00LowBUnlCo"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Video YouTube (jfk-americas-cup-dinner-film_rKLv8otctGs) · White House film 14/9/1962 via YouTube HelmerReenberg · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=rKLv8otctGs"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Wikimedia Commons (leonardo-val-di-chiana-map-4k) · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3AVal_di_Chiana.jpg"
+    },
+    {
+      "group": "Ai làm mặn biển",
+      "text": "Wikimedia Commons (the-breakers-newport-southwest) · CopperDoodle · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_Breakers_from_the_Southwest.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-lake-lenore-1947) · markdcatlin (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=HY7mTCMvpEM"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-lake-lenore-1947-360p) · viralvideos4897 (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=OBm8fM8sV0w"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-cut-knife) · Calm Chemist (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=xyAHsDIBuNM"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-water-slowmo-periodicvideos) · Periodic Videos (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=mzEOL-N2cbw"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (potassium-water-periodicvideos) · Periodic Videos (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=Jy1DC6Euqj4"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-chlorine-reaction) · sciencevidds (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=ZjyRhH7PW24"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-chlorine-nilered) · NileRed (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=ji_25I_q4LQ"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Legs of dissected frogs, and various metallic apparatus used to measure what was thought to be electricity flowing in animals LCCN92518867 · Miscellaneous Items in High Demand, PPOC, Library of Congress · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Legs_of_dissected_frogs,_and_various_metallic_apparatus_used_to_measure_what_was_thought_to_be_electricity_flowing_in_animals_LCCN92518867.tif"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Veduta della Chiesa e Piazza de' PP. Domenicani in Bologna · Pio Panfili · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Veduta_della_Chiesa_e_Piazza_de%27_PP._Domenicani_in_Bologna.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Pila di Volta presso il Tempio Voltiano a Como · Dario Crespi · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pila_di_Volta_presso_il_Tempio_Voltiano_a_Como.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Painting of Volta by Bertini (photo) · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Painting_of_Volta_by_Bertini_(photo).jpeg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Scientific researches! - New discoveries in pneumaticks! - or - An experimental lecture on the powers of air LCCN94509819 · British Cartoon Prints Collection · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Scientific_researches!_-_New_discoveries_in_pneumaticks!_-_or_-_An_experimental_lecture_on_the_powers_of_air_LCCN94509819.tif"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "The Royal Institution, Albemarle Street; the laboratory. Eng Wellcome V0013852 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Royal_Institution,_Albemarle_Street;_the_laboratory._Eng_Wellcome_V0013852.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "M Faraday Lab H Moore · Harriet Jane Moore · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:M_Faraday_Lab_H_Moore.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "\"Salsola soda, des marais dAntibes, Salicornia, des marais dAntibes\" · Louis Figuier · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%22Salsola_soda,_des_marais_dAntibes,_Salicornia,_des_marais_dAntibes%22.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Furni novi philosophici, sive, Descriptio artis destillatoriae novae - nec non spirituum, oleorum, florum, aliorumque medicamentorum illius beneficio, facilimâ quâdam and peculiari viâ è (14596762618) · Internet Archive Book Images · No restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:Furni_novi_philosophici,_sive,_Descriptio_artis_destillatoriae_novae_-_nec_non_spirituum,_oleorum,_florum,_aliorumque_medicamentorum_illius_beneficio,_facilim%C3%A2_qu%C3%A2dam_and_peculiari_vi%C3%A2_%C3%A8_(14596762618).jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "An interior of a busy apothecary shop. Line engraving by C. Wellcome L0002646 · Claude LeRoy (1712-1792) · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:An_interior_of_a_busy_apothecary_shop._Line_engraving_by_C._Wellcome_L0002646.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "French soldiers wearing gas masks 1915 · Chicago Tribune · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:French_soldiers_wearing_gas_masks_1915.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Le Miroir No 79 30 Mai 1915 French soldiers wearing gas masks · Le Miroir · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Miroir_No_79_30_Mai_1915_French_soldiers_wearing_gas_masks.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Richard Jack-Second Battle of Ypres CWM 19710261-01611 · Richard Jack · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Richard_Jack-Second_Battle_of_Ypres_CWM_19710261-01611.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Smilsu street, Riga, Latvia, 1880s · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Smilsu_street,_Riga,_Latvia,_1880s.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Halite-34681 · Robert M. Lavinsky · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Halite-34681.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Halite-pb61b · Robert M. Lavinsky · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Halite-pb61b.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Internet Archive (volta-1800-letter-philtrans) · Volta, Alexander · Public domain",
+      "url": "https://archive.org/details/jstor-107060"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Internet Archive (davy-bakerian-1807) · Davy, Humphry · Public domain",
+      "url": "https://archive.org/details/jstor-107229"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Internet Archive (faraday-1834-seventh-series) · Faraday, Michael · Public domain",
+      "url": "https://archive.org/details/jstor-108055"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Masques contre les gaz (trois soldats masqués posant) - btv1b69081970 · Agence Rol. Agence photographique (commanditaire) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Masques_contre_les_gaz_(trois_soldats_masqu%C3%A9s_posant)_-_btv1b69081970.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Halite crystals (four) · James St. John · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Halite_crystals_(four).jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Halite-rock-salt-inowroclaw-poland · Zbynek Burival · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Halite-rock-salt-inowroclaw-poland.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Volta's pile and 'crown of cups'. Wellcome M0014526 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Volta%27s_pile_and_%27crown_of_cups%27._Wellcome_M0014526.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Gustavianum, Uppsala Cathedral, c. 1900 · unknown, Swedish National Heritage Board from Sweden · No restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustavianum,_Uppsala_Cathedral,_c._1900.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Gustavianum, front view · This image was produced by me, David Castor (user:dcastor). The pictur · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustavianum,_front_view.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Arrhenius - Recherches sur la conductibilité galvanique des électrolytes.djvu · Svante Arrhenius · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Arrhenius_-_Recherches_sur_la_conductibilit%C3%A9_galvanique_des_%C3%A9lectrolytes.djvu"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Dans une tranchée de première ligne, soldats belges munis de respirateurs contre les gaz asphixiants - btv1b6934124p · Agence Rol · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dans_une_tranch%C3%A9e_de_premi%C3%A8re_ligne,_soldats_belges_munis_de_respirateurs_contre_les_gaz_asphixiants_-_btv1b6934124p.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Soldats belges gaz · Agence Rol · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Soldats_belges_gaz.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "A-convoy-passing-through-the-famous-square-with-the-Cloth-Hall-in-Ypres-391835496359 · Unknown photographer · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:A-convoy-passing-through-the-famous-square-with-the-Cloth-Hall-in-Ypres-391835496359.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "PSM V70 D094 Nobel prize medals · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:PSM_V70_D094_Nobel_prize_medals.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Table salt under a microscope · Gustamons · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Table_salt_under_a_microscope.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Kitchen salt crystals · Misiek1962 · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitchen_salt_crystals.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Part of the great voltaic battery at the Royal Institution Wellcome M0014545 · không rõ · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Part_of_the_great_voltaic_battery_at_the_Royal_Institution_Wellcome_M0014545.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Internet Archive (disposal-of-sodium-1947-ia-720p) · U.S. War Assets Administration newsreel 1947 (bản trên Internet Archiv · chưa rõ giấy phép",
+      "url": "https://archive.org/details/Popcornarchive-disposalOfSodium_o1xna"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wellcome Collection (great-voltaic-battery-royal-institution-1809-wellcome-full) · Wellcome Collection (Wellcome Collection) · Public Domain Mark",
+      "url": "https://wellcomecollection.org/works/tw64ybh8"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (salt-dissolving-glass) · Patricia Hunt · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=2WS5eFc8x1U"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Video YouTube (sodium-cutting-closeup_9qfNccjtF1Q) · Aesthetic Sparks (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=9qfNccjtF1Q"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wadi El Natroun-01 · Faris knight · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wadi_El_Natroun-01.JPG"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wadi El Natroun-02 · Faris knight · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wadi_El_Natroun-02.JPG"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "WadiNatrun005 · Uwe3008 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WadiNatrun005.JPG"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Natron deposits, Trou au Natron, Chad · Alexios Niarchos · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Natron_deposits,_Trou_au_Natron,_Chad.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Bag of Natron from Tutankhamun's Embalming Cache MET DP225335 · Metropolitan Museum of Art · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bag_of_Natron_from_Tutankhamun%27s_Embalming_Cache_MET_DP225335.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Natron-3 · Ingvald Straume · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Natron-3.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Sodium-carbonate crystals · Lazar.zenit · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sodium-carbonate_crystals.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Cristaux de soude J1 · Jamain · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cristaux_de_soude_J1.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (galvani-de-viribus-plate-wellcome-l0032018) · không rõ · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AGALVANI%3B_DE_VIRIBUS_ELECTRICITATIS_Wellcome_L0032018.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (sodium-hydroxide-sample) · Nefronus · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASodium_hydroxide_sample.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (natron-deposits-trou-au-natron) · Alexios Niarchos · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3ANatron_deposits%2C_Trou_au_Natron%2C_Chad.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (halite-musee-mineralogie-paris) · Animalculum · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHalite%2C_Musee_de_Mineralogie%2C_Paris%2C_2025.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (riga-polytechnic-1890s) · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARiga_Polytechnic_1890-1900.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (arrhenius-ostwald-leipzig) · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASvante_Arrhenius_and_Wilhelm_Ostwald_in_Leipzig_-_DPLA_-_df3d216fbcc43cf86d76a45d7af55d93_%28page_2%29.jpg"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (ypres-ruins-1919-loc) · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3AYpres%2C_Belgium%2C_1919_LCCN2007663102.tif"
+    },
+    {
+      "group": "Muối là gì",
+      "text": "Wikimedia Commons (scheele-engraving-scheffner) · Johann Gottfried Scheffner · PDM-owner",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACarl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner.png"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Video YouTube (hydrothermal-vent-noaa) · NOAA Ocean Exploration (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=_dZvrkiHcL4"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Video YouTube (volcanic-gas-st-helens-usgs) · USGS (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=XutmCa5L2V4"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "College Green, Dublin. County Dublin, Ireland-LCCN2002717401 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:College_Green,_Dublin._County_Dublin,_Ireland-LCCN2002717401.tif"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Khewra Salt Mine - Crystal Deposits on the mine walls · Shikari7 · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Khewra_Salt_Mine_-_Crystal_Deposits_on_the_mine_walls.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Cardona Salt Mountain Dec 2018 06 · Renata3 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cardona_Salt_Mountain_Dec_2018_06.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Stromatolite (Dresser Formation, Paleoarchean, 3.48 Ga; Normay Mine, North Pole Dome, Pilbara Craton, Western Australia) 1 (32857204117) · James St. John · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stromatolite_(Dresser_Formation,_Paleoarchean,_3.48_Ga;_Normay_Mine,_North_Pole_Dome,_Pilbara_Craton,_Western_Australia)_1_(32857204117).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Stromatolites at Hamelin Pool in Shark Bay - Western Australia - 27 Aug. 2014 · Bryn Pinzgauer · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Haeckel Siphonophorae 37 · Ernst Haeckel · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Siphonophorae_37.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Tiktaalik fossil · Conty · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_fossil.JPG"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Tiktaalik roseae life restor · Zina Deretsky, National Science Foundation · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Tiktaalik roseae (fish to amphibian transitional fossil) (Fram Formation, Upper Devonian; Ellesmere Island, Arctic Canada) 1 (49755118288) · James St. John · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_(fish_to_amphibian_transitional_fossil)_(Fram_Formation,_Upper_Devonian;_Ellesmere_Island,_Arctic_Canada)_1_(49755118288).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Collège de France (vue de la façade) - btv1b53053469t · Agence Rol. Agence photographique (commanditaire) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_de_France_(vue_de_la_fa%C3%A7ade)_-_btv1b53053469t.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Animal locomotion. Plate 709 (Boston Public Library) · Eadweard Muybridge Flickr uploader BPL · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion._Plate_709_(Boston_Public_Library).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "A dog on a laboratory bench sits up and begs the prospective Wellcome L0014635 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_dog_on_a_laboratory_bench_sits_up_and_begs_the_prospective_Wellcome_L0014635.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Internet Archive (quinton-eau-de-mer-cover) · Quinton, René, 1866-1925 · Public domain",
+      "url": "https://archive.org/details/leaudemermilieuo00quin/page/n6"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Internet Archive (quinton-eau-de-mer-title) · Quinton, René, 1866-1925 · Public domain",
+      "url": "https://archive.org/details/leaudemermilieuo00quin/page/n10"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Internet Archive (joly-1899-geological-age-p23) · Royal Dublin Society · Public domain",
+      "url": "https://archive.org/details/scientifictr718981902roya/page/n57"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "epic.gsfc.nasa.gov (epic-earth-pacific-20190110) · NASA EPIC team (DSCOVR) · Public domain",
+      "url": "https://epic.gsfc.nasa.gov/?date=2019-01-10"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Louisiana tmo 2018063 lrg · NASA Earth Observatory image by Joshua Stevens, using MODIS data from  · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Louisiana_tmo_2018063_lrg.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Rachel Carson Conducts Marine Biology Research with Bob Hines · U.S. Fish and Wildlife Service · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Rachel_Carson_Conducts_Marine_Biology_Research_with_Bob_Hines.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Brehms Tierleben. Allgemeine kunde des Tierreichs (1911) (19790684484) · Alfred Brehm · No restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:Brehms_Tierleben._Allgemeine_kunde_des_Tierreichs_(1911)_(19790684484).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Tiktaalik roseae (fish to amphibian transitional fossil) (Fram Formation, Upper Devonian; Ellesmere Island, Arctic Canada) 3 (49755118823) · James St. John · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_(fish_to_amphibian_transitional_fossil)_(Fram_Formation,_Upper_Devonian;_Ellesmere_Island,_Arctic_Canada)_3_(49755118823).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Tiktaalik belgium · Esv - Eduard Solà · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_belgium.JPG"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Internet Archive (quinton-eau-de-mer-dog-experiment-intro) · René Quinton, L'eau de mer, milieu organique (tái bản 1912) · Public domain",
+      "url": "https://archive.org/details/leaudemermilieuo00quin/page/n187"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Internet Archive (quinton-eau-de-mer-dog-experiment) · René Quinton, L'eau de mer, milieu organique (tái bản 1912) · Public domain",
+      "url": "https://archive.org/details/leaudemermilieuo00quin/page/n188"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "RU OD Kluis - August Johann Rösel von Rosenhof - Historia naturalis ranarum nostratium 027 Tab 01 (cropped) · August Johann Rösel von Rosenhof · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:RU_OD_Kluis_-_August_Johann_R%C3%B6sel_von_Rosenhof_-_Historia_naturalis_ranarum_nostratium_027_Tab_01_(cropped).jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Dürigen, 1897, T06 · Christian Votteler · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:D%C3%BCrigen,_1897,_T06.JPG"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Claude Bernard Tableau de Lhermitte 1889 · Léon Lhermitte (1889) décédé en 1925. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Claude_Bernard_Tableau_de_Lhermitte_1889.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Carte des chemins de fer français 1900 - btv1b53250818b · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_des_chemins_de_fer_fran%C3%A7ais_1900_-_btv1b53250818b.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Inside Khewra Salt Mines7 · (Commons uploader) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_Khewra_Salt_Mines7.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Inside Khewra Salt Mines8 · (Commons uploader) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_Khewra_Salt_Mines8.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Khewra Salt Mine 01 · (Commons uploader) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Khewra_Salt_Mine_01.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Khewra Salt Mine 02 · (Commons uploader) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Khewra_Salt_Mine_02.jpg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Video YouTube (h_khewra-aerial-drone) · Salik Ali · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=RIYJk7TtSeg"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Wikimedia Commons (stromatolite-strelley-pool-pilbara) · Daderot · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AStromatolite%2C_Proterozoic%2C_Strelly_Pool_Formation%2C_Pibara%2C_Western_Australia_-_Houston_Museum_of_Natural_Science_-_DSC01359.JPG"
+    },
+    {
+      "group": "Biển trong cơ thể",
+      "text": "Wikimedia Commons (stromatolites-shark-bay) · Paul Harrison · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AStromatolites_in_Sharkbay.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (neuron-calcium-signaling-ucla) · UCLA Goldberg Migraine Program (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=90yKRRmYbZw"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (neuron-network-ecm-sciencevio) · ScienceVio (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=Mrxu_kcDaJI"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (deer-salt-lick-trailcam) · cm9727 (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=k0d7x8orrNI"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (ibex-cingino-dam-natgeo) · National Geographic (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=f0jMzdbEui0"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (neutrophil-chasing-bacterium-rogers) · Andres Trevino (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=I_xh-bkiv_c"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (hoa-binh-dam-spillway-flycam-thanhnien) · Báo Thanh Niên (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=eJ2SBRPJcKE"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (kitum-cave-elephants-terramater) · Terra Mater (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=7OcZmSJ6Ajk"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (butterflies-turtle-tears-philtorres) · Phil Torres (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=4Dj78JCKlPU"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Furni novi philosophici, sive, Descriptio artis destillatoriae novae - nec non spirituum, oleorum, florum, aliorumque medicamentorum illius beneficio, facilimâ quâdam and peculiari viâ è (14760398046) · Internet Archive Book Images · No restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:Furni_novi_philosophici,_sive,_Descriptio_artis_destillatoriae_novae_-_nec_non_spirituum,_oleorum,_florum,_aliorumque_medicamentorum_illius_beneficio,_facilim%C3%A2_qu%C3%A2dam_and_peculiari_vi%C3%A2_%C3%A8_(14760398046).jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (prout-1824-acid-saline-stomach) · Prout, William · Public domain",
+      "url": "https://archive.org/details/jstor-107705"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Haeckel Discomedusae 8 · Original: Ernst Haeckel. Scan: Ragesoss. Cleanup: Ilmari Karonen. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (ringer-1883-jphysiol-vol4-p29) · unknown · Public domain",
+      "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n34"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "DickinsoniaCostata · Verisimilus at English Wikipedia · CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:DickinsoniaCostata.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Kitum Cave Mount Elgon Kenya · Manyarakinoti · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitum_Cave_Mount_Elgon_Kenya.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Kitum Cave Inside Out · datakid musicman · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitum_Cave_Inside_Out.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Kymograph, cased, Europe, 1880-1930 Wellcome L0057897 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kymograph,_cased,_Europe,_1880-1930_Wellcome_L0057897.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Kymographic recording of the effect of lead on frog heart. · Sachinthonakkara · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kymographic_recording_of_the_effect_of_lead_on_frog_heart..jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "University College, London; the main building in Gower Stree Wellcome V0013659 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:University_College,_London;_the_main_building_in_Gower_Stree_Wellcome_V0013659.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Choanoflagellata Kent · William Saville-Kent (1845–1908) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Choanoflagellata_Kent.JPG"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Compound microscope, Boston, United States, 1870-1880 Wellcome L0057247 · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Compound_microscope,_Boston,_United_States,_1870-1880_Wellcome_L0057247.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Röntgenring 8 ca.1900 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6ntgenring_8_ca.1900.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Human hair 2000X - SEM MUSE · Nicola Angeli/MUSE This file was uploaded by MUSE - Science Museum of  · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_hair_2000X_-_SEM_MUSE.tif"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Marine Biological Association - geograph.org.uk - 7539437 · Alan Murray-Rust · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Marine_Biological_Association_-_geograph.org.uk_-_7539437.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Carcinus maenas · Hans Hillewaert · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Gorilla beringei beringei, Bwindi Impenetrable Forest 02 · Jedesto · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gorilla_beringei_beringei,_Bwindi_Impenetrable_Forest_02.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Aarhus Universitet, bygning detaljer 2019 · Kenny Arne Lang Antonsen · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aarhus_Universitet,_bygning_detaljer_2019.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "UT Tower, University of Texas in Austin · jcutrer · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:UT_Tower,_University_of_Texas_in_Austin.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Matteucci's frog battery trimmed2 · Carlo Matteucci. Spinningspark at English Wikipedia · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Matteucci%27s_frog_battery_trimmed2.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Galvanoscopic frog Wellcome L0011450 · không rõ · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Galvanoscopic_frog_Wellcome_L0011450.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Nobel prize medal for medicine, Sweden, 1945, to Sir Alexander Fleming (1881-1955) who discovered Penicillin. On display at the National Museum of Scotland · Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nobel_prize_medal_for_medicine,_Sweden,_1945,_to_Sir_Alexander_Fleming_(1881-1955)_who_discovered_Penicillin._On_display_at_the_National_Museum_of_Scotland.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (hodgkin-huxley-1939-nature-p710) · A. L. Hodgkin & A. F. Huxley, Nature 144:710 (1939) · chưa rõ giấy phép",
+      "url": "https://archive.org/details/sim_nature-uk_1939-10-21_144_3651/page/n27"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (ferussac-orbigny-loligo-vulgaris) · Férussac & d'Orbigny, Histoire naturelle des céphalopodes acétabulifèr · Public domain",
+      "url": "https://archive.org/details/histoirenaturel2feru/page/n250"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (ferussac-orbigny-calmar-loligo-pl) · Férussac & d'Orbigny, Histoire naturelle des céphalopodes acétabulifèr · Public domain",
+      "url": "https://archive.org/details/histoirenaturel2feru/page/n238"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (ringer-1883-jphysiol-vol4-plate1-heart-traces) · Sydney Ringer, J. Physiol. 4 (1883), Plate I · Public domain",
+      "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n48"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (hodgkin-huxley-1939-nature-p711-figures) · A. L. Hodgkin & A. F. Huxley, Nature 144:711 (1939) · chưa rõ giấy phép",
+      "url": "https://archive.org/details/sim_nature-uk_1939-10-21_144_3651/page/n28"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Benjamin Green - New River Head and Queen Elizabeth's Gate at Islington - B1977.14.15581 - Yale Center for British Art · Benjamin Green · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Green_-_New_River_Head_and_Queen_Elizabeth%27s_Gate_at_Islington_-_B1977.14.15581_-_Yale_Center_for_British_Art.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "EEG Absence seizure · Bromfield EB, Cavazos JE, Sirven JI, editors. · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:EEG_Absence_seizure.png"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Monosiga Brevicollis Phase · Stephen Fairclough · CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Monosiga_Brevicollis_Phase.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Stambecchi sulla diga del Cingino · Claudio Bedin · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stambecchi_sulla_diga_del_Cingino.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Cingino Staumauer mit Steinböcken · Zaufensgraben · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cingino_Staumauer_mit_Steinb%C3%B6cken.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wellcome Collection (distilling-apparatus-lowry-1802-wellcome) · Wilson Lowry (Wellcome Collection) · Public Domain Mark",
+      "url": "https://wellcomecollection.org/works/nq7tgb7v"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wellcome Collection (water-pump-bishopsgate-1791-wellcome) · Wellcome Collection (Wellcome Collection) · Public Domain Mark",
+      "url": "https://wellcomecollection.org/works/jvtf72bj"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wellcome Collection (royal-society-meeting-somerset-house-1843-wellcome) · Frederick William Fairholt; William Chambers (Wellcome Collection) · Public Domain Mark",
+      "url": "https://wellcomecollection.org/works/d6gzwxgc"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wellcome Collection (resolution-antarctic-pouncy-after-hodges-1777-wellcome) · B.T. Pouncy theo William Hodges, 1777; Wellcome Collection · Public domain",
+      "url": "https://wellcomecollection.org/works/z5t98dy5"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "A chart of the southern hemisphere; shewing the tracks of some of the most distinguished navigators- by Captain James Cook, of His Majesty's navy. RMG F1972 · James Cook; W. Strahan & T. Cadell 1777; Royal Museums Greenwich · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:A_chart_of_the_southern_hemisphere;_shewing_the_tracks_of_some_of_the_most_distinguished_navigators-_by_Captain_James_Cook,_of_His_Majesty%27s_navy._RMG_F1972.tiff"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (cook-voyage-1777-vol2-p112-fish-poisoning) · James Cook, A Voyage towards the South Pole and round the World, 1777, · Public domain",
+      "url": "https://archive.org/details/voyagetowardssou02cook/page/n151"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (cook-voyage-1777-vol2-p113) · James Cook, A Voyage towards the South Pole and round the World, 1777, · Public domain",
+      "url": "https://archive.org/details/voyagetowardssou02cook/page/n152"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Naturalis Biodiversity Center - RMNH.ART.41 - Lagocephalus sceleratus (Gmelin) - Kawahara Keiga - 1823 - 1829 - Siebold Collection - pencil drawing - water colour · Kawahara Keiga 1823–29; Naturalis Biodiversity Center · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.41_-_Lagocephalus_sceleratus_(Gmelin)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Silver puffer (Lagocephalus sceleratus) (48272090586) · Rickard Zerpe · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Silver_puffer_(Lagocephalus_sceleratus)_(48272090586).jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "mixkit.co (moon-over-sea-night_mixkit-4166-1080p) · Mixkit · Mixkit Free License",
+      "url": "https://mixkit.co/free-stock-video/the-moon-and-the-stars-at-sea-4166/"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "mixkit.co (oil-lamp-flame-dark_mixkit-20661-720p) · Mixkit · Mixkit Free License",
+      "url": "https://mixkit.co/free-stock-video/lamp-burning-in-the-wind-20661/"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "mixkit.co (pufferfish-reef_mixkit-44979-720p) · Mixkit · Mixkit Free License",
+      "url": "https://mixkit.co/free-stock-video/a-lone-puffer-fish-swims-slowly-through-a-forest-of-44979/"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (fugu-chef-pufferfish_great-big-story) · Great Big Story (YouTube), «Taste the Poison Puffer Fish» · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=5cQ50i-o_GA"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "THE MARINE BIOLOGICAL LABORATORY, THE HOE, PLYMOUTH. ca. 1898 · Heath, Plymouth · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:THE_MARINE_BIOLOGICAL_LABORATORY,_THE_HOE,_PLYMOUTH._ca._1898.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (gasoline-trail-carburetor-jet-1935-unused) · Jam Handy Organization; Prelinger Archives · Public domain",
+      "url": "https://archive.org/details/down-the-gasoline-trail-1935"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (clausius-1865-entropie-p390_dim3) · Rudolf Clausius / AIP ESVA · Public domain / CC0",
+      "url": "https://archive.org/details/sim_annalen-der-physik_1865_125_7"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Internet Archive (mba-plymouth-laboratory-south-front-1887-engraving) · Journal of the Marine Biological Association of the United Kingdom, vo · Public domain",
+      "url": "https://archive.org/details/journalofmarineb112mari/page/n7"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "pmc.ncbi.nlm.nih.gov (cox-2006-nature-scn9a-p1) · Cox JJ, Reimann F, … Woods CG (Nature 2006;444:894–898) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212082/"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "pubmed.ncbi.nlm.nih.gov (noda-1984-nature-pubmed) · Noda M, Shimizu S, … Numa S (Nature 1984;312:121–127) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6209577/"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Mechanical pencil lead · Bob Ionescu · Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:Mechanical_pencil_lead.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (boiled-pork-plates) · Cuộc Sống Ở Quê · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=bJAAklrsGVY"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (boiled-pork-slicing) · Hồ Diệu Phương · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=xPMvDQ-9fzU"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Electrophorus electricus in Gdynia Oceanarium · Oleksandr (Alex) Zakletsky · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_in_Gdynia_Oceanarium.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Electrophorus electricus in Ouwehands Dierenpark 01 · FakirNL · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_in_Ouwehands_Dierenpark_01.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Electric-eel · Steven G. Johnson · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "pbs.org (electrophorus-voltai-river-desantana) · C. David de Santana (Smithsonian) via PBS NOVA · press photo",
+      "url": "https://www.pbs.org/wgbh/nova/article/electric-eel-species"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "doi.org (electrophorus-voltai-specimen-natcomms2019) · de Santana et al. 2019, Nature Communications Fig. 3 (crop) · CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41467-019-11690-z"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (electric-eel-aquarium_latnem) · Latnem Photography (Deep Into Wild) · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=xj_8IZn1Q_E"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (electric-eel-neaq-exhibit) · Tropical Rainforest Biodiversity · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=nBZCmM8z2Gc"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Parietal cells · Jpogi (en.wikipedia) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Parietal_cells.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (gastroscopy-stomach-lining-real) · Gottumukkala S. Raju (MD Anderson) · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=Aoh3eUIvaNo"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Video YouTube (salt-water-conducts-bulb) · Electrical Projects [CreativeLab] · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=RsGBcP4alDo"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (kyoto-university-clock-tower) · Soraie8288 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AKyoto_University_Clock_Tower.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (parietal-cells-histology-he) · CoRus13 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AParietal_cell_hypertrophy%2C_high_mag.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (johann-reinhold-forster-wellcome) · không rõ · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AJohann_Reinhold_Forster._Stipple_engraving_by_J._S._L._Halle_Wellcome_M0016490.jpg"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (fugu-sashimi) · Qwert1234 · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFugu-no-Sashimi%28Totafugu%29.JPG"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (fugu-sale-osaka) · Pangamut · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFuguSaleOsaka.JPG"
+    },
+    {
+      "group": "Vì sao ta cần muối",
+      "text": "Wikimedia Commons (firewalking-coals) · Philip Nalangan · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AFirewalking_Kandy_Sri_Lanka.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (gaur-salt-lick-palamau) · Incurable Optimist (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=7DmCddvlZH8"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (coal-face-1935-excerpt) · BrittenOfficial (YouTube) · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=NT9qhBnKGTg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Collège de France. Façade rue Saint Jacques · Unknown authorUnknown author · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_de_France._Fa%C3%A7ade_rue_Saint_Jacques.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (bernard-lecons-1878-title) · ['Bernard, Claude, 1813-1878', 'Dastre, Albert, 1844-1917', 'Vulpian,  · Public domain",
+      "url": "https://archive.org/details/leonssurlesp01bern/page/n8"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (bernard-lecons-1878-p113) · ['Bernard, Claude, 1813-1878', 'Dastre, Albert, 1844-1917', 'Vulpian,  · Public domain",
+      "url": "https://archive.org/details/leonssurlesp01bern/page/n151"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wii-console · Evan-Amos · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wii-console.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Lascaux painting · EU · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Winslow Homer - The Gulf Stream - Metropolitan Museum of Art · Winslow Homer · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Gabriël Metsu - Het zieke kind - Google Art Project · Gabriel Metsu · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gabri%C3%ABl_Metsu_-_Het_zieke_kind_-_Google_Art_Project.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Lascaux, horse · HTO · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Sacramento skyline from the river · J.smith · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacramento_skyline_from_the_river.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "On the sun roof of Babies Hospital, New York City 8b07883v · Fritz Henle · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:On_the_sun_roof_of_Babies_Hospital,_New_York_City_8b07883v.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "On the sun roof of Babies Hospital in New York a student nurse supervises 8b08203v · Fritz Henle · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:On_the_sun_roof_of_Babies_Hospital_in_New_York_a_student_nurse_supervises_8b08203v.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Geng zhi tu - DPLA - d73d8102aba96893283cb10de7e8e0b7 (page 11) · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Geng_zhi_tu_-_DPLA_-_d73d8102aba96893283cb10de7e8e0b7_(page_11).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Geng zhi tu - DPLA - d73d8102aba96893283cb10de7e8e0b7 (page 12) · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Geng_zhi_tu_-_DPLA_-_d73d8102aba96893283cb10de7e8e0b7_(page_12).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (bernard-lecons-1878-p113-true) · ['Bernard, Claude, 1813-1878', 'Dastre, Albert, 1844-1917', 'Vulpian,  · Public domain",
+      "url": "https://archive.org/details/leonssurlesp01bern/page/n150"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Columbia University Medical Center Buildings on Broadway below West 168th Street · Beyond My Ken · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Columbia_University_Medical_Center_Buildings_on_Broadway_below_West_168th_Street.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "University of Birmingham, Központi Könyvtár. Fortepan 74622 · FOTO:Fortepan — ID 74622: Adományozó/Donor: Semmelweis Egyetem Levéltá · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:University_of_Birmingham,_K%C3%B6zponti_K%C3%B6nyvt%C3%A1r._Fortepan_74622.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Merino sheep. (8096354999) · Bernard Spragg. NZ from Christchurch, New Zealand · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Merino_sheep._(8096354999).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (di-santagnese-1953-pediatrics-p549) · di Sant'Agnese, Darling, Perera, Shea, Pediatrics 12:549 (1953) · chưa rõ giấy phép",
+      "url": "https://archive.org/details/sim_pediatrics_1953-11_12_5/page/n82"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "La Touraine Boiler Room · Compagnie Generale Transatlantique · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Touraine_Boiler_Room.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Sweat Test Infant · BruceBlaus · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweat_Test_Infant.png"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Svärdsjö sheep licking salt in Dikarbacken in Falun Sweden · Sinikka Halme · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sv%C3%A4rdsj%C3%B6_sheep_licking_salt_in_Dikarbacken_in_Falun_Sweden.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Harvest Scenes, Tomb of Menna MET DT207673 · Charles K. Wilkinson · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Harvest_Scenes,_Tomb_of_Menna_MET_DT207673.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "清陳枚畫耕織圖 冊 插秧 · 陳枚 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E9%99%B3%E6%9E%9A%E7%95%AB%E8%80%95%E7%B9%94%E5%9C%96_%E5%86%8A_%E6%8F%92%E7%A7%A7.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "SLNSW 44280 A flock of Merino sheep on property at Yass · Sam Hood · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:SLNSW_44280_A_flock_of_Merino_sheep_on_property_at_Yass.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Lascaux, Megaloceros · HTO · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_Megaloceros.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (from-fish-to-philosopher-cover-1961) · Homer W. Smith; Doubleday Anchor / American Museum of Natural History, · chưa rõ giấy phép",
+      "url": "https://archive.org/details/fromfishtophilos00smit"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (from-fish-to-philosopher-title-page) · Homer W. Smith; Doubleday Anchor, bản 1961 · chưa rõ giấy phép",
+      "url": "https://archive.org/details/fromfishtophilos00smit/page/n6"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "esa.int (mars500-isolation-facility-esa) · ESA / IBMP · chưa rõ giấy phép",
+      "url": "https://www.esa.int/Our_Activities/Human_Spaceflight/Mars500/The_isolation_facility"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "esa.int (mars500-520-day-crew-esa) · ESA / IBMP · chưa rõ giấy phép",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2010/06/Mars500_520-day_isolation_crew"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (lancet-1832-06-02-latta-p274) · The Lancet, 2/6/1832, tập 2 số 457, tr. 274 · Public domain",
+      "url": "https://archive.org/details/sim_the-lancet_1832-06-02_2_457/page/n17"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wellcome Collection (cholera-victim-sunderland-1832-wellcome) · cho là của J.W. Gear, 1832; Wellcome Collection · Public domain",
+      "url": "https://wellcomecollection.org/works/v85vg2ka"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wellcome Collection (corpse-wagon-cholera-1832-wellcome) · khuyết danh, khoảng 1832; Wellcome Collection · Public domain",
+      "url": "https://wellcomecollection.org/works/qb8tvjcq"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "explore.research.ufl.edu (spurrier-gators-drinking-gatorade-1960s-uf) · University of Florida · chưa rõ giấy phép",
+      "url": "https://explore.research.ufl.edu/?p=552"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "mixkit.co (baby-tasting-spoon_mixkit-7747-720p) · Mixkit · Mixkit Free License",
+      "url": "https://mixkit.co/free-stock-video/baby-having-breakfast-7747/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (albatross-chick-salt-excretion_cornell-bird-cams) · Cornell Lab Bird Cams / New Zealand Dept. of Conservation (YouTube), « · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=UWao0kML15s"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "mixkit.co (gulls-seaside_mixkit-19179-720p) · Mixkit · Mixkit Free License",
+      "url": "https://mixkit.co/free-stock-video/seagulls-on-the-boardwalk-with-the-sea-in-the-background-19179/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "C. J. Staniland, The Stokehold Of A Battleship · Charles Joseph Staniland · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:C._J._Staniland,_The_Stokehold_Of_A_Battleship.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Gengzhi tu, 'Pictures of Tilling and Weaving' · Zhu Gui / Jiao Bingzhen · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gengzhi_tu,_%27Pictures_of_Tilling_and_Weaving%27.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Cholera bacteria SEM · Dartmouth Electron Microscope Facility · Copyrighted free use",
+      "url": "https://commons.wikimedia.org/wiki/File:Cholera_bacteria_SEM.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Cholera rehydration nurses · CDC · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Cholera_rehydration_nurses.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (zimmerman-2016-nature-thirst-p1) · Zimmerman CA, … Knight ZA (Nature 2016;537:680–684) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161740/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (liedtke-2011-pnas-sodium-appetite-p1) · Liedtke WB, McKinley MJ, … Denton DA (PNAS 2011;108:12509–12514) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145743/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (stein-2012-ajcn-infant-salty-taste-p1) · Stein LJ, Cowart BJ, Beauchamp GK (Am J Clin Nutr 2012) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3238456/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pubmed.ncbi.nlm.nih.gov (rakova-2013-cell-metab-pubmed) · Rakova N, … Titze J (Cell Metab 2013;17:125–131) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23312287/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (rakova-2017-jci-p1) · Rakova N, Kitada K, … Titze J (J Clin Invest 2017;127:1932–1943) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409798/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (kitada-2017-jci-p1) · Kitada K, Daub S, … Titze J (J Clin Invest 2017;127:1944–1959) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409074/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pmc.ncbi.nlm.nih.gov (jantsch-2015-cell-metab-p1) · Jantsch J, Schatz V, … Titze J (Cell Metab 2015;21:493–501) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4350016/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "pubmed.ncbi.nlm.nih.gov (schmidt-nielsen-1960-circulation-pubmed) · Schmidt-Nielsen K (Circulation 1960;21:955–967) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14443123/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (watermelon-salt-chili) · Tân Chanel · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=hqfuWq4mKHA"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "mixkit.co (black-coffee-cup) · Mixkit · Mixkit Stock Video Free License",
+      "url": "https://mixkit.co/free-stock-video/cup-full-of-coffee-209/"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "openlibrary.org (denton-hunger-for-salt-1982-cover-openlibrary) · Springer-Verlag 1982 (bìa sách) via Open Library · book cover",
+      "url": "https://openlibrary.org/works/OL3462020W"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Internet Archive (denton-hunger-for-salt-1984-cover-archive) · Springer-Verlag 1984 (bìa sách) via Internet Archive · book cover",
+      "url": "https://archive.org/details/hungerforsaltant0000dden"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (rat-drinking-water-bottle) · weswalker100 · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=HlYtR4hv0AA"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Rats in a laboratory and an unidentified woman (1467660) · Geoff Charles (National Library of Wales) · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rats_in_a_laboratory_and_an_unidentified_woman_(1467660).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Great black backed gull (Larus marinus) 2019 · TRinaud · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_black_backed_gull_(Larus_marinus)_2019.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Great black-backed gull (Larus marinus) in flight · Charles J. Sharp · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_black-backed_gull_(Larus_marinus)_in_flight.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (freshwater-fish-aquarium) · Planet Pulse Expeditions · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=xE1hKmUo1uM"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (albatross-nostril-salt-drops_royalcam) · Cornell Lab / NZ DOC Royal Albatross Cam (clip by Lady Hawk) · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=GwYMbrsJcBI"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "phil.cdc.gov (vibrio-cholerae-sem-cdc-phil7816) · CDC / Janice Haney Carr · Public domain",
+      "url": "https://phil.cdc.gov/Details.aspx?pid=7816"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "phil.cdc.gov (vibrio-cholerae-sem-cdc-phil7817) · CDC / Janice Haney Carr · Public domain",
+      "url": "https://phil.cdc.gov/Details.aspx?pid=7817"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "phil.cdc.gov (vibrio-cholerae-sem-cdc-phil7818) · CDC / Janice Haney Carr · Public domain",
+      "url": "https://phil.cdc.gov/Details.aspx?pid=7818"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "phil.cdc.gov (vibrio-cholerae-sem-cdc-phil7819) · CDC / Janice Haney Carr · Public domain",
+      "url": "https://phil.cdc.gov/Details.aspx?pid=7819"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "phil.cdc.gov (vibrio-cholerae-sem-cdc-phil5324) · CDC · Public domain",
+      "url": "https://phil.cdc.gov/Details.aspx?pid=5324"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Vibrio cholerae · Tom Kirn, Ron Taylor, Louisa Howard – Dartmouth EM Facility · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Vibrio_cholerae.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "PDB 1xtc EBI · EBI / PDB 1XTC · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:PDB_1xtc_EBI.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Oral Rehydration Salts BP-UNICEF · Olle Gustavsson · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oral_Rehydration_Salts_BP-UNICEF.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "MA(1829) p.042 - Leith Harbour, from the Pier - Thomas Hosmer Shepherd · Thomas Hosmer Shepherd · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:MA(1829)_p.042_-_Leith_Harbour,_from_the_Pier_-_Thomas_Hosmer_Shepherd.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "MA(1829) p.055 - Edinburgh, from the Calton Hill - Thomas Hosmer Shepherd · Thomas Hosmer Shepherd · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:MA(1829)_p.055_-_Edinburgh,_from_the_Calton_Hill_-_Thomas_Hosmer_Shepherd.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Street sign for Latta Place in Edinburgh · Stephencdickson · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Street_sign_for_Latta_Place_in_Edinburgh.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wellcome Collection (saline-injection-apparatus-wellcome) · Wellcome Collection · Public domain",
+      "url": "https://wellcomecollection.org/works?query=V0030460"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Chloride cell · T.Voekler · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chloride_cell.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wanderratten mit Jungen (Zoo Dresden) · Fiver, der Hellseher · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanderratten_mit_Jungen_(Zoo_Dresden).webm"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Deficits-in-fine-motor-skills-in-a-genetic-animal-model-of-ADHD-1744-9081-6-51-S1 · Qian Y et al. (Behav Brain Funct 2010) · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Deficits-in-fine-motor-skills-in-a-genetic-animal-model-of-ADHD-1744-9081-6-51-S1.ogv"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (sheep-grazing) · Free 4K Stock Footage Library · copyright free per channel",
+      "url": "https://www.youtube.com/watch?v=kI-kDotEH_c"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (rabbits-eating-hay) · Planetkind Rabbitat · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=fkILLt4sS0M"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Video YouTube (koi-pond-japan) · TokyoStreetView - Japan The Beautiful · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=BUuBCCU3dKQ"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Samuel Taylor Coleridge by Washington Allston retouched · Washington Allston (1814) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Samuel_Taylor_Coleridge_by_Washington_Allston_retouched.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Samuel Taylor Coleridge (cropped) · Peter Vandyke (1795) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Samuel_Taylor_Coleridge_(cropped).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Rime of the Ancient Mariner-Albatross-Dore · Gustave Doré (1876) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "After the Shipwreck - Design for an Illustration of Coleridge's The Rime of the Ancient Mariner, by Gustave Doré (Getty 109D0X) · Gustave Doré (Getty Museum) · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:After_the_Shipwreck_-_Design_for_an_Illustration_of_Coleridge%27s_The_Rime_of_the_Ancient_Mariner,_by_Gustave_Dor%C3%A9_(Getty_109D0X).jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Lyrical Ballads, with a Few Other Poems, by S. T. Coleridge, London, 1798, first edition - Coleridge Cottage - Nether Stowey - Somerset, England - DSC01176 · Daderot · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lyrical_Ballads,_with_a_Few_Other_Poems,_by_S._T._Coleridge,_London,_1798,_first_edition_-_Coleridge_Cottage_-_Nether_Stowey_-_Somerset,_England_-_DSC01176.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Der Alte Matrose b 05 · Gustave Doré (ấn bản Đức) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_05.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Der Alte Matrose b 06 · Gustave Doré (ấn bản Đức) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_06.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Der Alte Matrose b 11 · Gustave Doré (ấn bản Đức) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_11.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Der Alte Matrose b 16 · Gustave Doré (ấn bản Đức) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_16.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Der Alte Matrose b 17 · Gustave Doré (ấn bản Đức) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_17.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (gericault-raft-of-the-medusa) · Théodore Géricault · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3AJEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (lascaux-megaloceros) · HTO · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALascaux%2C_Megaloceros.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (ors-packet) · Cjp24 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AOral_rehydration_salts_%28ORS%29_-_Packet.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (columbia-low-memorial-library) · Marco Almbauer · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALow_Memorial_Library.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (coleridge-aged-42-cousins-after-allston-loc) · Cousins, Samuel, 1801-1887, engraver; Allston, Washington, 1779-1843,  · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASamuel_Taylor_Coleridge%2C_aged_42_-_painted_by_Washington_Allston_%3B_engraved_by_Samuel_Cousins%2C_A.R.A._LCCN92504569.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (monell-chemical-senses-center) · Nolabob · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMonell_Chemical_Senses_Center.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (university-of-birmingham-aston-webb-great-hall) · Francisclarke · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAston_Webb_Great_Hall.jpg"
+    },
+    {
+      "group": "Muối và nước",
+      "text": "Wikimedia Commons (lascaux-iv-02) · Traumrune · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALascaux-IV_02.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Hallstatt-neu · Matthaeus Merian · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hallstatt-neu.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Die Saltzpan zu Hallstätt (Merian) · Martin Zeiller · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Saltzpan_zu_Hallst%C3%A4tt_(Merian).jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Franz Steinfeld - Ansicht von Hallstatt · Franz Steinfeld · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Steinfeld_-_Ansicht_von_Hallstatt.jpeg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Waldmüller - Hallstatt · Ferdinand Georg Waldmüller · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Waldm%C3%BCller_-_Hallstatt.jpeg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Rudolf von Alt - Hallstatt - 1845 · Rudolf von Alt · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Rudolf_von_Alt_-_Hallstatt_-_1845.jpeg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "NHMW-PRAE-BIB-4856 012 · Johann Georg Ramsauer / Isidor Franz Engl · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:NHMW-PRAE-BIB-4856_012.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Library of Congress (hallstatt-photochrom-1890s) · unknown · No known restrictions on publication.",
+      "url": "https://www.loc.gov/item/2002708436/"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Stadtrecht P.Schiffrecht.MHG.ajb · AnonymousUnknown author · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stadtrecht_P.Schiffrecht.MHG.ajb.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Moll - A new and exact map of the Dominions of the King of Great Britain · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Moll_-_A_new_and_exact_map_of_the_Dominions_of_the_King_of_Great_Britain.png"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Carta Marina · Olaus Magnus · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Olaus Magnus - On the Crowned Cliff and the Richness of Fish Near it · Olaus Magnus · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Crowned_Cliff_and_the_Richness_of_Fish_Near_it.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Zeilschip met de val van Icarus Zeilschepen (serietitel), RP-P-1891-A-16257 · Rijksmuseum · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Zeilschip_met_de_val_van_Icarus_Zeilschepen_(serietitel),_RP-P-1891-A-16257.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Mosaic panel depicting an urceus (fish-sauce bottle) Roman, Pompeii, House of Aulus Umbricius Scaurus (51358292490) · Tyler Bell · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mosaic_panel_depicting_an_urceus_(fish-sauce_bottle)_Roman,_Pompeii,_House_of_Aulus_Umbricius_Scaurus_(51358292490).jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Ostia Antica - Piazzale delle Corporazioni - Mosaics (5149052347) · Dennis G. Jarvis · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ostia_Antica_-_Piazzale_delle_Corporazioni_-_Mosaics_(5149052347).jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Mâm tiết canh · Handyhuy · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:M%C3%A2m_ti%E1%BA%BFt_canh.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wieliczka Salt Mines 1 · Willem Hondius · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wieliczka_Salt_Mines_1.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "De re metallica - mine wagon (125711434) · Georg Agricola · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:De_re_metallica_-_mine_wagon_(125711434).jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "WP Lübeck - Schedel 1493 · Hartmann Schedel (Hg.), 1440-1514. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:WP_L%C3%BCbeck_-_Schedel_1493.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Viermaster verlaat de haven Zeilschepen (serietitel), RP-P-1889-A-14425 · Rijksmuseum · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Viermaster_verlaat_de_haven_Zeilschepen_(serietitel),_RP-P-1889-A-14425.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Fish Catalogue mosaic , Naples National Archaeological Museum · Carole Raddato · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Fish_Catalogue_mosaic_,_Naples_National_Archaeological_Museum.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Encyclopedie volume 5-343 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Encyclopedie_volume_5-343.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "The Met (met-fish-preparation-net-making) · Norman de Garis Davies · CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/544568"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Internet Archive (duhamel-pesches-cod-salting-on-ship) · Duhamel du Monceau, M., 1700-1782 · Public domain",
+      "url": "https://archive.org/details/traitgnraldespes02duha/page/n204"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Internet Archive (duhamel-pesches-cod-drying-flakes) · Duhamel du Monceau, M., 1700-1782 · Public domain",
+      "url": "https://archive.org/details/traitgnraldespes02duha/page/n216"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "id.rijksmuseum.nl (claesz-still-life-with-a-fish-1647-rijksmuseum) · Pieter Claesz, Stilleven met een vis, 1647 (SK-A-1857), Rijksmuseum · Public domain",
+      "url": "https://id.rijksmuseum.nl/20027711"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "id.rijksmuseum.nl (woman-gutting-herrings-rijksmuseum) · Een vrouw haring schoonmakend voor een huis (SK-C-564), Rijksmuseum · Public domain",
+      "url": "https://id.rijksmuseum.nl/20025958"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Internet Archive (agricola-1556-p125-horse-whim-miners) · Georgius Agricola, De re metallica libri XII (Basel: Froben, 1556), Li · Public domain",
+      "url": "https://archive.org/details/georgiiagricolae00agri/page/n144"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Internet Archive (agricola-1556-p145-shaft-pump) · Georgius Agricola, De re metallica libri XII (Basel: Froben, 1556), Li · Public domain",
+      "url": "https://archive.org/details/georgiiagricolae00agri/page/n164"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Pieter Claesz - Laid table with beer and herring, stillleben-50 · Pieter Claesz · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_Laid_table_with_beer_and_herring,_stillleben-50.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Shoe Dürrnberg Salt mine · Bullenwächter · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Shoe_D%C3%BCrrnberg_Salt_mine.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Pieter Claesz - still life famsf · Pieter Claesz · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_still_life_famsf.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Gerret Willemsz. Heda - Still life with a herring - M.Ob.1669 MNW - National Museum in Warsaw · Gerret Willemsz Heda · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gerret_Willemsz._Heda_-_Still_life_with_a_herring_-_M.Ob.1669_MNW_-_National_Museum_in_Warsaw.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "23-alimenti, acqua salata, Taccuino Sanitatis, Casanatense 4 · Tacuinum Sanitatis, Biblioteca Casanatense ms. 4182 (thế kỷ 14) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:23-alimenti,_acqua_salata,_Taccuino_Sanitatis,_Casanatense_4.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "13-alimenti,carni suine,Taccuino Sanitatis, Casanatense 4182 · Tacuinum Sanitatis, Biblioteca Casanatense ms. 4182 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:13-alimenti,carni_suine,Taccuino_Sanitatis,_Casanatense_4182.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "14-alimenti, pesci,Taccuino Sanitatis, Casanatense 4182. · Tacuinum Sanitatis, Biblioteca Casanatense ms. 4182 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:14-alimenti,_pesci,Taccuino_Sanitatis,_Casanatense_4182..jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Video YouTube (fish-sauce-amber-bowl) · Cùng Mai Vào Bếp · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=ele1y7S8hP4"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Video YouTube (dua-cai-jar) · Cô Ba Bình Dương · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=tB5GzZFDdb4"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wellcome Collection (sem-fibrin-blood-clot) · David Gregory & Debbie Marshall · cc-by",
+      "url": "https://wellcomecollection.org/works/t5mjuc3e"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wellcome Collection (sem-blood-clot-red-cells-fibrin) · David Gregory & Debbie Marshall · cc-by",
+      "url": "https://wellcomecollection.org/works/z8me89cj"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Casquet de pell, segle XIII aC. Mina de sal de Hallstatt · Joanbanjo · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Casquet_de_pell,_segle_XIII_aC._Mina_de_sal_de_Hallstatt.JPG"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Baelo Claudia,factoria de salazones · PEPE GADEIRAS · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Baelo_Claudia,factoria_de_salazones.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "A-Hallstatt-Treppe-2 Stiege aus der Bronzezeit · Balou46 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A-Hallstatt-Treppe-2_Stiege_aus_der_Bronzezeit.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Rasqueta de fusta per a ajuntar els trossets de sal, mina de sal, Hallstatt · Joanbanjo · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rasqueta_de_fusta_per_a_ajuntar_els_trossets_de_sal,_mina_de_sal,_Hallstatt.JPG"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Recipient per a cuinar i cullerot amb restes de puré, mina de sal de Hallstatt · Joanbanjo · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Recipient_per_a_cuinar_i_cullerot_amb_restes_de_pur%C3%A9,_mina_de_sal_de_Hallstatt.JPG"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Factoría de salazones romana Reconstrucción limpio · Falconaumanni · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Factor%C3%ADa_de_salazones_romana_Reconstrucci%C3%B3n_limpio.png"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Amphora for Garum stamped Sextus Domitius · Ian Alexander · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Amphora_for_Garum_stamped_Sextus_Domitius.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Red onion plasmolysis timelapse · Gabe Classon · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_onion_plasmolysis_timelapse.webm"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wellcome Collection (salt-mine-hammers-engraving-wellcome) · Brunner, Hans, 1813-1888., Herwegen, Peter, 1814-1893 · pdm",
+      "url": "https://wellcomecollection.org/works/ysv97ytb"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wellcome Collection (salzsiederei-salt-boiling-lithograph) · Brunner, Hans, 1813-1888., Herwegen, Peter, 1814-1893 · pdm",
+      "url": "https://wellcomecollection.org/works/tpscv6bv"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Wellcome Collection (salt-mine-workers-clothes-engraving) · Brunner, Hans, 1813-1888., Herwegen, Peter, 1814-1893 · pdm",
+      "url": "https://wellcomecollection.org/works/j8ezqgju"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Plasmolysis of red onion (Allium cepa) cells · Trương Minh Khải · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Plasmolysis_of_red_onion_(Allium_cepa)_cells.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Lactobacillus spp Sauerkraut 1 · A doubt · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lactobacillus_spp_Sauerkraut_1.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Đánh tiết canh · Viethavvh · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A1nh_ti%E1%BA%BFt_canh.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Tiết canh vịt · Lê Huỳnh Bộ · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ti%E1%BA%BFt_canh_v%E1%BB%8Bt.jpg"
+    },
+    {
+      "group": "Chiếc tủ lạnh đầu tiên",
+      "text": "Tiết canh 2 · Viethavvh · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ti%E1%BA%BFt_canh_2.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Video YouTube (pathe-indian-independence-day-1947) · British Pathé (kênh YouTube chính thức) · British Pathé, bản quyền",
+      "url": "https://www.youtube.com/watch?v=4ZXCiKqAzoc"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "The Met (piranesi-ponte-salario) · Giovanni Battista Piranesi · CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/366638"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Along the River During the Qingming Festival (detail of original) · Zhang Zeduan · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Prosperous Suzhou · Xu Yang · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Prosperous_Suzhou.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Louis XIV of France · Hyacinthe Rigaud · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Prise de la Bastille · Jean-Pierre Houël · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Catalan Atlas BNF Sheet 6 Western Sahara · attributed to Abraham Cresques · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Western_Sahara.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Marche sel · Yann (talk) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Gandhi at Dandi, 5 April 1930 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (bombay-chronicle-1930-04-08) · unknown · chưa rõ giấy phép",
+      "url": "https://archive.org/details/india.history.resource.8246/page/n0"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (bombay-chronicle-1930-05-06) · unknown · chưa rõ giấy phép",
+      "url": "https://archive.org/details/india.history.resource.8273/page/n0"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Rubbing of a tomb brick relief depicting salt production Eastern Han period (25-220 CE) Sichuan Province China · Mary Harrsch · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rubbing_of_a_tomb_brick_relief_depicting_salt_production_Eastern_Han_period_(25-220_CE)_Sichuan_Province_China.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Salt riot moscow 1648 · Ernest Lissner (1874-1941) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Salt_riot_moscow_1648.jpeg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Vsehsvyatsky stone bridge. End of XVII century Moscow · Apollinary Vasnetsov · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Vsehsvyatsky_stone_bridge._End_of_XVII_century_Moscow.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Olearius Moscow · Adam Olearius · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Olearius_Moscow.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Olearius mp · Adam Olearius · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Olearius_mp.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "\"Famille de paysans\", Louis Le Nain, vers 1642. Musée du Louvre. (35366252844) · Grégory Lejeune · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:%22Famille_de_paysans%22,_Louis_Le_Nain,_vers_1642._Mus%C3%A9e_du_Louvre._(35366252844).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Saigon - Manufacture d'Opium · Unknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Saigon_-_Manufacture_d%27Opium.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Porta Salaria (Rome) (77563878) · Giuseppe Vasi · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Porta_Salaria_(Rome)_(77563878).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (aobotu-shanglu-jianyan-spread) · Trần Xuân 陳椿, 熬波圖 (1334), bản chép Tứ khố toàn thư (thế kỷ 18) · Public domain",
+      "url": "https://archive.org/details/06047710.cn"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (yantielun-juan1-ming-1554) · Hoàn Khoan 桓寬, 鹽鐵論; bản khắc Minh, Trương Chi Tượng chú (IA ghi 1554), · Public domain",
+      "url": "https://archive.org/details/nlc-892-312002002788-402940"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (guanzi-haiwang-ch72) · 管子 quyển 22, thiên 海王第七十二; bản Tứ khố toàn thư (thế kỷ 18) · Public domain",
+      "url": "https://archive.org/details/06081566.cn"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Tombouctou-Le sel en barres arrive par caravanes · Edmond Fortier (Collection Générale Fortier, Dakar), khoảng 1905–1906 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tombouctou-Le_sel_en_barres_arrive_par_caravanes.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Hanoï - Rue Paul Bert · Pierre Dieulefils, khoảng 1900–1910 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hano%C3%AF_-_Rue_Paul_Bert.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Tombouctou-Le Marché-Vente du sel (AOF) · François-Edmond Fortier · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tombouctou-Le_March%C3%A9-Vente_du_sel_(AOF).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "AVasnetsov market 17th century · Apollinary Vasnetsov · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:AVasnetsov_market_17th_century.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Mahatma & Sarojini Naidu 1930 · Unknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Mahatma_%26_Sarojini_Naidu_1930.JPG"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Gandhi during the Salt March 30 C2-12-105 n · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gandhi_during_the_Salt_March_30_C2-12-105_n.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Gandhi during the Salt March · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gandhi_during_the_Salt_March.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Gandhi et Mme Sarojini Naïdu · Agence de presse Meurisse · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Indian Independence Day at the Red Fort (cropped) · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Indian_Independence_Day_at_the_Red_Fort_(cropped).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Vedaranyam salt march, April 1930 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Vedaranyam_salt_march,_April_1930.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "PM Nehru addresses the nation from the Red Fort on 15 August 1947 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:PM_Nehru_addresses_the_nation_from_the_Red_Fort_on_15_August_1947.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Nadavara Community Salt Satyagraha Ankola · Manoj K Kotemane · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nadavara_Community_Salt_Satyagraha_Ankola.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Sobornoe Ulozhenie · không rõ · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Sobornoe_Ulozhenie.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Sobornoe ulozhenie (Ferapontov) · user:shakko · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sobornoe_ulozhenie_(Ferapontov).jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Godrej & Boyce, Delhi on 15 Aug 1947 · Photo Division, Govt. of India · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Godrej_%26_Boyce,_Delhi_on_15_Aug_1947.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Salt Satyagraha · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Salt_Satyagraha.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Wellcome Collection (ming-materia-dietetica-salt-brine-making) · Anonymous · pdm",
+      "url": "https://wellcomecollection.org/works/kzqrr42q"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (lettres-patentes-remplacement-gabelle-1790) · Imprimerie royale, Paris 1790 · Public domain",
+      "url": "https://archive.org/details/lettrespatentesd00fran_30/page/n0"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (decret-sur-la-gabelle-1789) · Assemblée nationale 1789 · Public domain",
+      "url": "https://archive.org/details/dcretsurlagabell00fran/page/n0"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (bail-general-fermes-gabelles-1645) · Imprimerie Pierre Rocolet? (Paris 1645) · Public domain",
+      "url": "https://archive.org/details/bailgeneraldesfe00fran/page/n4"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Wellcome Collection (thomson-cochinchina-stilt-houses-1867) · John Thomson · cc-by",
+      "url": "https://wellcomecollection.org/works/g474zfre"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Facial Chronicle - b.23, p. 244 · Anonymous Russian manuscript illuminators, 1560-1570s Facial Chronicle · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Facial_Chronicle_-_b.23,_p._244.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Internet Archive (bombay-salt-department-report-1925) · Government of Bombay · Public domain",
+      "url": "https://archive.org/details/india.history.resource.109413/page/n0"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "Sambhar lake a salted bed · Kalidas Singh · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambhar_lake_a_salted_bed.jpg"
+    },
+    {
+      "group": "Muối và quyền lực",
+      "text": "The Met (raffet-smugglers-beranger-1836) · Auguste Raffet · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/830949"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-denarius-scaurus) · unknown · CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/248030"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-denarius-octavian) · unknown · CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/248036"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Last Supper - Leonardo Da Vinci - High Resolution 32x16 · Leonardo da Vinci · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Giampietrino-Last-Supper-ca-1520 · Giampietrino · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Giampietrino-Last-Supper-ca-1520.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Santa Maria delle Grazie (Milan) · Yair Haklai · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_(Milan).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Bloch-SermonOnTheMount · Carl Bloch · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bloch-SermonOnTheMount.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Leningrad Codex Folio 474a · Shmuel ben Ya'akov · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_474a.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-holy-man-two-disciples-ca1640) · unknown · CC0",
+      "url": "https://www.metmuseum.org/art/collection/search/452818"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Chinois vendant des pétards à l'époque de la fête du Têt, dans le quartier sino-annamite - A5538 · Busy Léon · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chinois_vendant_des_p%C3%A9tards_%C3%A0_l%27%C3%A9poque_de_la_f%C3%AAte_du_T%C3%AAt,_dans_le_quartier_sino-annamite_-_A5538.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "La façade d'une maison aisée, décorée d'images peintes, au moment de la fête du Têt - A5555 · Busy Léon · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:La_fa%C3%A7ade_d%27une_maison_ais%C3%A9e,_d%C3%A9cor%C3%A9e_d%27images_peintes,_au_moment_de_la_f%C3%AAte_du_T%C3%AAt_-_A5555.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Leningrad Codex Folio 086b · Shmuel ben Ya'akov (người chép) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_086b.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Saliera Cellini Vienna 18 04 2013 01 B · Vassil · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Saliera_Cellini_Vienna_18_04_2013_01_B.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Benvenuto Cellini's Salt Cellar (44278033944) · Dr. Alexey Yakovlev · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Benvenuto_Cellini%27s_Salt_Cellar_(44278033944).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Trajan's Column - NMR - panel 057 A · Joe Mabel · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_-_NMR_-_panel_057_A.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Shuowen Jiezi Zhu, page 1 · Duan Yucai · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Shuowen_Jiezi_Zhu,_page_1.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Chandogya Upanishad sample i, Samaveda, Sanskrit, Devanagari script, 1865 CE manuscript · Ms Sarah Welch · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_sample_i,_Samaveda,_Sanskrit,_Devanagari_script,_1865_CE_manuscript.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Tissot Drawing 320 The priests 1 Chronicles 24 1 for Brunoff 336 Les prètres · James Tissot · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_320_The_priests_1_Chronicles_24_1_for_Brunoff_336_Les_pr%C3%A8tres.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The front page of Technique du peuple annamite · Henri Joseph Oger · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:The_front_page_of_Technique_du_peuple_annamite.png"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Internet Archive (tiangong-kaiwu-hailu-jianlian) · Tống Ứng Tinh 宋應星, 天工開物 (1637), quyển thượng, 作鹹 · Public domain",
+      "url": "https://archive.org/details/02095376.cn"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Internet Archive (shuowen-lu-yan-entries-spread) · Hứa Thận 許慎, 說文解字 quyển 12 thượng, bản Tứ khố toàn thư · Public domain",
+      "url": "https://archive.org/details/06050621.cn"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "id.rijksmuseum.nl (claesz-still-life-with-a-salt-rijksmuseum) · Pieter Claesz, Stilleven met een zoutvat (SK-A-4839), Rijksmuseum · Public domain",
+      "url": "https://id.rijksmuseum.nl/200109182"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Aleppo Codex (Deut) · Shlomo ben Buya'a · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Mice's wedding, Dong Ho picture, paper - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC05290 · Daderot · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mice%27s_wedding,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05290.JPG"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Santa Maria delle Grazie (Milan) - bombardamento del 1943 · Unknown authorUnknown author · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_(Milan)_-_bombardamento_del_1943.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-encampment-of-yogis-1660) · India (Deccan, Aurangabad?) · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/37880"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (rousseau-still-life-with-ham-1870s) · Philippe Rousseau · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/437513"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-saladier-1728) · Jean-Baptiste Guillibaud · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/194353"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-sauceboat-1750) · Joseph Richardson Sr. · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/7214"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "An Nam Dai Quoc Hoa Do by Jean Louis Taberd 1838 · Taberd, Jean-Louis (1794-1840) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:An_Nam_Dai_Quoc_Hoa_Do_by_Jean_Louis_Taberd_1838.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Cenacolo Vinciano, Santuario di Santa Maria delle Grazie, Milano -detail- (30736321971) · Dimitris Kamaras from Athens, Greece · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cenacolo_Vinciano,_Santuario_di_Santa_Maria_delle_Grazie,_Milano_-detail-_(30736321971).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Wellcome Collection (ming-materia-dietetica-salt) · Anonymous · pdm",
+      "url": "https://wellcomecollection.org/works/x674fcq4"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Wellcome Collection (ming-materia-dietetica-brine) · Anonymous · pdm",
+      "url": "https://wellcomecollection.org/works/k6eax4mv"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Rooster and hen, Dong Ho picture, paper - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC05287 · Daderot · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rooster_and_hen,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05287.JPG"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Saltzburgk - btv1b53178862t (2 of 2) · Braun, Georg (1541-1622). Éditeur scientifique · không rõ",
+      "url": "https://commons.wikimedia.org/wiki/File:Saltzburgk_-_btv1b53178862t_(2_of_2).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Jan Brueghel the Elder - The Sermon on the Mount - Google Art Project · Jan Brueghel the Elder · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Sermon_on_the_Mount_-_Google_Art_Project.jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-boys-assist-sage-vishvamitra-1780) · Nainsukh · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/37956"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "The Met (met-hermitage-of-bharadvaja-1780) · India (Kangra, Himachal Pradesh) · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/37955"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Saltzburgk - btv1b53178862t (1 of 2) · Braun, Georg (1541-1622). Éditeur scientifique · không rõ",
+      "url": "https://commons.wikimedia.org/wiki/File:Saltzburgk_-_btv1b53178862t_(1_of_2).jpg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "鹽-bigseal · Digital file creation, see the contributor names shown in the “User” c · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%B9%BD-bigseal.svg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "鹽-seal · Digital file creation, see the contributor names shown in the “User” c · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%B9%BD-seal.svg"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Internet Archive (lewis-short-1879-sal-page) · Lewis & Short (Harper 1879) · Public domain",
+      "url": "https://archive.org/details/latindictionaryf00andr/page/n1636"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Internet Archive (lewis-short-1879-salarium-page) · Lewis & Short (Harper 1879) · Public domain",
+      "url": "https://archive.org/details/latindictionaryf00andr/page/n1637"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Internet Archive (chandogya-upanishad-1849-page) · Asiatic Society of Bengal 1849 · Public domain",
+      "url": "https://archive.org/details/in.ernet.dli.2015.344776/page/n14"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Wellcome Collection (wellcome-pandit-prayer-beads) · không rõ · pdm",
+      "url": "https://wellcomecollection.org/works/hanmpr3v"
+    },
+    {
+      "group": "Muối trong ngôn ngữ và tín ngưỡng",
+      "text": "Wellcome Collection (wellcome-ms-indic37-isa-upanisad) · không rõ · cc-by",
+      "url": "https://wellcomecollection.org/works/q3ejsjwy"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Video YouTube (catl-naxtra-sodium-ion-official) · CATL (kênh YouTube chính thức @CATLOfficial) · YouTube standard license, bản quyền CATL",
+      "url": "https://www.youtube.com/watch?v=diX84S4NFjE"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Video YouTube (young-deer-salt-lick) · Where Wendy Travels, Where Wendy Creates · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=9sUIlEUhLNM"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (appert-art-de-conserver-1810-title) · Appert, Nicolas, 1750-1841; University of Leeds. Library · Public domain",
+      "url": "https://archive.org/details/b2153276x/page/n2"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (appert-1810-plate-bottling-tools) · Appert, Nicolas, 1750-1841; University of Leeds. Library · Public domain",
+      "url": "https://archive.org/details/b2153276x/page/n6"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Library of Congress (lunch-counter-raymondville-1939) · Lee, Russell, 1903-1986, photographer · No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Ph",
+      "url": "https://www.loc.gov/item/2017739016/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Assignat de cinquante livres 1792 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Assignat_de_cinquante_livres_1792.jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Bataille de Fleurus, 26 juin 1794, par Jean-Baptiste Mauzaisse (Château de Versailles) · Jean-Baptiste Mauzaisse · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bataille_de_Fleurus,_26_juin_1794,_par_Jean-Baptiste_Mauzaisse_(Ch%C3%A2teau_de_Versailles).jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "pmc.ncbi.nlm.nih.gov (harnack-circulation-2017-p1) · Harnack LJ et al., Circulation 2017;135:1775–1783 · CC BY-NC-ND 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5417577/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "iris.who.int (who-guideline-sodium-2012-cover) · World Health Organization · CC BY-NC-SA 3.0 IGO",
+      "url": "https://iris.who.int/handle/10665/77985"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "iris.who.int (steps-2021-vietnam-cover) · World Health Organization Viet Nam; Bộ Y tế · CC BY-NC-SA 3.0 IGO",
+      "url": "https://iris.who.int/handle/10665/380405"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (buy-an-electric-refrigerator-1926) · Electric League of Pittsburgh (1926); Prelinger Archives, bản in 35mm  · Public domain",
+      "url": "https://archive.org/details/buy_an_electric_refrigerator_1926"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Library of Congress (salt-industry-syracuse-1905) · Detroit Publishing Co., [1905?] · No known restrictions on publication",
+      "url": "https://www.loc.gov/pictures/item/2016805432/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Library of Congress (retsof-salt-mine-motor-train-1907) · H. C. White Co., 1907 (stereograph) · No known restrictions on publication",
+      "url": "https://www.loc.gov/pictures/item/2018651761/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Library of Congress (retsof-salt-mine-breaker-house-1907) · H. C. White Co., 1907 (stereograph) · No known restrictions on publication",
+      "url": "https://www.loc.gov/pictures/item/2018651762/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Library of Congress (boys-restaurant-table-raymondville-1939) · Russell Lee, U.S. Farm Security Administration, 2/1939 · No known restrictions",
+      "url": "https://www.loc.gov/pictures/item/2017739017/"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Morton's Salt ad, 1916 · Morton Salt Company, quảng cáo báo 17/6/1916 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Morton%27s_Salt_ad,_1916.jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "SS Dunedin by Frederick Tudgay · Frederick Tudgay · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:SS_Dunedin_by_Frederick_Tudgay.JPG"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "SS Dunedin loading 1882 · The original uploader was Winstonwolfe at English Wikipedia. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:SS_Dunedin_loading_1882.JPG"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (salt-mine-headframe-1940s) · Salt from the Earth (phim giáo dục ~1940s, Prelinger Archives) · Public domain",
+      "url": "https://archive.org/details/0117_Salt_from_the_Earth_07_15_38_00"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (durand-patent-1810-cover) · Peter Durand / Great Seal Patent Office · Public domain",
+      "url": "https://archive.org/details/b30752334/page/n0"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Internet Archive (durand-patent-1810-p1) · Peter Durand · Public domain",
+      "url": "https://archive.org/details/b30752334/page/n2"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "The Met (schuetz-soldiers-cooking-1798) · Heinrich Joseph Schütz · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/739322"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "The Met (schuetz-soldiers-cooking-1798-b) · Heinrich Joseph Schütz · CC0 Met Open Access",
+      "url": "https://www.metmuseum.org/art/collection/search/739318"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Gesellschaft Lindes Eismaschinen 1880 · Julie Ceccaldi · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gesellschaft_Lindes_Eismaschinen_1880.jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Ges. für Markt- und Kühlhallen 1898 · Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ges._f%C3%BCr_Markt-_und_K%C3%BChlhallen_1898.JPG"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Lebensmitteleinzelhandel in den 1950er · No machine-readable author provided. Jty assumed (based on copyright c · CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Lebensmitteleinzelhandel_in_den_1950er.jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Salt Lick (140362303) · J Doll · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salt_Lick_(140362303).jpeg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "1955 - Food Fair - 5 Aug MC - Allentown PA · Unknown authorUnknown author Self-scanned · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:1955_-_Food_Fair_-_5_Aug_MC_-_Allentown_PA.jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "A person carrying a can of Karo syrup at Bergs Supermarket, circa 1950 (6326800049) · OSU Special Collections & Archives : Commons · No restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:A_person_carrying_a_can_of_Karo_syrup_at_Bergs_Supermarket,_circa_1950_(6326800049).jpg"
+    },
+    {
+      "group": "Muối mất ngôi",
+      "text": "Cell room of a chlorine-caustic soda plant · McGraw-Hill Pub. Co. (Albany, N.Y.) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Cell_room_of_a_chlorine-caustic_soda_plant.JPG"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Video YouTube (bothrops-jararaca) · Hungaro Nomads · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=RR6rD9pJEDY"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-glomerulus-sem) · David Gregory & Debbie Marshall · CC BY",
+      "url": "https://wellcomecollection.org/works/h2parxes/images?id=bfjqmyfs"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-glomerulus-tubules-sem) · David Gregory & Debbie Marshall · CC BY",
+      "url": "https://wellcomecollection.org/works/qpdrjk2d/images?id=fqpcgy6a"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-kidney-stone-a) · Sergio Bertazzo, Imperial College London; Dominique Bazin, UPMC; Chant · CC BY",
+      "url": "https://wellcomecollection.org/works/auv5mywn/images?id=c9bhz4v5"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-osteoporosis-sem) · David Gregory & Debbie Marshall · CC BY",
+      "url": "https://wellcomecollection.org/works/w5ne9uc9/images?id=vjzqkp6n"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-hales-horse-experiment-REFONLY) · Cuzzort · INC",
+      "url": "https://wellcomecollection.org/works/km4x3rye/images?id=mksytnwg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (wellcome-normal-bone-sem) · Debbie Marshall · CC BY",
+      "url": "https://wellcomecollection.org/works/r8u5wxkv/images?id=cxudbgfw"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (hales-haemastaticks-1733-title) · Hales, Stephen, 1677-1761 · Public domain",
+      "url": "https://archive.org/details/b3052815x_0002/page/n8"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "kdigo.org (kdigo-2024-ckd-guideline-cover) · KDIGO · chưa rõ giấy phép",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (eustachi-tabula-prima-kidneys-1714) · Eustachi, Bartolomeo, -1574 · Public domain",
+      "url": "https://archive.org/details/b3045279x/page/n47"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (eustachi-tabula-secunda-kidneys-1714) · Eustachi, Bartolomeo, -1574 · Public domain",
+      "url": "https://archive.org/details/b3045279x/page/n51"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "EMpylori · Yutaka Tsutsumi, Fujita Health University · Copyrighted free use",
+      "url": "https://commons.wikimedia.org/wiki/File:EMpylori.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Hypertensiveretinopathy · Frank Wood · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hypertensiveretinopathy.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Intracerebral hemorrage (CT scan) · Glitzy queen00 (en.wikipedia) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Intracerebral_hemorrage_(CT_scan).jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Library of Congress (stockholm-kungstradgarden-photochrom-1890s) · Photoglob Zürich / Detroit Publishing Co., khoảng 1890–1900 (photochro · No known restrictions on publication",
+      "url": "https://www.loc.gov/pictures/item/2001700741/"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "pmc.ncbi.nlm.nih.gov (hyperkalemia-ecg-peaked-t-REFONLY) · Cureus 2020;12(8):e9858, Figure 3 · CC BY 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7500713/"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Combinpedal · James Heilman, MD · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Combinpedal.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "who.int (who-global-report-hypertension-2023-cover) · World Health Organization 2023 · CC BY-NC-SA 3.0 IGO",
+      "url": "https://www.who.int/publications/i/item/9789240081062"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "bork.embl.de (wilck-2017-nature-gut-commensal-01) · Wilck và cs., Nature 551: 585–589 (2017); bản PDF trên trang EMBL · chưa rõ giấy phép",
+      "url": "https://www.bork.embl.de/publication/pdf/29143823.pdf"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Mares and foals with an unfigured background (England,1762) - George Stubbs (1724 - 1806) (24880487840) · George Stubbs, Mares and Foals (1762) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Mares_and_foals_with_an_unfigured_background_(England,1762)_-_George_Stubbs_(1724_-_1806)_(24880487840).jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Histopathology of renal arteriolar hyalinosis · Mikael Häggström, M.D., 2021 · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_renal_arteriolar_hyalinosis.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "HyperK7.6 · James Heilman, MD, 2011 · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HyperK7.6.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "pmc.ncbi.nlm.nih.gov (kleinewietfeld-2013-nature-th17-p1) · Kleinewietfeld M, Manzel A, … Hafler DA (Nature 2013;496:518–522) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746493/"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "pmc.ncbi.nlm.nih.gov (faraco-2018-nat-neurosci-p1) · Faraco G, … Iadecola C (Nat Neurosci 2018;21:240–249) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6207376/"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Video YouTube (salt-on-kitchen-scale) · 沛禮國際Polit · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=aV1H2vL0h4Q"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (hales-haemastaticks-title-1740) · Stephen Hales · Public domain",
+      "url": "https://archive.org/details/staticaless02hale/page/n6"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (hales-royal-society-imprimatur-1733) · Stephen Hales · Public domain",
+      "url": "https://archive.org/details/staticaless02hale/page/n5"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (hales-haemastaticks-p2-glass-tube) · Stephen Hales · Public domain",
+      "url": "https://archive.org/details/staticaless02hale/page/n53"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Internet Archive (hales-haemastaticks-p1-mare-tied) · Stephen Hales · Public domain",
+      "url": "https://archive.org/details/staticaless02hale/page/n52"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Iron lung CDC · Photo Credit: · không rõ",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (ming-materia-dietetica-salted-fish) · Anonymous · pdm",
+      "url": "https://wellcomecollection.org/works/zymn76b5"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (hales-portrait-vignette-experiments) · Thomas Hudson, James Hopwood the Elder · pdm",
+      "url": "https://wellcomecollection.org/works/wbz7fgsr"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (marey-sphygmomanometer) · không rõ · pdm",
+      "url": "https://wellcomecollection.org/works/t5zjgpx8"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wellcome Collection (dropsy-man-dictating-will) · không rõ · pdm",
+      "url": "https://wellcomecollection.org/works/a2s4g3zu"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Iron Lung ward-Rancho Los Amigos Hospital · Food and Drug Administration · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Lung_ward-Rancho_Los_Amigos_Hospital.gif"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wikimedia Commons (h-pylori-gastritis) · Patho · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHelicobacter_pylori_in_a_case_of_gastritis.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wikimedia Commons (hadza-hunter-gatherers) · Erasmus Kamugisha · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHadza_tribe_men.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wikimedia Commons (tsukemono-nishiki-market) · LeLaisserPasserA38 · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3ATsukemonoNishiki.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Wikimedia Commons (weill-cornell-medicine) · Kenneth C. Zirkel · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AWeill_Cornell_Medicine_at_1300_York_Avenue_NYC.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "KolfDrumKidney · Werner Groß · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:KolfDrumKidney.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Artificial kidney (Kolff type) in operation · United States Army · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Artificial_kidney_(Kolff_type)_in_operation.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "(2019.08.26) Equipamentos do Centro de Hemodialise (48624741138) · Prefeitura de Itapevi from Itapevi, Brasil · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:(2019.08.26)_Equipamentos_do_Centro_de_Hemodialise_(48624741138).jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "Caroline Institute 1906 Stockholm · Unknown photographer (scanned by Ristesson Ent.) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Caroline_Institute_1906_Stockholm.jpg"
+    },
+    {
+      "group": "Ăn quá nhiều muối",
+      "text": "St Mary,Teddington · Jonathan Cardy · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:St_Mary,Teddington.JPG"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Library of Congress (fsa-doctor-blood-pressure-1940) · Lee, Russell, 1903-1986, photographer · No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Ph",
+      "url": "https://www.loc.gov/item/2017787507/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Postoyano Feb 2001 1 (2) · Cmacauley · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Postoyano_Feb_2001_1_(2).jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Piau Nov 1998 · Cmacauley · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Piau_Nov_1998.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "hdl.handle.net (pure-nejm-2014-p1) · O'Donnell M et al., N Engl J Med 2014;371:612–623 · chưa rõ giấy phép – trang tạp chí NEJM",
+      "url": "http://hdl.handle.net/10394/15876"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "hdl.handle.net (ssass-nejm-2021-author-manuscript-p1) · Neal B et al., N Engl J Med 2021;385:1067–1077 (accepted manuscript) · CC BY-NC-ND 4.0",
+      "url": "http://hdl.handle.net/1959.4/unsworks_77679"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "iris.who.int (who-guideline-lower-sodium-salt-substitutes-2025-cover) · World Health Organization · CC BY-NC-SA 3.0 IGO",
+      "url": "https://iris.who.int/handle/10665/380227"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Library of Congress (coast-guard-health-mission-alaska-1955) · U.S. Coast Guard, 1955 · No known restrictions on publication",
+      "url": "https://www.loc.gov/pictures/item/2004665203/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Library of Congress (duke-university-stadium-crowd-1939) · Marion Post Wolcott, U.S. Farm Security Administration, 11/1939 · No known restrictions",
+      "url": "https://www.loc.gov/pictures/item/2017801881/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "pmc.ncbi.nlm.nih.gov (he-2014-bmj-open-salt-england-p1) · He FJ, Pombo-Rodrigues S, MacGregor GA (BMJ Open 2014;4:e004549) · CC BY-NC 3.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3987732/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "pmc.ncbi.nlm.nih.gov (intersalt-bmj-1988-p1) · Intersalt Cooperative Research Group (BMJ 1988;297:319–328) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1834069/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "pubmed.ncbi.nlm.nih.gov (dash-sodium-nejm-2001-pubmed) · Sacks FM, Svetkey LP, … DASH-Sodium Collaborative Research Group (NEJM · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11136953/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "pubmed.ncbi.nlm.nih.gov (kempner-1948-am-j-med-pubmed) · Kempner W (Am J Med 1948;4:545–577) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18909456/"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Aerial View of Brookhaven National Laboratory · ENERGY.GOV · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Brookhaven_National_Laboratory.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Tsukishima, Tokyō - 1954 - Kimura Ihei · Kimura Ihei · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tsukishima,_Toky%C5%8D_-_1954_-_Kimura_Ihei.png"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Pekka-Puska-1972 · AnonymousUnknown author / Helsingin Sanomat · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pekka-Puska-1972.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Wikimedia Commons (mcmaster-university-health-sciences) · Dillan Payne · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMcMaster_University_Health_Sciences_Building%2C_September_20_2025.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Wikimedia Commons (queen-mary-university-london) · CAPTAIN RAJU · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AQueen_Mary_University_of_London_in_2025.01.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Wikimedia Commons (university-of-alberta-old-arts) · Ansony89 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AUniversity_of_Alberta%27s_Old_Arts_Building%2C_August_2024.jpg"
+    },
+    {
+      "group": "Một thế kỷ tranh cãi",
+      "text": "Portrait of a female farmer in Ōmagari Akita Japan - August 1953 - Kimura Ihei · Ihei Kimura · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_female_farmer_in_%C5%8Cmagari_Akita_Japan_-_August_1953_-_Kimura_Ihei.png"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wellcome Collection (wellcome-kidney-stone-b) · Sergio Bertazzo, Imperial College London; Dominique Bazin, UPMC; Chant · CC BY",
+      "url": "https://wellcomecollection.org/works/a8fpfuwx/images?id=hu4dhk2z"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Library of Congress (photochrom-kandersteg-swiss-village) · unknown · No known restrictions on reproduction.",
+      "url": "https://www.loc.gov/item/2001701339/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Library of Congress (detroit-michigan-griswold-st-1900) · Detroit Publishing Co., copyright claimant · No known restrictions on publication.",
+      "url": "https://www.loc.gov/item/2025164741/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Library of Congress (school-children-throat-exam-1920) · Hine, Lewis Wickes, 1874-1940, photographer · No known restrictions on publication. For information, see \"American National Red Cross photograph collection,\" https://",
+      "url": "https://www.loc.gov/item/2025166488/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "nhathuoclongchau.com.vn (oresol-245-dhg-product) · ảnh sản phẩm của trang bán hàng/nhà sản xuất · chưa rõ giấy phép",
+      "url": "https://nhathuoclongchau.com.vn/thuoc/oresol-245-dhg-20-goi-27857.html"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "dhgpharma.com.vn (oresol-245-dhg-manufacturer) · ảnh sản phẩm của trang bán hàng/nhà sản xuất · chưa rõ giấy phép",
+      "url": "https://dhgpharma.com.vn/en/product/gastrointestinal-hepatobiliary/oresol"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Digital kitchen scale KE 901-0330 · Raimond Spekking · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Digital_kitchen_scale_KE_901-0330.jpg"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "iris.who.int (who-guideline-salt-iodine-2014-cover) · World Health Organization · CC BY-NC-SA 3.0 IGO",
+      "url": "https://iris.who.int/handle/10665/136908"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Library of Congress (mortons-salt-plain-or-iodized-sign-fsa) · U.S. Farm Security Administration / Office of War Information, 1935–19 · No known restrictions",
+      "url": "https://www.loc.gov/pictures/item/2017862704/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "datafiles.chinhphu.vn (nghi-dinh-09-2016-nd-cp-p1) · Chính phủ Việt Nam (Cổng Thông tin điện tử Chính phủ), 28/01/2016 · Public domain",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/09.signed.pdf"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Internet Archive (defects-drafted-men-1920-simple-goiter-table18) · Love & Davenport, Defects Found in Drafted Men (War Department, 1920), · Public domain",
+      "url": "https://archive.org/details/9502639.nlm.nih.gov"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wellcome Collection (interlaken-institution-for-cretins-wood-engraving) · Khuyết danh, khắc gỗ giữa thế kỷ 19; Wellcome Collection V0012768 · Public Domain Mark",
+      "url": "https://wellcomecollection.org/works/vcptgusd"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "marinedebris.noaa.gov (noaa-plastic-fragments-pile) · NOAA Marine Debris Program · Public domain",
+      "url": "https://marinedebris.noaa.gov/what-marine-debris/microplastics"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "viendinhduong.vn (vien-dinh-duong-logo) · Viện Dinh dưỡng Quốc gia · chưa rõ giấy phép – logo tổ chức",
+      "url": "https://viendinhduong.vn/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "pubmed.ncbi.nlm.nih.gov (he-macgregor-2006-hypertension-pubmed) · He FJ, MacGregor GA (Hypertension 2006;48:861–869) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17000923/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "pubmed.ncbi.nlm.nih.gov (valtin-2002-ajp-8x8-pubmed) · Valtin H (Am J Physiol Regul Integr Comp Physiol 2002;283:R993–R1004) · chưa rõ giấy phép",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12376390/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "pmc.ncbi.nlm.nih.gov (clark-2018-jama-ckd-wit-pmc) · Clark WF, Sontrop JM, … Garg AX (JAMA 2018;319:1870–1879) · chưa rõ giấy phép",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6583759/"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "ign.org (ign-iodine-scorecard-map-2021-full) · Iodine Global Network · CC BY-NC-SA",
+      "url": "https://ign.org/app/uploads/2023/04/IGN_Global_Scorecard_MAP_2021_SAC_-_7_May_2021.pdf"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wellcome Collection (ribera-man-with-goitre-1622) · Jusepe de Ribera · pdm",
+      "url": "https://wellcomecollection.org/works/zngqpgmu"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wellcome Collection (three-people-with-goitre-1787) · không rõ · pdm",
+      "url": "https://wellcomecollection.org/works/suxkvpmx"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wellcome Collection (cholera-saline-injection-apparatus) · không rõ · pdm",
+      "url": "https://wellcomecollection.org/works/xmqh8ggz"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Internet Archive (family-dinner-table-1950) · Encyclopaedia Britannica Films / Edward C. Simmel (Prelinger Archives) · Public domain",
+      "url": "https://archive.org/details/0248_Date_With_Your_Family_A_E00190_19_29_54_00"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wikimedia Commons (dartmouth-hall-c1900-loc) · Detroit Publishing Co. · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File%3ADartmouth_Hall%2C_Dartmouth_College%2C_by_Detroit_Publishing_Co.%2C_c._1900_-_master-pnp-det-4a00000-4a08000-4a08300-4a08321a.tif"
+    },
+    {
+      "group": "Dùng muối cho đúng",
+      "text": "Wikimedia Commons (incheon-national-university) · Charlie1024 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File%3AIncheon_National_University_Jemulpo_Campus_Main_Building.jpg"
+    },
+    {
+      "group": "Kết",
+      "text": "Video YouTube (elephants-salt-lick-zimbabwe) · travel2unlimited · YouTube standard license",
+      "url": "https://www.youtube.com/watch?v=W7NCC-u2NtM"
+    },
+    {
+      "group": "Kết",
+      "text": "塩売り場 (3231984242) · 挪威 企鵝 · CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%A1%A9%E5%A3%B2%E3%82%8A%E5%A0%B4_(3231984242).jpg"
+    },
+    {
+      "group": "Tư liệu chung",
+      "text": "Video và hình dựng sẵn từ Envato Elements (giấy phép thương mại của kênh)",
+      "url": "https://elements.envato.com"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portrait Photograph, President John F. Kennedy. White House, 07-11-1963 - NARA - 194255 · Stoughton, Cecil (Cecil William), 1920-2008, Photographer · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_Photograph,_President_John_F._Kennedy._White_House,_07-11-1963_-_NARA_-_194255.tif"
+    },
+    {
+      "group": "Chân dung",
+      "text": "John F. Kennedy, White House photo portrait, looking up · White House Press Office (WHPO) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_photo_portrait,_looking_up.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Empedocles. Line engraving, 1580. Wellcome V0001766 · Wellcome Collection · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Empedocles._Line_engraving,_1580._Wellcome_V0001766.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Luca signorelli, basamento della cappella di san brizio, 1499-1502, empedocle 2 · Sailko · CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Luca_signorelli,_basamento_della_cappella_di_san_brizio,_1499-1502,_empedocle_2.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Aristotle Altemps Inv8575 · After Lysippos · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Grande Illustrazione del Lombardo Veneto Vol 3 Plinio Secondo 300dpi · Geoffrey (khắc 1859); Bien gửi, đã tách nền · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Melzi, Francesco; A portrait of Leonardo; c.1515-18 (Google Arts and Culture) · Attributed to Francesco Melzi · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Melzi,_Francesco;_A_portrait_of_Leonardo;_c.1515-18_(Google_Arts_and_Culture).jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Edmond Halley, 1656-1742, Astronomer Royal RMG BHC2734 · Godfrey Kneller · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Edmond_Halley,_1656-1742,_Astronomer_Royal_RMG_BHC2734.tiff"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Edmund Halley · Thomas Murray · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Edmund_Halley.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Luigi Galvani. Lithograph. Wellcome V0002155 · Wellcome Collection · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Luigi_Galvani._Lithograph._Wellcome_V0002155.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Luigi Galvani, oil-painting · Unidentified painter · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Luigi_Galvani,_oil-painting.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Alessandro Volta. Gaetano Bonatti inc · Gaetano Bonatti · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alessandro_Volta._Gaetano_Bonatti_inc.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Davy Humphry desk color Howard · Henry Howard (died 1847) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Davy_Humphry_desk_color_Howard.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Sir Humphry Davy, Bt by Thomas Phillips · Thomas Phillips · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Sir_Humphry_Davy,_Bt_by_Thomas_Phillips.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Humphry Davy by Turner crop · Charles Turner (1773-1857), Henry Howard (1769-1847) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Humphry_Davy_by_Turner_crop.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Jöns Jacob Berzelius x Olof Johan Södermark · Olof Johan Södermark · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:J%C3%B6ns_Jacob_Berzelius_x_Olof_Johan_S%C3%B6dermark.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portrait of Johann Rudolph Glauber Wellcome M0013765 · Wellcome Collection · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Johann_Rudolph_Glauber_Wellcome_M0013765.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Carl Vilhelm Scheele · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_Vilhelm_Scheele.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Carl vilhelm scheele · JensPersson · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_vilhelm_scheele.JPG"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Fritz Haber · The Nobel Foundation · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Fritz_Haber.png"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portret van Professor Fritz Haber, een chemicus uit Duitsland (foto 1918- 1934), SFA002023057 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Portret_van_Professor_Fritz_Haber,_een_chemicus_uit_Duitsland_(foto_1918-_1934),_SFA002023057.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Michael Faraday. Mezzotint by H. Cousins after T. Phillips, Wellcome V0006504 · Wellcome Collection · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Michael_Faraday._Mezzotint_by_H._Cousins_after_T._Phillips,_Wellcome_V0006504.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "M Faraday Th Phillips oil 1842 · Thomas Phillips · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:M_Faraday_Th_Phillips_oil_1842.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Svante Arrhenius 01 · Verlag von Wilhelm Engelmann Leipzig - Photogravure Meisenbach Riffart · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Svante_Arrhenius_01.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portrait of Svante Arrhenius - DPLA - 2e1c80b6b7fcff1013f5968517092753 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Svante_Arrhenius_-_DPLA_-_2e1c80b6b7fcff1013f5968517092753.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Kohlrausch et al WS1886-87 Würzburg · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Kohlrausch_et_al_WS1886-87_W%C3%BCrzburg.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Wilhelm Ostwald 01 · unknown. Scanned, image processed and uploaded by Kuebi = Armin Kübelb · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Ostwald_01.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Wilhelm Ostwald by Nicola Perscheid · Nicola Perscheid · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Ostwald_by_Nicola_Perscheid.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "John Joly · Alfred Werner · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Joly.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "René Quinton 1908 · Agence Rol · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Quinton_1908.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "M. René Quinton et Louis Barthou, Issy-les-Moulineaux, 7 septembre 08 - btv1b69110681 · Agence Rol. Agence photographique (commanditaire) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:M._Ren%C3%A9_Quinton_et_Louis_Barthou,_Issy-les-Moulineaux,_7_septembre_08_-_btv1b69110681.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Rachel-Carson · U.S. Fish and Wildlife Service · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (overton_charles_nlm) · unknown (Hygiea v.95, halftone) · chưa rõ giấy phép",
+      "url": "http://resource.nlm.nih.gov/101436753"
+    },
+    {
+      "group": "Chân dung",
+      "text": "John Zachary Young 1978c · unknown · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Zachary_Young_1978c.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (hodgkin_alan_nlm) · unknown · chưa rõ giấy phép",
+      "url": "http://resource.nlm.nih.gov/101418695"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Alan Lloyd Hodgkin nobel · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Alan_Lloyd_Hodgkin_nobel.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (huxley_andrew_nlm-head) · unknown · chưa rõ giấy phép",
+      "url": "http://resource.nlm.nih.gov/101419353"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (huxley_andrew_nlm-lab) · unknown · chưa rõ giấy phép",
+      "url": "http://resource.nlm.nih.gov/101419356"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Andrew Fielding Huxley nobel · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Andrew_Fielding_Huxley_nobel.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portrait of S. Ringer. Wellcome M0010501 · Wellcome Collection · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_S._Ringer._Wellcome_M0010501.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Skou2008 · Lars Kruse · CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Skou2008.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Portrait of Clausius · Credit Line: AIP Emilio Segrè Visual Archives, Lande Collection · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Clausius.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Prout William painting · Henry Wyndham Phillips, 1820 - 1868 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Prout_William_painting.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "liberalarts.utexas.edu (zakon_harold_utaustin) · University of Texas at Austin · chưa rõ giấy phép",
+      "url": "https://liberalarts.utexas.edu/cps/faculty/zakonhh"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Claude Bernard CIPB0082 · Truchelut (Photographe) Meyer (Graveur) · Licence Ouverte",
+      "url": "https://commons.wikimedia.org/wiki/File:Claude_Bernard_CIPB0082.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Claude Bernard CIPC0181 · unknown · Licence Ouverte",
+      "url": "https://commons.wikimedia.org/wiki/File:Claude_Bernard_CIPC0181.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "cancergrandchallenges.org (zuker_charles_cut) · Cancer Grand Challenges (theo credits Sugar) · chưa rõ giấy phép",
+      "url": "https://www.cancergrandchallenges.org/charles-zuker"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Robert K. Crane · Fabian Bachrach · CC BY 3.0 us",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_K._Crane.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Video YouTube (mahalanabis_dilip_cut) · The Hindu (khung hình video), theo credits Sugar · chưa rõ giấy phép",
+      "url": "https://www.youtube.com/watch?v=joV8ImC8kWc"
+    },
+    {
+      "group": "Chân dung",
+      "text": "cuimc.columbia.edu (di-sant-agnese_paul_columbia-1961-group) · Columbia University Irving Medical Center archives · chưa rõ giấy phép",
+      "url": "https://www.cuimc.columbia.edu/news/legacy-changing-medicine-cystic-fibrosis"
+    },
+    {
+      "group": "Chân dung",
+      "text": "nacfconference.org (di-sant-agnese_paul_nacfc) · Cystic Fibrosis Foundation / NACFC · chưa rõ giấy phép",
+      "url": "https://www.nacfconference.org/paul-di-santagnese-award"
+    },
+    {
+      "group": "Chân dung",
+      "text": "deseret.com (lucero_cynthia_news-deseret-2002_crop) · Deseret News / Associated Press · chưa rõ giấy phép",
+      "url": "https://www.deseret.com/2002/4/18/19650041/boston-marathoner-28-dies/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "nbcnews.com (strange_jennifer_news-nbc-2007_crop) · NBC News / Associated Press · chưa rõ giấy phép",
+      "url": "https://www.nbcnews.com/news/amp/wbna16614865"
+    },
+    {
+      "group": "Chân dung",
+      "text": "gracesguide.co.uk (moss_kenneth_graces-1937) · 1937 Who's Who in British industry (via Grace's Guide) · chưa rõ giấy phép",
+      "url": "https://www.gracesguide.co.uk/Kenneth_Neville_Moss"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Qihuangongguanzhong2 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Qihuangongguanzhong2.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Guan Zhong · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Guan_Zhong.png"
+    },
+    {
+      "group": "Chân dung",
+      "text": "NJlib-0026095-0001 東周列國志二十七卷一百八回圖二卷 (齊桓公) · 清蔡奡評點 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:NJlib-0026095-0001_%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%BF%97%E4%BA%8C%E5%8D%81%E4%B8%83%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%9B%9E%E5%9C%96%E4%BA%8C%E5%8D%B7_(%E9%BD%8A%E6%A1%93%E5%85%AC).jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "齊桓公 繡像東周列國全志 · 馮夢龍 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%BD%8A%E6%A1%93%E5%85%AC_%E7%B9%A1%E5%83%8F%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%85%A8%E5%BF%97.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Alexis I of Russia (1670-1680s, GIM) · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexis_I_of_Russia_(1670-1680s,_GIM).jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "BOYER 847 - M. Doumer - Finances · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:BOYER_847_-_M._Doumer_-_Finances.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Paul Doumer-1 · Eugène Disdéri · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Doumer-1.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Doumer voyage au Siam 1899 · Fortuné Méaulle · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Doumer_voyage_au_Siam_1899.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Mahatma-Gandhi, studio, 1931 · Elliott & Fry · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Nicolas Appert inventeur · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Nicolas_Appert_inventeur.png"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Carl von Linde 1868 · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_von_Linde_1868.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Stephen Hales · Mezzotint by J.McArdell after T. Hudson. · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stephen_Hales.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Nagasaki University Hospital · Asasa198 · CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nagasaki_University_Hospital.JPG"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Robert Tigerstedt · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Tigerstedt.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (tigerstedt_robert_nlm-desk) · unknown · Public domain",
+      "url": "http://resource.nlm.nih.gov/101430370"
+    },
+    {
+      "group": "Chân dung",
+      "text": "resource.nlm.nih.gov (tigerstedt_robert_nlm-library) · unknown · Public domain",
+      "url": "http://resource.nlm.nih.gov/101430369"
+    },
+    {
+      "group": "Chân dung",
+      "text": "mcarchives.duke.edu (kempner_walter_duke-rice-dieters) · Duke University Medical Center Archives · chưa rõ giấy phép",
+      "url": "https://mcarchives.duke.edu/node/224"
+    },
+    {
+      "group": "Chân dung",
+      "text": "hekint.org (kempner_walter_hekint) · unknown (via Hektoen International) · chưa rõ giấy phép",
+      "url": "https://hekint.org/2020/12/08/walter-kempner-1903-1997-and-his-rice-diet/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "hsph.harvard.edu (sacks_frank_harvard-catalyst) · Harvard Catalyst Profiles · chưa rõ giấy phép",
+      "url": "https://hsph.harvard.edu/profile/frank-m-sacks/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "hsph.harvard.edu (sacks_frank_hsph-2018) · Harvard T.H. Chan School of Public Health · chưa rõ giấy phép",
+      "url": "https://www.hsph.harvard.edu/news/features/frank-sacks-retirement-nutrition-heart-health/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "geiselmed.dartmouth.edu (valtin_heinz_dartmouth-1974) · Dartmouth Alumni Magazine 1974 · chưa rõ giấy phép",
+      "url": "https://geiselmed.dartmouth.edu/news/2019/emeritus-professor-of-physiology-heinz-valtin-dies-at-93"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Guru and DiscipleI · unknown · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Guru_and_DiscipleI.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "lindahall.org (joly_john_werner-dublin_lindahall) · Werner & Son, Dublin (qua Linda Hall Library / prabook.com) · Public domain",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/john-joly"
+    },
+    {
+      "group": "Chân dung",
+      "text": "nobelprize.org (skou_jens_nobel-1997) · Nobel Foundation · chưa rõ giấy phép",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1997/skou/facts/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Henry Wyndham Phillips (1820-1868) - William Prout (1784–1850) - X269 - Royal College of Physicians · Henry Wyndham Phillips (Royal College of Physicians X269) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Henry_Wyndham_Phillips_(1820-1868)_-_William_Prout_(1784%E2%80%931850)_-_X269_-_Royal_College_of_Physicians.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "florey.edu.au (denton_derek_florey) · The Florey Institute · chưa rõ giấy phép",
+      "url": "https://florey.edu.au/news/2022/11/a-tribute-to-professor-derek-ashworth-denton-ac/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "med.nagasaki-u.ac.jp (matsuo_tomohiro_nagasaki-urology) · Nagasaki University, Department of Urology · chưa rõ giấy phép",
+      "url": "https://www.med.nagasaki-u.ac.jp/urology/staff/matsuo/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "opendurham.org (kempner_walter_duke-lectern_opendurham) · Duke Medical Center Library and Archives (qua Open Durham) · chưa rõ giấy phép",
+      "url": "https://opendurham.org/people/kempner-walter"
+    },
+    {
+      "group": "Chân dung",
+      "text": "doi.org (dahl_lewis_bnl_joe-2015-fig2_crop) · ảnh gia đình Dahl, in trong B. Joe, Hypertension 2015;65:963–9 (PMC439 · chưa rõ giấy phép",
+      "url": "https://doi.org/10.1161/HYPERTENSIONAHA.114.04368"
+    },
+    {
+      "group": "Chân dung",
+      "text": "hsph.harvard.edu (sacks_frank_hsph-2018_crop) · Kent Dayton / Harvard T.H. Chan School of Public Health · chưa rõ giấy phép",
+      "url": "https://hsph.harvard.edu/news/frank-sacks-retirement-nutrition-heart-health"
+    },
+    {
+      "group": "Chân dung",
+      "text": "archive.dartmouthalumnimagazine.com (valtin_heinz_dartmouth-1974_600) · Dartmouth Alumni Magazine, 2/1974 · chưa rõ giấy phép",
+      "url": "https://archive.dartmouthalumnimagazine.com/article/19740201046"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Captain James Cook, 1728-79 RMG BHC2628 · Nathaniel Dance-Holland; Royal Museums Greenwich · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Captain_James_Cook,_1728-79_RMG_BHC2628.tiff"
+    },
+    {
+      "group": "Chân dung",
+      "text": "exhibits.library.utoronto.ca (macallum_archibald_utoronto-archives) · University of Toronto Archives · chưa rõ giấy phép",
+      "url": "https://exhibits.library.utoronto.ca/items/show/214"
+    },
+    {
+      "group": "Chân dung",
+      "text": "collections.nlm.nih.gov (smith_homer_nlm-1951) · National Library of Medicine, Images from the History of Medicine · chưa rõ giấy phép",
+      "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101429266-img"
+    },
+    {
+      "group": "Chân dung",
+      "text": "queensu.ca (de-bold_adolfo_queensu-julie-oliver) · Julie Oliver / Queen's Alumni Review · chưa rõ giấy phép",
+      "url": "https://www.queensu.ca/alumnireview/articles/2022-11-09/adolfo-de-bold-legacy"
+    },
+    {
+      "group": "Chân dung",
+      "text": "uottawa.ca (de-bold_adolfo_uottawa-bw) · University of Ottawa, Faculty of Medicine · chưa rõ giấy phép",
+      "url": "https://www.uottawa.ca/faculty-medicine/news/memoriam-dr-adolfo-j-bold"
+    },
+    {
+      "group": "Chân dung",
+      "text": "hhmi.org (knight_zachary_hhmi) · HHMI · chưa rõ giấy phép",
+      "url": "https://www.hhmi.org/scientists/zachary-knight"
+    },
+    {
+      "group": "Chân dung",
+      "text": "eurekalert.org (stein_leslie_monell-eurekalert) · Paola Nogueras / Monell Center · chưa rõ giấy phép",
+      "url": "https://www.eurekalert.org/multimedia/919226"
+    },
+    {
+      "group": "Chân dung",
+      "text": "eurekalert.org (titze_jens_vanderbilt-eurekalert) · Vanderbilt University Medical Center · chưa rõ giấy phép",
+      "url": "https://www.eurekalert.org/multimedia/912533"
+    },
+    {
+      "group": "Chân dung",
+      "text": "cmmc-uni-koeln.de (jantsch_jonathan_cmmc) · CMMC, Universität zu Köln · chưa rõ giấy phép",
+      "url": "https://www.cmmc-uni-koeln.de/research/research-areas-projects/research-area-b/jantsch-jonathan-assoc-rg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "immih.uk-koeln.de (jantsch_jonathan_uk-koeln) · Uniklinik Köln · chưa rõ giấy phép",
+      "url": "https://immih.uk-koeln.de/forschung/jantsch-lab-eng/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Left to right Bodil Mimi Krogh Schmidt-Nielsen (b. 1918), Knut Schmidt-Nielsen (1915-2007), and Barbara Wagner · Smithsonian Institution Archives · No known restrictions",
+      "url": "https://commons.wikimedia.org/wiki/File:Left_to_right_Bodil_Mimi_Krogh_Schmidt-Nielsen_(b._1918),_Knut_Schmidt-Nielsen_(1915-2007),_and_Barbara_Wagner.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "history.med.ufl.edu (cade_robert_uf-history-med) · University of Florida College of Medicine · chưa rõ giấy phép",
+      "url": "https://history.med.ufl.edu/profiles-in-history/dr-robert-cade"
+    },
+    {
+      "group": "Chân dung",
+      "text": "lemelson.mit.edu (cade_robert_lemelson-sketch) · Lemelson Center / Cade Museum · chưa rõ giấy phép",
+      "url": "https://lemelson.mit.edu/resources/robert-cade"
+    },
+    {
+      "group": "Chân dung",
+      "text": "news.weill.cornell.edu (iadecola_costantino_weill-cornell-2013) · Weill Cornell Medicine · chưa rõ giấy phép",
+      "url": "https://news.weill.cornell.edu/news/2013/04/new-feil-family-brain-and-mind-research-institute-established-at-weill-cornell-medical-college"
+    },
+    {
+      "group": "Chân dung",
+      "text": "qmul.ac.uk (he_feng_qmul) · Queen Mary University of London · chưa rõ giấy phép",
+      "url": "https://www.qmul.ac.uk/wiph/people/profiles/feng-j-he.php"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Arthur Clifton Guyton (1980) · Unknown author (ảnh gia đình) · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Arthur_Clifton_Guyton_(1980).jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Liedtke headshot · Powersmith98 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Liedtke_headshot.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "kyoto-u.ac.jp (numa_shosaku_kyoto-u-group-1978-REFONLY) · Đại học Kyoto (tạp chí 紅萠 2016/9) · chưa rõ giấy phép",
+      "url": "https://www.kyoto-u.ac.jp/kurenai/201609/onshi/"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Count Alessandro Giuseppe Antonio Anastasio Volta. Lithograp Wellcome V0006104 · Wellcome Collection · CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Count_Alessandro_Giuseppe_Antonio_Anastasio_Volta._Lithograp_Wellcome_V0006104.jpg"
+    },
+    {
+      "group": "Chân dung",
+      "text": "Autographed etching of Fritz Haber - DPLA - 6e2889b98aad264ed25931f79c5dbad8 · Emil Orlik · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Autographed_etching_of_Fritz_Haber_-_DPLA_-_6e2889b98aad264ed25931f79c5dbad8.jpg"
+    },
+    {
+      "group": "Nhạc và hiệu ứng âm thanh",
+      "text": "Epidemic Sound (giấy phép kênh đã đăng ký)",
+      "url": "https://www.epidemicsound.com"
+    },
+    {
+      "group": "Khác",
+      "text": "A Prospect of Westminster & A Prospect of the City of London MET DP-15348-005 · Jan Kip, 1720; The Metropolitan Museum of Art · CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Prospect_of_Westminster_%26_A_Prospect_of_the_City_of_London_MET_DP-15348-005.jpg"
+    }
+  ],
+  "related": [
+    "alkali",
+    "elements",
+    "soap"
+  ],
+  "tags": [
+    "Hoá học",
+    "Sức khoẻ",
+    "Lịch sử"
+  ]
+}
