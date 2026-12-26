@@ -47,6 +47,7 @@
     ['Ngày này năm xưa', '/today/', 'ngay nay nam xua hom nay lich su khoa hoc'],
     ['Cộng đồng', '/community/', 'cong dong binh chon de xuat hoi cau hoi nhom'],
     ['Quyền riêng tư', '/privacy/', 'quyen rieng tu luu gi cookie ip du lieu ca nhan'],
+    ['Sách và dụng cụ trong video', '/picks/', 'sach dung cu mua shopee giay thu han the quy tim lang kinh sapiens luoc su thoi gian'],
     ['Cửa hàng', '/shop/', 'cua hang mua poster ao shop'],
     ['Bắt đầu từ đây', '/bat-dau/', 'bat dau moi xem gioi thieu lo trinh nen xem video nao'],
     ['Ủng hộ Bienac', '/support/', 'ung ho donate'],
