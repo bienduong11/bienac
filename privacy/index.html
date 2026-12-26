@@ -25,7 +25,7 @@
     .pv ul { padding-left: 20px; } .pv b { color: var(--text); font-weight: 600; } .pv a { color: var(--cyan); }
   </style>
 </head>
-<body class="ud" data-nen="luoi">
+<body class="ud" data-nen="muc">
   <header class="site-header scrolled">
     <a class="brand" href="/">
       <span class="brand-logo"><img src="/assets/logo-192.webp" alt="logo Bienac" /></span>
@@ -49,6 +49,8 @@
       <p>Từ tháng 12/2026, mọi trang có gắn mã thống kê của <b>Metricool</b> để Bienac xem lượt truy cập web chung một chỗ với các mạng xã hội. Mã này do Metricool cung cấp, có thể dùng cookie và nhận địa chỉ IP của bạn theo chính sách riêng của họ. Bienac chỉ xem số liệu tổng hợp trong bảng của Metricool.</p>
       <h2>Bình chọn và đố vui</h2>
       <p>Để mỗi người chỉ có một phiếu cho mỗi mục, web lưu một <b>mã băm</b> tạo từ địa chỉ IP của bạn. Web không lưu chính địa chỉ IP. Điểm đố vui được lưu không kèm tên.</p>
+      <h2>Bình luận</h2>
+      <p>Bình luận không cần tài khoản. Web lưu <b>tên, hình đại diện, lời bình, thời gian, quốc gia</b> và một <b>mã băm</b> tạo từ địa chỉ IP để chống spam; không lưu chính địa chỉ IP. Tên, hình đại diện và lời bình hiện công khai. Mỗi bình luận được bộ lọc tự động đọc trước khi hiện; bình luận bị chặn vẫn được lưu lại để Bienac kiểm tra xem có chặn nhầm không.</p>
       <h2>Đăng ký nhận tin</h2>
       <p>Web lưu <b>địa chỉ email</b> bạn để lại, chỉ để báo khi có video mới hoặc khi cửa hàng mở. Địa chỉ không được chia sẻ hay bán cho ai. Ngay khi đăng ký, bạn nhận một thư cảm ơn tự động (gửi qua FormSubmit). Muốn rút tên, bạn nhắn qua <a href="/email/?stay=1">trang liên hệ</a>.</p>
       <h2>Câu hỏi, tin nhắn, đề xuất</h2>
@@ -56,21 +58,21 @@
       <h2>Đơn hàng</h2>
       <p>Khi đặt hàng, web lưu <b>họ tên, email, và nếu là hàng gửi bưu điện thì thêm số điện thoại, địa chỉ</b>. Thông tin này chỉ dùng để xác nhận chuyển khoản và giao hàng. Web không nhận và không lưu thông tin thẻ hay tài khoản ngân hàng của bạn: bạn chuyển khoản trong app ngân hàng của mình.</p>
       <h2>Lưu trên máy của bạn</h2>
-      <p>Một vài lựa chọn được lưu ngay trong trình duyệt của bạn, không gửi đi đâu: ngôn ngữ ở trang ủng hộ, bật hay tắt nhạc nền, giỏ hàng đang chọn dở.</p>
+      <p>Một vài lựa chọn được lưu ngay trong trình duyệt của bạn, không gửi đi đâu: ngôn ngữ ở trang ủng hộ, bật hay tắt nhạc nền, giỏ hàng đang chọn dở, tên và hình đại diện khi bình luận.</p>
       <h2>Dịch vụ bên ngoài</h2>
       <ul>
-        <li><b>Cloudflare</b>: nơi đặt web và cơ sở dữ liệu.</li>
+        <li><b>Cloudflare</b>: nơi đặt web và cơ sở dữ liệu, và chạy AI đọc bình luận để lọc nội dung xấu.</li>
         <li><b>Cloudflare Web Analytics</b>: đếm lượt truy cập tổng hợp, không dùng cookie.</li>
         <li><b>jsDelivr</b>: tải dữ liệu nét chữ ở trang Chiết tự.</li>
         <li><b>Metricool</b>: thống kê lượt truy cập, có mặt ở mọi trang.</li>
         <li><b>YouTube</b>: khung video chỉ tải khi bạn bấm phát.</li>
-        <li><b>Giscus (GitHub)</b>: khung bình luận ở trang chủ và trang video, tải khi bạn cuộn tới.</li>
+        <li><b>Shopee</b>: link sản phẩm ở trang <a href="/picks/">Sách và dụng cụ</a> và trong bình luận YouTube là link tiếp thị. Bấm vào là sang Shopee, từ đó áp dụng chính sách của Shopee.</li>
         <li><b>Google Fonts</b>: chỉ ở bốn trang có chữ Hán (Thang vũ trụ, Chiết tự, Hệ đếm, Kinh Dịch).</li>
-        <li><b>FormSubmit</b>: chuyển tin nhắn tới hộp thư của Bienac và gửi thư cảm ơn khi bạn đăng ký nhận tin.</li>
+        <li><b>FormSubmit</b>: chuyển tin nhắn và thông báo bình luận mới tới hộp thư của Bienac và gửi thư cảm ơn khi bạn đăng ký nhận tin.</li>
       </ul>
       <h2>Muốn xem hoặc xóa thông tin của mình</h2>
-      <p>Nhắn qua <a href="/email/?stay=1">trang liên hệ</a>, ghi rõ email hoặc mã đơn. Bienac sẽ xóa theo yêu cầu.</p>
-      <p style="margin-top:22px;font:500 .8rem var(--mono)">Cập nhật: 06/12/2026</p>
+      <p>Nhắn qua <a href="/email/?stay=1">trang liên hệ</a>, ghi rõ email, mã đơn hoặc bình luận cần xóa. Bienac sẽ xóa theo yêu cầu.</p>
+      <p style="margin-top:22px;font:500 .8rem var(--mono)">Cập nhật: 26/12/2026</p>
     </div>
   </main>
 <script src="/js/nen-ung-dung.js"></script>

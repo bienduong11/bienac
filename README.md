@@ -21,7 +21,7 @@ chạy trên **Cloudflare Pages** kèm vài Pages Functions và một cơ sở d
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `index.html` | Trang chủ: 30 ô ứng dụng, tìm kiếm, nền mưa nhị phân + WebGL, Đề xuất (giscus), Ủng hộ |
+| `index.html` | Trang chủ: 44 ô ứng dụng, tìm kiếm, nền mưa nhị phân + WebGL, Đề xuất (bình luận riêng, `js/comments.js`), Ủng hộ |
 | `v/<slug>/` (sinh ra) | Trang tài liệu cho từng video: tóm tắt, chương, nguồn, đính chính. Dữ liệu ở `content/videos/` |
 | `support/` | Trang ủng hộ: mã QR + số tài khoản BIDV, MoMo, PayPal, Hội viên YouTube. Trang quan trọng nhất |
 | `email/` | Gửi thư cho Bienac |

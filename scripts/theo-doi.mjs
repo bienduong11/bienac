@@ -11,6 +11,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LINKS } from '../lib/links.js';
+import { SHOP } from '../lib/shop-links.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = (process.argv[2] || 'https://bienac.com').replace(/\/$/, '');
@@ -73,6 +74,13 @@ await hit('/data/products.json', { expect: ok200, contains: ['['] });
 await hit('/api/vote?g=video', { expect: ok200, contains: ['"ok":true'] });
 await hit('/api/vote?g=shop', { expect: ok200, contains: ['"ok":true'] });
 await hit('/api/score?game=do-vui', { expect: ok200, contains: ['"dist"'] });
+// Bình luận (từ 11/12/2026) và trang sách, dụng cụ + link sản phẩm Shopee.
+await hit('/api/comments?p=home', { expect: ok200, contains: ['"ok":true'] });
+await hit('/picks/', { expect: ok200, contains: ['/go/borax-paper'] });
+for (const [name, to] of Object.entries(SHOP)) {
+  const r = await hit('/go/' + name, { expect: (s) => s === 302 });
+  if (r && r.headers && r.headers.get('location') !== to) fails.push(`- \`/go/${name}\`: chuyển tới "${r.headers.get('location')}" thay vì ${to}`);
+}
 await hit('/support', { expect: redir });
 await hit('/email', { expect: redir });
 await hit('/api/stats', { expect: ok200 });
