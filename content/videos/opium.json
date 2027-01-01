@@ -96,7 +96,7 @@
       "url": "https://doi.org/10.1371/journal.pone.0299765"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Thomas De Quincey, Confessions of an English Opium-Eater (1821)",
       "url": "https://standardebooks.org/ebooks/thomas-de-quincey/confessions-of-an-english-opium-eater/text/single-page"
     },
@@ -106,47 +106,47 @@
       "url": "https://www.unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Hansard, War with China, Hạ viện Anh (8/4/1840)",
       "url": "https://api.parliament.uk/historic-hansard/commons/1840/apr/08/war-with-china-adjourned-debate"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Hansard, War with China, kết quả bỏ phiếu (9/4/1840)",
       "url": "https://api.parliament.uk/historic-hansard/commons/1840/apr/09/war-with-china-adjourned-debate"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Royal College of Physicians of Edinburgh, Alexander Wood",
       "url": "https://rcpe.ac.uk/heritage/alexander-wood"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Sneader, The discovery of aspirin: a reappraisal, BMJ (2000)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119266/"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Pert & Snyder, Opiate Receptor: Demonstration in Nervous Tissue, Science (1973)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/4687585/"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Hughes et al., Identification of two related pentapeptides from the brain with potent opiate agonist activity, Nature (1975)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/1207728/"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Levine, Gordon & Fields, The mechanism of placebo analgesia, The Lancet (1978)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/80579/"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Panksepp et al., The biology of social attachments: opiates alleviate separation distress, Biological Psychiatry (1978)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/83167/"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Siegel et al., Heroin \"overdose\" death: contribution of drug-associated environmental cues, Science (1982)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7200260/"
     },
@@ -166,12 +166,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/98787/"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Porter & Jick, Addiction rare in patients treated with narcotics, New England Journal of Medicine (1980)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/7350425/"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Leung et al., A 1980 Letter on the Risk of Opioid Addiction, New England Journal of Medicine (2017)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28564561/"
     },
@@ -181,27 +181,27 @@
       "url": "https://saigoneer.com/saigon-heritage/900-saigon-s-opium-refinery"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "UNODC, khảo sát thuốc phiện Afghanistan (10/2026)",
       "url": "https://www.unodc.org/unodc/en/press/releases/2026/October/new-unodc-survey_-afghanistan-opium-production-resumes-with-fivefold-year-on-year-increase.html"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "UNODC, khảo sát thuốc phiện Myanmar (12/2026)",
       "url": "https://www.unodc.org/unodc/en/press/releases/2026/December/myanmar-opium-poppy-cultivation-reaches-new-high-as-production-holds-steady.html"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Mae Fah Luang Foundation, Doi Tung Development Project",
       "url": "https://www.maefahluang.org/en/doitung-development-project/"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Chính quyền bang Tasmania, Tasmanian poppy industry",
       "url": "https://nre.tas.gov.au/agriculture/multifaceted-agriculture/plant-industries/tasmanian-poppy-industry"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Knaul et al., Alleviating the access abyss in palliative care and pain relief, The Lancet (2018)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29032993/"
     },
@@ -533,297 +533,297 @@
       "url": "https://commons.wikimedia.org/wiki/File:Icones_plantarum_medico-oeconomico-technologicarum_cum_earum_fructus_ususque_descriptione_%3D_(Tab._146)_(8096982319).jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Solidus of Constans II and Constantine IV, 659–661. Byzantium. Gold; diameter: 1.9 cm (3/4 in.). The Cleveland Museum of Art, Gift of Dr. Norman Zaworski, 2012.22 · Cleveland Museum of Art · CC0",
       "url": "https://clevelandart.org/art/2012.22"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Pewter theriac container, Venice, 1603, Science Museum London · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Pewter_theriac_container,_Venice,_Italy,_1603_Wellcome_L0058896.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Veloso Salgado, Galen (from 'Medicine through the ages'), 1906, NOVA Medical School Lisbon · Veloso Salgado · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Claudius_Galenus_(1906)_-_Veloso_Salgado.png"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Doctor taking woman's pulse. Avicenna's Canon manuscript · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/mwhd97dv"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Kitab al-Diryaq (Book of Theriac, pseudo-Galen), Arabic manuscript 1199, BnF: page with the ancient physicians (detail) · 1198 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Kitab_al-Diryaq_BNF_View_11_(detail).jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Camel, 700s. China, Tang dynasty (618–907). Glazed earthenware; overall: 79.4 cm (31 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1967.147 · Cleveland Museum of Art · CC0",
       "url": "https://clevelandart.org/art/1967.147"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Grote karavaan met bepakte kamelen en gewapende figuren te paard, 1681, Rijksmuseum RP-P-1896-A-19368-235 · Rijksmuseum · CC0 (Rijksmuseum public domain)",
       "url": "https://www.rijksmuseum.nl/nl/collectie/RP-P-1896-A-19368-235"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "An opium poppy (Papaver somniferum): seed capsule, watercolour · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/uh9nqtrn"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Xian%27e Changchun Album 11.jpg · Giuseppe Castiglione · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Xian%27e_Changchun_Album_11.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "恽寿平花卉册-5.png · Yun Shouping · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E6%81%BD%E5%AF%BF%E5%B9%B3%E8%8A%B1%E5%8D%89%E5%86%8C-5.png"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Rubbing of the Su Dongpo portrait stele, Temple of the Six Banyan Trees, Guangzhou (early 20th-c. photo/rubbing) · 関野貞 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Six_Banyan_Trees_Temple_2.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Mohn in Sachsen.2H1A1311%D0%9E%D0%92.jpg · Kora27 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Mohn_in_Sachsen.2H1A1311%D0%9E%D0%92.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Min Zhen, Su Dongpo, album leaf, 1788, Cleveland Museum of Art 1985.71.6 · Cleveland Museum of Art · CC0 (Cleveland Museum of Art Open Access)",
       "url": "https://www.clevelandart.org/art/1985.71.6"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Su Shi Riding a Donkey, Japanese hanging scroll, early 15th c., Metropolitan Museum of Art · Bokudō Sojun · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%E8%98%87%E8%BB%BE%E9%A8%8E%E9%A9%A2%E5%9B%B3-Su_Shi_Riding_a_Donkey_MET_DP700733.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Cleansing Medicinal Herbs in the Stream on a Spring Day (春泉洗藥圖), 1703. Yu Zhiding (Chinese, 1647–c. 1716). Handscroll; ink and color on silk; painting only: 36.2 x 132.5 cm (14… · Cleveland Museum of Art · CC0",
       "url": "https://clevelandart.org/art/2000.69"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Bencao-gangmu-traite-botanique-medical-page3.jpg · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Bencao-gangmu-traite-botanique-medical-page3.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Chinese materia medica (Ming), .Contents page · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/jcgm3f4b"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Watercolour of Shen Nung, Chinese deity of Medicine etc. · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/juuzzsre"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "First (Jinling) edition of Bencao Gangmu, 1590, opening leaves, Wellcome Collection · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:First_edition_of_Bencao_Gangmu;_Chinese,_1590_Wellcome_L0039328.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Chinese Materia medica, C17: Plant drugs, First page · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/xubfvsuu"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Compendium of Materia Medica - Preface, Hangzhou National Archives 92.jpg · User:CatOnMars · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Compendium_of_Materia_Medica_-_Preface,_Hangzhou_National_Archives_92.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Landkaart van Tonquin, 1681, Rijksmuseum RP-P-1896-A-19368-104 · Rijksmuseum · CC0 (Rijksmuseum public domain)",
       "url": "https://www.rijksmuseum.nl/nl/collectie/RP-P-1896-A-19368-104"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Drug jar for theriac, Italy, 1701-1800, Science Museum London (Wellcome image) · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Drug_jar_for_Theriac,_Italy,_1701-1800_Wellcome_L0057174.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Aesculapius and other ancients are presented with exotic materia medica from the far east, which are turned into medicines in a pharmaceutical elaboratory. Oil painting by… · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/ju4rytva"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Dispensing pot for laudanum, Italy, 1771-1830, Science Museum London · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Dispensing_pot_for_laudanum,_Italy,_1771-1830_Wellcome_L0057458.jpg"
     },
     {
-      "group": "Những cái tên",
+      "group": "Nha phiến",
       "text": "Pharmacy jar for theriac, France, 1725-1775, Science Museum London · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Pharmacy_storage_jar_used_for_Theriac,_France,_1725-1775_Wellcome_L0058355.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Presumed portrait of Paracelsus, 17th-c. copy after Quentin Matsys, Louvre · After Quinten Massijs · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Paracelsus.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Aureolus Theophrastus Bombastus von Hohenheim (Paracelsus). Engraving by B. Jenichen, 1572, after A. Hirschvogel, 1538. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/r99pwsut"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Engraved portrait of Paracelsus, Wellcome Collection V0004461 · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Aureolus_Theophrastus_Bombastus_von_Hohenheim_(Paracelsus)._Wellcome_V0004461.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Title page of Paracelsus, Aurora thesaurusque philosophorum, Basel 1577 · Paracelsus, 1493-1541 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Aurora_thesaurusque_philosophorum_1577_title_page.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Abu'l Hasan, life-size portrait of Jahangir holding a globe, 1617 · Attributed to Abu al-Hasan (1589-1630) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Jahangir_-_Abu_al-Hasan.jpeg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Fort at Agra, seen from the river Yamuna, Uttar Pradesh. Coloured etching by William Hodges, 1786. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/hxkp4tef"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Manohar, Jahangir weighs Prince Khurram, c. 1610-15, British Museum · Attributed to Manohar Das · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Manohar._Emperor_Jahangir_Weighs_Prince_Khurram._Page_from_Tuzuk-i_Jahangiri._1610-1615,_British_Museum,_London.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Dying Inayat Khan, attributed to Balchand, ink and light wash, 1618, Museum of Fine Arts Boston 14.679 · Attributed to Balchand · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Dying_Inayat_Khan.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "The Dying Inayat Khan, Balchand, Oct 1618, Bodleian Library MS. Ouseley Add. 171b f. 4r · Balchand · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Govardhan._The_Dying_Inayat_Khan,_ca_1618,_Bodleian_Library,_Oxford.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "%C4%8Cesk%C3%BD-modr%C3%BD-m%C3%A1k b%C3%ADle-kvetouc%C3%AD-odr%C5%AFda.jpg · Mojeagro · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD-modr%C3%BD-m%C3%A1k_b%C3%ADle-kvetouc%C3%AD-odr%C5%AFda.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "An alchemist in his laboratory. Oil painting after D. Teniers II. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/adbm4nyj"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Mary Beale, portrait of Thomas Sydenham, 1688, National Portrait Gallery London · Mary Beale · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Thomas_Sydenham_by_Mary_Beale.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Title page, Thomas Sydenham, Opera medica (Venice edition) · Thomae Sydenham · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Opera_medica_V00009_00000006.tif"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Thomae Sydenham med. doct. ac practici Londinensis celeberrimi Opera medica / [Thomas Sydenham]. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/u5a8fy7m"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Old bottle of laudanum (ca. 1950s).jpg · Valeg96 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Old_bottle_of_laudanum_(ca._1950s).jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "London: the river Thames and the buildings of the City, looking northwards beside London Bridge. Coloured engraving, 1730, after J. Kip. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/y5zvbrzt"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "A young male apothecary serving two young women in his shop. Coloured lithograph by C. Philipon, ca. 1830. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/t35ahm5q"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "'The Poor Child's Nurse', Punch cartoon, 1849: bottle of opium beside a baby (Wellcome) · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:%22Poor_child%27s_nurse%22,_child_with_opium,_Punch,_1849_Wellcome_L0003359.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "WMS 3339, For cholera; %2730 drops of laudanum Wellcome L0031848.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:WMS_3339,_For_cholera;_%2730_drops_of_laudanum_Wellcome_L0031848.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Peter Vandyke, Samuel Taylor Coleridge, 1795, National Portrait Gallery · Peter Vandyke · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:SamuelTaylorColeridge.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Xanadu ('Ciandu') on an old map of Asia (photo of map) · Nicolas Sanson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Xanadu_on_Map_of_Asia.JPG"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Dried Poppy plants in the Nawa District, Helmand Province, Afghanistan.jpg · U.S. Marine Corps photo by Lance Cpl. James Purschwitz · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Dried_Poppy_plants_in_the_Nawa_District,_Helmand_Province,_Afghanistan.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Washington Allston, Samuel Taylor Coleridge, 1814, NPG · Washington Allston · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Samuel_Taylor_Coleridge_by_Washington_Allston_retouched.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Coleridge's autograph draft of Kubla Khan (the Crewe Manuscript, British Library) · Samuel Taylor Coleridge (1772–1834) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:KublaKhan.jpeg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Allen & Hanbury, interior views of old... · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/b2fcpg7m"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Confessions of an English opium-eater / [Thomas De Quincey]. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/teu7bzg5"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Title page of 'Confessions of an English Opium-Eater', second edition, London: Taylor and Hessey, 1823 (Internet Archive scan, University of California) · Internet Archive · Public domain (1823 book; scan Internet Archive)",
       "url": "https://archive.org/details/confessionsofeng00dequrich"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Sir John Watson-Gordon, Thomas De Quincey, c. 1845, NPG · John Watson Gordon · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Thomas_de_Quincey_by_Sir_John_Watson-Gordon.jpg"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Imaginary Prisons: Prisoners on a Projecting Platform, Plate 10, 1749–50. Giovanni Battista Piranesi (Italian, 1720–1778). Etching, engraving, sulphur tint or open bite,… · Cleveland Museum of Art · CC0",
       "url": "https://clevelandart.org/art/1941.26.8"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "An unscrupulous chemist selling a child arsenic and laudanum. Wood engraving after J. Leech. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/hcw9dhst"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Karl Marx, photograph by John Mayall, 1875 (restored) · John Jabez Edwin Mayall · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "A country doctor comforting the mother of a sick child, who is in bed in the background. Mezzotint by J.A. Allais after P. Duval-Lecamus. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/u86ta8kb"
     },
     {
-      "group": "Viên đá bất tử",
+      "group": "Viên bất tử",
       "text": "Brown glass bottle of cough mixture, London, England, 1925-1 Wellcome L0057964.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Brown_glass_bottle_of_cough_mixture,_London,_England,_1925-1_Wellcome_L0057964.jpg"
     },
@@ -1263,1042 +1263,1042 @@
       "url": "https://commons.wikimedia.org/wiki/File:Chinese_soldiers_at_great_guns.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Daoguang Emperor in his study, Qing court painting, Palace Museum · Qing Dynasty Imperial Painter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E5%85%89%E7%9A%87%E5%B8%9D%E8%AF%BB%E4%B9%A6%E5%83%8F.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Portrait of Lin Zexu, 19th-century painting · Lam Qua · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lin_Zexu.jpeg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Commissioner Lin, engraving from a Chinese drawing, published 1843 (The Chinese Repository/Bingham) · From a drawing by a native artist in the possession of Lady Strange · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Commissioner_Lin_Zexu.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Map of the Canton River and adjacent islands. The inset shows the position of British ships comprising the advanced squadron on 26 May 1841. · Isaac Purdy · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Canton_River_and_adjacent_islands.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Lin Zexu, 19th-century portrait · 清叶衍兰辑摹，黄小泉绘。 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%89%87%E5%BE%90.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Lin Zexu's memorial to the Daoguang Emperor reporting the confiscation of opium (1839) · 林則徐 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%89%87%E5%BE%90%E5%90%91%E6%B8%85%E6%9C%9D%E9%81%93%E5%85%89%E7%9A%87%E5%B8%9D%E5%A5%8F%E5%A0%B1%E6%94%B6%E7%B9%B3%E9%B4%89%E7%89%87%E6%83%85%E6%B3%81%E5%A5%8F%E6%8A%98.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "%27Bamboo%27, ink on paper painting by Lin Zexu (1785-1850).JPG · Hiart · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%27Bamboo%27,_ink_on_paper_painting_by_Lin_Zexu_(1785-1850).JPG"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Position of the Chinese forces near Chin-keang-foo. · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chinese_forces_near_Chin-keang-foo.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Lin Zexu's letter to Queen Victoria, 1839: Chinese text · MIT Visualizing Cultures / holding institution",
       "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_gallery/pages/1839_Lin_LetterQuV_wm.htm"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Sir George Hayter, Queen Victoria in coronation robes, 1838-40, Royal Collection RCIN 401213 · George Hayter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Sir_George_Hayter_(1792-1871)_-_Queen_Victoria_(1819-1901)_-_RCIN_401213_-_Royal_Collection.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Document relating to the Anglo-Chinese War. Wellcome L0020851.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Document_relating_to_the_Anglo-Chinese_War._Wellcome_L0020851.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Franz Xaver Winterhalter, Queen Victoria, 1843 · Franz Xaver Winterhalter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Winterhalter_-_Queen_Victoria_1843.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Matthew Manna, a country apothecary outside his shop. Etching by M. Darly, 1773, after R.St. G. Mansergh. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/crpde7x3"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Portrait of Captain Charles Elliot (1801-1875), 19th century · Unidentified photographer · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Captain_Charles_Elliot.JPG"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Lithograph after W. S. Sherwill, c. 1850: the stacking room, Patna opium factory (Wellcome) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:A_busy_stacking_room_in_the_opium_factory_at_Patna,_India._L_Wellcome_V0019154.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Model of Lin Zexu Destroying Opium at Canton, 1839 (27961563967).jpg · Gary Todd from Xinzheng, China · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(27961563967).jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Running-script calligraphy scroll by Lin Zexu · Lin Tse-hsu · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%88%99%E5%BE%90_%E8%A1%8C%E4%B9%A6%E8%BD%B4.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Model of Lin Zexu Destroying Opium at Canton, 1839 (27961566697).jpg · Gary Todd from Xinzheng, China · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(27961566697).jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Inscribed: \"Chuenpee captured 7th January 1841. Near this fort the opium was destroyed\". Pencil and sepia wash. · Lt. Walford Thomas Bellairs, RN (c. 1794–1850) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Fort_at_Chuenpee.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Model of Lin Zexu Destroying Opium at Canton, 1839 (41929564705).jpg · Gary Todd from Xinzheng, China · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(41929564705).jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "French print: the Canton factories during the Opium War · AnonymousUnknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:068_Les_factoreries_de_Canton_pendant_la_guerre_de_l%27opium.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Marriage of Queen Victoria, 10 February 1840 (Hayter) · George Hayter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Victoria_Marriage01.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Arriv%C3%A9e de la mission extraordinaire de M. le baron Gros %C3%A0 Macao - L%27Illustration - 1858 - 012 (cropped).png · It is possible that other people, possibly unknown to us today, might be credited for drawings or texts. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Arriv%C3%A9e_de_la_mission_extraordinaire_de_M._le_baron_Gros_%C3%A0_Macao_-_L%27Illustration_-_1858_-_012_(cropped).png"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "File:The House of Commons, 1833 by Sir George Hayter.jpg · George Hayter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_House_of_Commons,_1833_by_Sir_George_Hayter.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "William Ewart Gladstone, carte de visite, 1861 · John Jabez Edwin Mayall · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:William_Ewart_Gladstone_CDV_1861_for_infobox.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Attack on the war junks at Chuenpee creek (published print, 1841 action) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Attack_on_war_junks.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "French soldiers withdrawing from Beijing, 1860.jpg · 《Le Monde illustre》. [ 1 ] · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:French_soldiers_withdrawing_from_Beijing,_1860.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "A physician receiving a glass from a female servant while visiting a young female patient who is in bed. Coloured lithograph by P.H.L. Van der Meulen after J. Steen. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/kbfk82jp"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "HMS Wellesley and the British squadron sailing from Hong Kong, 1840s · Rundle Burges Watson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:HMS_Wellesley_and_Squadron_in_Hong_Kong.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The attack on Chusan, 1 October 1841. From left to right is the Columbine , Wellesley , Cruizer , and Phlegethon . The 55th Regiment is behind the Wellesley , storming the… · Painted by William Joy from a drawing by Capt. Crawford. Engraved by Henry Papprill. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Attack_on_Chusan_1841.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Taking the Island of Chusan by the British, July 5th 1840 On 21 June 1840, sixteen British ships of war, four armed steamers and twenty-eight transports carrying 4000 soldiers… · Darell, Harry, Sir (artist); Day and Son (engravers) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Taking_the_Island_of_Chusan_by_the_British,_July_5th_1840_RMG_PX9185.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Battles of the nineteenth century (1901) (14576957539).jpg · Internet Archive Book Images · No restrictions",
       "url": "https://commons.wikimedia.org/wiki/File:Battles_of_the_nineteenth_century_(1901)_(14576957539).jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Capture of Ting-hai, Chusan (published print) · Thomas Allom, from a sketch by Lt. White, Royal Marines. Engraved by E. Brandard. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Capture_of_Ting-hai.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The opium clipper 'Water Witch', 1831, National Maritime Museum Greenwich PW7719 (via MIT Visualizing Cultures) · MIT Visualizing Cultures / holding institution",
       "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_gallery/pages/1831_WaterWitch_PW7719_nmm.htm"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Reception Tent of the Imperial Commissioners.jpg · Not identified · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Reception_Tent_of_the_Imperial_Commissioners.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "HB sketches No. 667. The taking of Chusan (caricature) Print · John Doyle; Thomas McLean · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:HB_sketches_No._667._The_taking_of_Chusan_(caricature)_RMG_PW3913.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "A tea plantation in China: workers tread down congou tea into chests. Coloured lithograph. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/n687yky7"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The HEIC steamer Nemesis destroying Chinese war junks, Illustrated London News, 12 Nov 1842 · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:HEICo_steamer_Nemesis.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Chinese scroll with illustration of the iron steamer Nemesis and a British man-of-war, along with a 55-line Chinese poem. · Not identified · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chinese_scroll_of_the_Nemesis.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Hon. E.I. Co Iron Steam Ship Nemesis, Lieut. W.H.Hall, R.N. Commander, with boats of Sulphur, Calliope, Larne and Starling destroying the Chinese war junks, in Anson%27s… · Duncan, Edward (artist and engraver); Fores (publishers) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co_Iron_Steam_Ship_Nemesis,_Lieut._W.H.Hall,_R.N._Commander,_with_boats_of_Sulphur,_Calliope,_Larne_and_Starling_destroying_the_Chinese_war_junks,_in_Anson%27s_Bay,_Jany_7th_1841_-_RMG_PY8893.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Edward Duncan, The Nemesis destroying the Chinese war junks in Anson's Bay, 7 Jan 1841 (print 1843) · Edward Duncan · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Nemesis RMG PU6707.tiff · Bull, S [engraver]; Henry Colburn [publisher] · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Nemesis_RMG_PU6707.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Chinese junk flag An Imperial Chinese junk flag captured during the First China War 1839-42. It is part of a collection belonging to Sir Robert Oliver (1783-1848). A hand sewn… · Unknown author Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chinese_junk_flag_RMG_L0159.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The storming of the forts and intrenchments of Chuenpee on 7 January 1841. · Drawn by Lt. Frederick J. White, Royal Marines. Lithograph by Dickinson. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Storming_of_Chuenpee.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Bogue (Humen) forts, engraving · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Bogue_forts.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Destruction of Anunghoy Fort, Bocca Tigris, March 6th, 1841, from the Private illustrated journal of Dr Edward Cree, Volume V · Edward H. Cree · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:March_6,_1841_Battle_of_Canton.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The heights above Canton, 1841, engraving · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Heights_of_Canton.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The bombardment of Canton, 1841. · I. W. Carmichael; E. Brandard · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_bombardment_of_Canton.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "West gate of Ching-Keang-Foo , 21 July 1842. · Drawn by Thomas Allom, from a sketch on the spot by Capt. James Stoddart, RN. Engraved by J. M. Starling. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:West_Gate_of_Ching-Keang-Foo_1842.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Chin-keang-foo %26 Golden Island.jpg · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chin-keang-foo_%26_Golden_Island.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The 98th Regiment of Foot at the attack on Chin-Kiang-Foo, 21 July 1842. · Richard Simkin · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:98th_Foot_at_Chinkiang.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Rallying of the Tartars at Chin-keang-foo. · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Tartars_at_Chin-keang-foo.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Guard-house in Chin-keang-foo.jpg · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Guard-house_in_Chin-keang-foo.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The fleet passing Golden Island. · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Fleet_passing_Golden_Island.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "HMS Cornwallis and the British squadron under the walls of Nanking, 1840s · Rundle Burges Watson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:HMS_Cornwallis_and_Squadron_in_Nanking.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Sketch of the relative positions of Nanking and Chin-Keang-foo. · Drawn on stone by Hullmandel\", p. xx · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Nanking_%26_Chin-Keang-foo.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Signing and Sealing of the Treaty of Nanking, engraving after Capt. John Platt, published 1846 · Painted by Captain John Platt, Bengal Volunteers. Engraved by John Burnet. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Hong Kong from Kowloon. · Drawn by Thomas Allom, from a sketch by Capt. Stoddart, Royal Navy. Engraved by S. Fisher. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Hong-kong,_from_Kow-loon.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Treaty of Nanking 1842, original: ratification page with Queen Victoria's signature · 《中英江寧條約（南京條約）》，道光22年07月24日，910000108 號，國立故宮博物院 · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E6%A2%9D%E7%B4%84%E4%B8%AD%E8%8B%B1%E6%96%87%E5%8E%9F%E6%9C%AC_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%A5%B3%E7%9A%87%E7%B0%BD%E5%90%8D%E7%B5%90%E5%B0%BE_Treaty_of_Nanking_Victoria_signature_End.png"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Treaty of Nanking 1842, original: English opening page · 《中英江寧條約（南京條約）》，道光22年07月24日，910000108 號，國立故宮博物院 · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E6%A2%9D%E7%B4%84%E4%B8%AD%E8%8B%B1%E6%96%87%E5%8E%9F%E6%9C%AC_%E8%8B%B1%E6%96%87%E6%A2%9D%E7%B4%84%E8%B5%B7%E8%A8%80_Treaty_of_Nanking_Treaty_EN_Begin.png"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Conference between Commodore Sir James John Gordon Bremer and Chinese Admiral Zhang Chaofa (Governor of Chusan) with the chief Mandarins, on board HMS Wellesley of Captain… · Drawn on the spot by Sir Harry Darell. Lithograph by James Henry Lynch. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chusan_conference_1840.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Part of the Treaty of Nanking document, 29 Aug 1842 · NA · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Nanking_(part_of).png"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Nemesis and boats of Sulphur, Calliope, Larne and Starling destroying war junks in Anson's Bay (published print) · Thomas Allom · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Nemesis_in_Anson%27s_Bay.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "This View of the Capture of Amoy on the Coast of China, on the 26th August, 1841; by Her Majesty's Combined Forces, under Vice Admiral Sir William Parker K.C.B. and Lieut.… · Henry A. Papprill · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Capture_of_Amoy,_Plate_2.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Battle of Woosung, 16 June 1842. · Rundle Burges Watson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Woosung.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The Nemesis, plate from W. D. Bernard's narrative, 1844 · S. Bull (engraver) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:HEIC_Nemesis.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Storming of Amoy · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Storming_of_Amoy.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Intocht van de afgezant door de Chinese muur, 1710, Rijksmuseum RP-P-1916-371 · Rijksmuseum · CC0 (Rijksmuseum public domain)",
       "url": "https://www.rijksmuseum.nl/nl/collectie/RP-P-1916-371"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Signing of the treaty between England and China at Tien-tsin on June 26, 1858.jpg · Unknown author Unknown author · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Signing_of_the_treaty_between_England_and_China_at_Tien-tsin_on_June_26,_1858.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "The opium clipper brig Anonyma in the Straits of Malacca, print, Royal Museums Greenwich · Hill, Norman (artist); Peck, James (engraver) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Opium_Clipper_Brig_Anonyma_in_the_Straits_of_Malacca_RMG_PY8507.tiff"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "An elegant opium smoking room in Shanghai, photograph, Wellcome Collection · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:An_elegant_opium_smoking_room_in_Shanghai._Wellcome_M0018553.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "A Chinese soldier bearing weapons on his back, on horseback. Watercolour by C. Wirgman, ca. 1857. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/jrkxk4vd"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Commissioner Lin, engraving from a Chinese drawing, published 1843 · From a drawing by a native artist in the possession of Lady Strange · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Commissioner_Lin.jpg"
     },
     {
-      "group": "Hổ Môn",
+      "group": "Chiến tranh Nha phiến",
       "text": "Escalade of Chin-keang-foo. · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Escalade_of_Chin-keang-foo.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Photo: incised opium poppy seedhead exuding latex, 2006 · KGM007 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_pod_cut_to_demonstrate_fluid_extraction1.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "A deathbed scene. Etching. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/pgswqy8d"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "St Bartholomew's Hospital, London: patients and nurses in Mark ward. Photograph, c.1908. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/kpcfwxcj"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Lithograph portrait of Friedrich Wilhelm Adam Sertürner, c. 1830 · Julius Giere · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Adam_Sertuerner.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "B%C3%BCste im Stukenbrok-Park.jpg · Gerd Fahrenhorst · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:B%C3%BCste_im_Stukenbrok-Park.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Raw opium seized in Afghanistan, spring 2005 · bentlogic · CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Black_tar_(raw)_opium_seized_in_Afghanistan.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Interior of typical victorian · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/n359ay4t"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Morphine crystals · Wellcome Collection · CC BY-NC 4.0",
       "url": "https://wellcomecollection.org/works/kkqwjycu"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Primera Morfina Sintetizada.jpg · Nicolescribe · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Primera_Morfina_Sintetizada.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Lobund-Wistar laboratory rat (photo) · Janet Stephens (photographer) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Wistar_rat.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Morphine crystal · Wellcome Collection · CC BY-NC 4.0",
       "url": "https://wellcomecollection.org/works/hcm73bud"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Green glass 'poison' shop round labelled LIQ: MORPH. HYD, Europe, Science Museum London · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Green_glass_%27poison%27_shop_round_for_Morphine,_Europe,_1701-1_Wellcome_L0065139.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Clear glass pharmacy shop round for liquid morphine, United States, Science Museum London · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Clear_glass_shop_round_for_liquid_morphine,_United_States,_1_Wellcome_L0058363.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Pierre-Narcisse Guérin, Morpheus and Iris, 1811, Hermitage Museum · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Guerin_Pierre_Narcisse_-_Morpheus_and_Iris_1811.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Jean-Bernard Restout, Morpheus (Sleep), c. 1771, Cleveland Museum of Art · Jean-Bernard Restout · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Restout_-_Morpheus.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "File:Travailleurs et hommes utiles-21-Gay Lussac-2.jpg · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Travailleurs_et_hommes_utiles-21-Gay_Lussac-2.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Morphinhydrochlorid L%C3%B6sung.jpg · Altera levatur · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Morphinhydrochlorid_L%C3%B6sung.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Weighing opium in India · Samuel Merwin (text) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_weighing.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Buprenorphine/naloxone tablets bottle (treatment of withdrawal/dependence) · Tmeers91 · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Buprenorphine_naloxone_Tablets_Bottle.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "The Engel-Apotheke (Angel Pharmacy), Darmstadt, origin of Merck, view c. 1790 · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:ENGEL_APHOTHEKE.png"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Hydrochloras Morphini %26 Hydrobromas Scopolamine.JPG · Henk Albert de Klerk · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Hydrochloras_Morphini_%26_Hydrobromas_Scopolamine.JPG"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Merck KGaA headquarters, Emanuel-Merck-Platz, Darmstadt, 2018 · Tobi Bohn Fotografie · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Merck_Headquarters.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Trade card 'Mrs. Winslow's Soothing Syrup for children teething', US, 1885, National Library of Medicine · National Library of Medicine - History of Medicine · No restrictions",
       "url": "https://commons.wikimedia.org/wiki/File:Mrs._Winslow%27s_Soothing_Syrup_for_children_teething_(37138031816).jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Photograph of a Mrs. Winslow's Soothing Syrup glass bottle · P0mbal · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Mrs_Winslows_Soothing_Syrup_bottle.JPG"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Two mothers with crying babies and one in a walking frame; comparing the human infant's helplessness with the self-sufficiency of newborn animals. Engraving by P. Galle, c. 1563. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/f3vsnpqt"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Morphinism.jpg · Stanislav Kozlovskiy · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Morphinism.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Dr Alexander Wood (1817-1884), portrait 1873 · Barraud & Jerrard, Photographers · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Alexander_Wood_b.1817.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Hypodermic syringe, 1853 · Wellcome Collection",
       "url": "https://wellcomecollection.org/works/rgnjdcqn"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Morphium-syringe.jpg · Hannes Grobe · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Morphium-syringe.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Morphine",
       "text": "Hypodermic syringe, England, 1855-1865, Science Museum London (Wellcome image) · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Hypodermic_syringe,_England,_1855-1865_Wellcome_L0057801.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Armory Square Hospital, Washington D.C., during the Civil War (Library of Congress) · Civil War Glass Negatives · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Armory_Square_Hospital,_Washington,_D.C_LCCN2012650190.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Ampoules of freeze-dried diamorphine (heroin) for medical use, UK, 2006 · Pete Chapman · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Diamorphine_ampoules.JPG"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Albert Besnard, Morphine Addicts (Morphinomanes), 1887, NGA 4624.jpg · Paul-Albert Besnard · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Albert_Besnard,_Morphine_Addicts_(Morphinomanes),_1887,_NGA_4624.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "New York State Soldiers' Depot, New York City: the hospital. Colour lithograph, 1864. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/yempez86"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Morphine shots for one time use in metal tin, military issue, second world war.JPG · KingaNBM · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Morphine_shots_for_one_time_use_in_metal_tin,_military_issue,_second_world_war.JPG"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Armory Square Hospital, Washington, Civil War period photograph (Met) · Formerly attributed to Mathew Benjamin Brady · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Armory_Square_Hospital,_Washington_MET_DP274786.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Field medical pannier, Berlin, Germany, 1910-1918 Wellcome L0058795.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Field_medical_pannier,_Berlin,_Germany,_1910-1918_Wellcome_L0058795.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "La morfina (Santiago Rusi%C3%B1ol).jpg · Santiago Rusiñol i Prats · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:La_morfina_(Santiago_Rusi%C3%B1ol).jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "A man with a herbal and a jar of theriac: an apothecary or pharmaceutical scholar. Oil painting. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/x82gk53p"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Advertisement for Bayer drugs, 1899 (lists Heroin among Bayer pharmaceutical products) · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/urcbpct2"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Felix Hoffmann (1868-1946), portrait photograph · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Felix_Hoffman.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Felix Hoffmann's laboratory journal, 10 Aug 1897 (acetylsalicylic acid entry, with signature), Bayer archive · Bayer · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Signature_of_Felix_Hoffmann_(cropped).jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Old package of Bayer Aspirin, 20 tablets 0.5 g (photo 2019) · Nikolay Komarov · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Old_Package_of_Aspirin.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Bayer Heroin bottle (5 g), c. 1920s, cropped high-resolution version · Mpv_51 at English Wikipedia · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Bayer_Heroin_bottle_(cropped).jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "C R Alder Wright Circa 1876.jpg · [Royal] Institute of Chemistry of Great Britain and Ireland. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:C_R_Alder_Wright_Circa_1876.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Photo of opium poppy (Papaver somniferum) flowers, 2006 · tanja niggendijker from apeldoorn, the netherlands · CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Heinrich Dreser (1860-1924), portrait c. 1896 · Bayer · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:H._Dreser_ca1890.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Bayer Heroin bottle (5 g), c. 1920s · Mpv_51 at English Wikipedia · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Bayer_Heroin_bottle.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Philadelphia College of Pharmacy and Science: students experimenting with white rats in cages. Photograph, c. 1933. · Wellcome Collection",
       "url": "https://wellcomecollection.org/works/qdbxhp78"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Glyco-Heroin (Smith) : indications, coughs, phthisis, bronchitis, pertussis, laryngitis, pneumonia, asthma ... / Martin H. Smith Co. · Wellcome Collection",
       "url": "https://wellcomecollection.org/works/kh5rrg2q"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Glyco-Heroin (Smith) Wellcome L0064712.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Glyco-Heroin_(Smith)_Wellcome_L0064712.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Bayer advertisement naming Heroin (German-language 'Werbung') · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Heroin-Werbung.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Elixier Heroin - Rimmington.jpg · Oxfordian Kissuth · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Elixier_Heroin_-_Rimmington.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "J. W. Alexander, 'American opium-smokers: interior of a New York opium den', Harper's Weekly 1881 (NLM) · National Library of Medicine - History of Medicine · No restrictions",
       "url": "https://commons.wikimedia.org/wiki/File:American_opium-smokers_interior_of_a_New_York_opium_den_(5039688950).jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "US editorial cartoon, 1919: Uncle Sam, 'Demon Rum' and narcotics (heroin/morphine) · Oliver Herford · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:DemonRumLeadsToHeroin.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Opium den in San Francisco, engraving published in a Finnish periodical, 29 Feb 1876 · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Oopiumluola_San_Franciscossa.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Stereoview 'An Opium Den, Chinatown, San Francisco', late 1890s, NYPL Robert N. Dennis collection · Scan by NYPL · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:An_Opium_Den,_Chinatown,_San_Francisco,_California_(NYPL_b11707328-G89F406_020F).tiff"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "An Opium Den, Chinatown, San Francisco, Calif (NYPL b12647398-66573).tiff · Detroit Publishing Company · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:An_Opium_Den,_Chinatown,_San_Francisco,_Calif_(NYPL_b12647398-66573).tiff"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "An opium den in San Francisco, photograph, Wellcome Collection · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:An_opium_den_in_San_Francisco._Wellcome_M0018554.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "An opium den in San Francisco, early 20th century, Wellcome Collection · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:An_opium_den_in_San_Francisco,_early_20th_century,_with_two_Wellcome_V0019174.jpg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Photo of a bottle of laudanum (opium tincture) · Djm55 · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Laudanum.jpeg"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "Heroin bottle with Harrison Act labelling, pharmacy museum New Orleans · Infrogmation of New Orleans · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:HeroinHarrisonActNOLA.JPG"
     },
     {
-      "group": "Morphine và Heroin",
+      "group": "Heroin",
       "text": "US Opium Tax Stamp (55142809042).jpg · US Inland Revenue Service · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:US_Opium_Tax_Stamp_(55142809042).jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: horizontal section. Coloured line engraving by W.H. Lizars, ca. 1827. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/h33xfjxn"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Portrait of Candace Pert from her official memorial website candacepert.com · candacepert.com",
       "url": "https://candacepert.com/?p=1230"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Infusion-pump cassette with midazolam and morphine for palliative sedation, Netherlands, 2015 · Wutsje / Wikimedia Commons / CC-BY-SA 3.0 · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:20150117_Infusiepomp-cassette_met_midazolam_en_morfine_tbv_palliatieve_sedatie.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Tubunic ampoules, morphine shots for one time use in metal tin, British military issue, second world war.JPG · KingaNBM · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Tubunic_ampoules,_morphine_shots_for_one_time_use_in_metal_tin,_British_military_issue,_second_world_war.JPG"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Gilman Hall, Johns Hopkins University Homewood campus (photo 2014) · Iracaz · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:View_from_Levering_Plaza.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: lateral section. Coloured line engraving by W.H. Lizars, ca. 1826. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/ddxpedcp"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Neurons derived from human neural stem cells. The green staining highlights the typical appearance of differentiated nerve cells. Cells such as these could form the basis of… · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/n2ftmrtu"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Neurons in the developing brain. The thin brown fibres are nerve cells growing out over the brain surface. · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/pmce5hbs"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Solomon H. Snyder, 1979 photograph · National Institutes of Health · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Solomon_H._Snyder.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Naloxone kit · Mark Oniffrey · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Naloxone_2_(cropped).jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Opioid receptor crystal structure (PDB 4DJH, human kappa-opioid receptor) rendered in a lipid bilayer · Boghog · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:4DJH_bilayer.png"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Neurons or nerve cells are the core components of the brain and spinal cord of the central nervous system (CNS), and of the ganglia of the peripheral nervous system (PNS)… · Wellcome Collection · CC BY-NC 4.0",
       "url": "https://wellcomecollection.org/works/t3a53rf4"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Papaver somniferum (opium poppy), harvested capsules, photograph · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/uj2e7435"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE%E0%A4%AA%E0%A4%97%E0%A4%A2%E0%A4%BC %E0%A4%AE%E0%A5%87%E0%A4%82 %E0%A4%85%E0%A4%AB%E0%A5%80%E0%A4%AE… · Hemant Shesh at hi.wikipedia · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE%E0%A4%AA%E0%A4%97%E0%A4%A2%E0%A4%BC_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%85%E0%A4%AB%E0%A5%80%E0%A4%AE_%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%A8.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "DEA photo: 2 mg of fentanyl next to a US penny · United States Drug Enforcement Administration (DEA). · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Fentanyl._2_milligrams._A_lethal_dose_in_most_people.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Morphine hydrochloride ampoule 10 mg/ml (2020) · DanielTahar · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Morphine_Ampoule_For_Veterinary_Use.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "3D render of the mu-opioid receptor with beta-endorphin bound · C19H23NO3S · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:3D_beta-Endorphin_MOR.png"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "The brains of dissected heads. Photolithograph, 1940, after a woodcut, 1543. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/zqt34ygw"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Sea lamprey attached to a brown trout (photo 2008) · Sweeting, Roger [Photographer] (2016) Sea lamprey parasitising brown trout. Freshwater Biological Association, UK · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Sea_lamprey_on_brown_trout_flipped.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Papaver somniferum 21-03-2021.jpg · Luis nunes alberto · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_21-03-2021.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Marischal College, Aberdeen, photochrom c. 1890-1900, Library of Congress · Photochrom Print Collection · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Marischal_College,_Aberdeen,_Scotland-LCCN2001703571.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: dissection showing cross-section through head and neck, with lateral view of the brain. Coloured line engraving by W.H. Lizars, ca. 1827. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/mtjk2745"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Rat spinal cord, LM · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/w4fkst57"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Met-enkephalin molecular model (PDB 1PLX) · ElaineMeng · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Met-enkephalin_1plx_model_1.png"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Beta-endorphin, 3D stick model · Mplanine · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Beta_endorphin_3D_stick.png"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Textura del sistema nervioso del hombre y de los vertebrados : estudios sobre el plan estructural y composición histológica de los centros nerviosos adicionados de… · Wellcome Collection",
       "url": "https://wellcomecollection.org/works/qttvfubb"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Papaver somniferum 5Dsr 6900.jpg · SAplants · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_5Dsr_6900.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Macro photo, centre of an opium poppy blossom (focus stack), 2019 · Ermell · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Schlafmohn_Papaver_somniferum_2019-06-17_13-19-31_(C).jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: two figures, including one showing the brainstem and nerves(?). Lithograph by Martelli after C. Squanquerillo, ca. 1840. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/vg3uzz6f"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "A standing dissected man, posterior view, with separate sections of the brain. Oil painting by Jacques-Fabien Gautier D'Agoty, 1764/1765. · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/vsgvc2wq"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: dissection showing a horizontal section. Coloured line engraving by W.H. Lizars, ca. 1826. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/ru7a3vd7"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "A nurse carrying out observations on a patient · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/qdafcge9"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "The base of the brain with part of the medulla oblongata, the blood vessels injected with wax, and the cerebellum (Table XII, figs 1-2), after Cowper in Ridley (1695); the… · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/xy9r8tfs"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "The healing touch, emotional cancer journey, artwork · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/p6rpuhr7"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brain: horizontal section showing lateral ventricles. Coloured line engraving by W.H. Lizars, ca. 1827. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/aurfjprq"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Insomnia · Wellcome Collection · CC0 1.0 Universal",
       "url": "https://wellcomecollection.org/works/fjypasea"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Brainstem section with the locus coeruleus highlighted (2010) · FrozenMan (original: Nephron) · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Locus_coeruleus_highlighted.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "MRI scan; brain cancer (glioma), brain stem · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/eu5ngx7h"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Lai Afong, Opium Smokers, studio photograph, c. 1870s-80s · Lai Afong · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Lai-Afong,-Opium-Smokers.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Léon Busy, autochrome: a smoker lying in an opium den, Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Un_fumeur_allong%C3%A9_dans_une_fumerie_d%27opium_-_A5237.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Once Upon a Time in America (1984)",
       "url": "https://www.youtube.com/watch?v=GXrV2305fuQ"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Mother touching her premature baby · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/hsyjzgg6"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Léon Busy, autochrome: two middle-class opium smokers lying down, Hanoi, Tonkin, c. 1915, Archives de la Planète (Musée Albert-Kahn) · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Deux_fumeurs_d%27opium,_de_classe_moyenne,_allong%C3%A9s_-_A6666.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Léon Busy, autochrome: a well-off woman opium smoker, Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Une_fumeuse_d%27opium_de_classe_ais%C3%A9e_-_A6670.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "DEA Museum IMG 2075 (9702713300).jpg · Joe Loong from Reston, USA · CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:DEA_Museum_IMG_2075_(9702713300).jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Bottle of promethazine-codeine cough syrup (US, 2010) · Stickpen · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Coughsyrup-promethcode.jpg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Internal structure of the lungs, 3D printed plastic · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/dn2srapr"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Internal structure of the lungs, 3D printed plastic · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/y3j5rpyz"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Trainspotting (1996)",
       "url": "https://www.youtube.com/watch?v=U4eb7GwMw34"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Sylvester method of artificial respiration · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/k4vq5tes"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Benjamin Howard assisted by Sir E. Sieveking demonstrating artificial respiration on a supine figure at the Royal Humane Society. Wood engraving by T. Robinson, 1878, after C.… · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/n8c9qc6c"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Mother with swaddled newborn baby - Palestine · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/nannjfjg"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Jaak Panksepp (right) at an honorary doctorate ceremony, Dec 2004 · Andres Tennus / Tartu Ülikool · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Jaak_Panksepp_paremal_(2004_detsember).JPG"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Father with his premature baby · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/vafqha94"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "Premature baby on CPAP · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/meaz3vp5"
     },
     {
-      "group": "Ổ khoá trong não",
+      "group": "Opioid",
       "text": "The World almanac and encyclopedia (1908) (14597359068).jpg · Internet Archive Book Images · No restrictions",
       "url": "https://commons.wikimedia.org/wiki/File:The_World_almanac_and_encyclopedia_(1908)_(14597359068).jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "File:Americano.jpg · Gaurav_Dhwaj_Khadka · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Americano.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Léon Busy, autochrome: opium smokers' utensils (middle class), Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Des_ustensiles_de_fumeurs_d%27opium,_de_classe_moyenne_-_A6668S.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "The Man with the Golden Arm (1955)",
       "url": "https://www.youtube.com/watch?v=MmqTc07linY"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Drugs that enslave : the opium, morphine, chloral and hashisch habits / by H.H. Kane. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/ty9nqrqj"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Black tar heroin (DEA photo) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Heroin_black_tar.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Léon Busy, autochrome: two middle-class opium smokers, Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Deux_fumeurs_d%27opium,_de_classe_moyenne,_allong%C3%A9s_-_A6667.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Breaking Bad (2009)",
       "url": "https://www.youtube.com/watch?v=cwM3ST1N0uU"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Léon Busy, autochrome: a smoker lying in an opium den, Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Un_fumeur_allong%C3%A9_dans_une_fumerie_d%27opium_-_A5238.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Léon Busy, autochrome: a well-off métisse woman opium smoker, Hanoi, July 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Une_fumeuse_d%27opium_m%C3%A9tisse_de_classe_ais%C3%A9e_-_A7583.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Léon Busy, autochrome: utensils of a well-off woman opium smoker, Hanoi, c. 1915, Musée Albert-Kahn · Busy Léon · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Les_ustensiles_d%27une_fumeuse_d%27opium_de_classe_ais%C3%A9e_-_A6672.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Opium Smokers\", China. · Wellcome Collection",
       "url": "https://wellcomecollection.org/works/w5wucawh"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Sylvester method of artificial respiration. · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/uayut33z"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Man and woman in line at a methadone clinic with nurse, 11 June 1973 (US, public domain photo) · Marion S. Trikosko · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Methadone_Clinic_1973.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Abandoned naloxone kit on the street · Khane Rokhl Barazani · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Abandoned_naloxone_kit.jpg"
     },
     {
-      "group": "Cái giá",
+      "group": "Nghiện",
       "text": "Pinpoint pupils (miosis) due to opiate use · AnonymousUnknown author · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Myosis_due_to_opiate_use.jpg"
     },
@@ -2428,352 +2428,352 @@
       "url": "https://commons.wikimedia.org/wiki/File:Mendocino_Pride_2023_-_Sarah_Stierch_-_12.jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Oxycodone medicine bottle with pills · Cindy Shebley · CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Oxycodone_Medicine_Bottle_with_Pills_Spilling_Out_(49749849143).jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Oxycodone prescription bottle with pills spilling out · Cindy Shebley · CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Oxycodone_Prescription_Bottle_with_Pills_Spilling_Out._(39390810310).jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Purdue Pharma headquarters building, Stamford, Connecticut, 2024 · WikileaksIntern · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:2024.04_Stamford-099.jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Screenshot from the 2015 deposition video of Richard Sackler · ProPublica · CC BY 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Richard_Sackler_deposition_screenshot_(cropped).jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "OxyContin 10 mg tablet, 'OC' side (macro photo, 2018) · Psiĥedelisto · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:OxyContin_branded_oxycodone_10mg_(OC_side).jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "OxyContin 10 mg tablet, number side · Psiĥedelisto · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:OxyContin_branded_oxycodone_10mg_(number_side).jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "One Stamford Forum, Purdue Pharma headquarters, Stamford CT · John9474 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:One_Stamford_Forum.jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Plant Poppy IMG 9335 01.jpg · Rohit Naniwadekar · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Plant_Poppy_IMG_9335_01.jpg"
     },
     {
-      "group": "Lá thư năm câu",
+      "group": "Lá thư",
       "text": "Public toilets with blue light to deter injecting · O'Dea · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Anti-heroin_toilets.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Ernst Ohlmer, ruins of the Xieqiqu, Yuanmingyuan, c. 1873 · Ernst Ohlmer · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Xieqiqu_Ruins_of_Yuanmingyuan,_Old_Summer_Palace,_Peking,_1870%27s.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Woosung · Drawn on wood by E. T. Wigan\", p. xviii · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Woosung.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Complete map of the city, hinterland and foreign concessions of Shanghai, 1884 · Xu Yucang, \"Dian Shi Zhai · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Shanghai_1884.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Shanghai shortly after the opening of the port to foreign trade (1840s) · Arnold Wright · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Tcitp_d068_shanghai_shortly_after_opening_the_port_to_foreign_trade.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "John Frederick Warre - Panorama of the Huangpu River QW717c.jpg · Lt John Frederick Warre RN · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:John_Frederick_Warre_-_Panorama_of_the_Huangpu_River_QW717c.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "View of the Bund quay with three opium ships (hulks), Shanghai, 19th-c. photograph, Rijksmuseum · Rijksmuseum · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Bund-havenkade_met_drie_opiumschepen_in_Shanghai,_RP-F-F01197-C.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Dent & Co. building, Hong Kong, 1869 photograph · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Dent_building_1869.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "The Bund in front of the British Concession, Shanghai, 1869 (photograph) · John Thomson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:The_Bund_in_front_of_the_British_concession_in_1869,_Shanghai.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Opium War Museum 11481-Humen (49021545341).jpg · xiquinhosilva · CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_War_Museum_11481-Humen_(49021545341).jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Lai Afong, The Bund, Shanghai, c.1870 · Lai Afong · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Lai_Afong,_The_Bund,_Shanghai,_c1870.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Panorama photograph of the Shanghai Bund, c. 1930 · US Signal Corps · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:1930_Shanghai.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Einnahme u. Bombardement von Canton in China, durch die engl. franz. Armee den 28 Dezember 1857. · Carl Lancedelli (publisher), Jac. Loder (printer of plates) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Bombardment_of_Canton_1857.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Signing of the Treaty of Tientsin, June 1858 (print) · Illustrated London News [1] · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Treaty_of_Tientsin-2.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Attaque et prise de Canton · Pierre-Émile Berthélemy · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Attaque_et_prise_de_Canton.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Opium ship (receiving ship), 19th-c. engraving · Samuel Merwin (text) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_ship.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "​方壺勝景 fāng hú shèng jǐng · (清) 唐岱、沈源，汪由敦. · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Beautiful_Scene_of_the_Square_Pot.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Marble bust of David Sassoon, Dr Bhau Daji Lad Museum, Mumbai · PJeganathan · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Bust_of_David_Sassoon_in_Dr._Bhau_Daji_Lad_Museum_JEG1675.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Painting of an opium clipper off the China coast, National Maritime Museum Greenwich BHC3580 (via MIT Visualizing Cultures) · MIT Visualizing Cultures / holding institution",
       "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_gallery/pages/BHC3580_opiumcl_nmm.htm"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Part of the Shanghai Bund in 1872 · John Thomson · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:PART_OF_SHANGHAI_BUND_in_1872.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Shanghai of Today, Plate 8 - Palace Hotel, Chartered Bank, and North China News buildings.jpg · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Shanghai_of_Today,_Plate_8_-_Palace_Hotel,_Chartered_Bank,_and_North_China_News_buildings.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Opium poppy cultivation in Manchuria, 1906 (photograph) · H.C. White Co · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Opiumodling_Manchuriet_1906.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "The Earl of Elgin's entrance into Peking on 24 October 1860 to sign the treaty of peace between Great Britain and China. Elgin entered Peking in a sedan chair accompanied by a… · Sketched by our special artist from the An-Tin Gate (Gate of Peace) of the Tartar Quarter · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Earl_of_Elgin%27s_entrance_into_Peking.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Yan fu.jpg · AnonymousUnknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Yan_fu.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "The Bund roadway with colonial buildings, Shanghai, 19th-c. photograph (Wellcome; John Thomson) · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:An_open_roadway_with_colonial_buildings,_Shanghai_Wellcome_L0056027.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Shanghai, Kiangsu province, China. Photograph by John Thomson, 1871. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/yvpzn5wv"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Court painting: the Daoguang Emperor with his family (Xiyi Qiuting tu), Palace Museum · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E5%85%89%E5%B8%9D%E5%96%9C%E6%BA%A2%E7%A7%8B%E5%BA%AD%E5%9B%BE%E8%BD%B4.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:中国近代教育家梁启超肖像.jpg · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%BF%91%E4%BB%A3%E6%95%99%E8%82%B2%E5%AE%B6%E6%A2%81%E5%90%AF%E8%B6%85%E8%82%96%E5%83%8F.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "'Opium' plate from Ajia Taikan (Japanese photo series, 1920s-30s) · Black Dragon Society · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_014_%22%E9%98%BF%E7%89%87%22.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:BoxerSoldiers.jpg · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:BoxerSoldiers.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Massacres of Christians by heathen Chinese, and horrors of the Boxers; containing a complete history of the Boxers; the Tai-Ping insurrection and massacres of the foreign… · Cleveland, Harold Irwin · No restrictions",
       "url": "https://commons.wikimedia.org/wiki/File:Massacres_of_Christians_by_heathen_Chinese,_and_horrors_of_the_Boxers;_containing_a_complete_history_of_the_Boxers;_the_Tai-Ping_insurrection_and_massacres_of_the_foreign_ministers;_manners,_customs_(14590191769).jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Empress Dowager Cixi - Hair 2 - Dress 4 - Pic 1.jpg · John Yu Shuinling · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Empress_Dowager_Cixi_-_Hair_2_-_Dress_4_-_Pic_1.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Hamilton Wright LCCN2014683770.jpg · Bain News Service, publisher · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Hamilton_Wright_LCCN2014683770.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Révolution chinoise (hommes avec fusils) - btv1b6917719t.jpg · Agence Rol. Agence photographique (commanditaire) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_chinoise_(hommes_avec_fusils)_-_btv1b6917719t.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Révolution chinoise (musiciens) - btv1b69177244.jpg · Agence Rol. Agence photographique (commanditaire) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_chinoise_(musiciens)_-_btv1b69177244.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "File:Sunyatsen1.jpg · Militaryace · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Sunyatsen1.jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Puyi as child emperor, Bain News Service, Library of Congress LCCN2014686335 · Bain News Service, publisher · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chinese_child,_Emperor_PU-YI_LCCN2014686335_(cropped).jpg"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "Puyi in the Forbidden City, c. 1917 · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Titular_emperor_Puyi_of_China_in_the_Forbidden_City,_1910s_or_1920s.png"
     },
     {
-      "group": "Bến Thượng Hải",
+      "group": "Thượng Hải",
       "text": "View of the Forbidden City, Beijing Wellcome V0037639.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Forbidden_City,_Beijing_Wellcome_V0037639.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Du Yuesheng as a young man, c. 1910-1915, Virtual Shanghai image ID 2102",
       "url": "https://www.virtualshanghai.net/Photos/Images?ID=2102"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "File:Kitchen shop, Shanghai (NYPL Hades-2359229-4043585).tiff · Scan by NYPL · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Kitchen_shop,_Shanghai_(NYPL_Hades-2359229-4043585).tiff"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "File:Shanghai French quarter, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth cc08m654w.jpg · Harold Stephen Bucklin · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Shanghai_French_quarter,_by_Harold_Stephen_Bucklin,_c._1923-1924,_from_the_Digital_Commonwealth_-_commonwealth_cc08m654w.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "File:Shanghai of Today, Plate 22 - Foochow (Fuzhou) Road.jpg · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Shanghai_of_Today,_Plate_22_-_Foochow_(Fuzhou)_Road.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Huang Jinrong, portrait c. 1930-1939, Virtual Shanghai image ID 2100 · Virtual Shanghai (IAO, Lyon)",
       "url": "https://www.virtualshanghai.net/Photos/Images?ID=2100"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Group photo with Zhang Xiaolin, Huang Jinrong and Du Yuesheng, Shanghai, 1935, Virtual Shanghai image ID 2101 · Virtual Shanghai (IAO, Lyon)",
       "url": "https://www.virtualshanghai.net/Photos/Images?ID=2101"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Press photograph 'Chinois fumeurs d'opium à Shanghay', Agence Rol, 1922, BnF Gallica · Agence Rol. Agence photographique (commanditaire) · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chinois_fumeurs_d%27opium_%C3%A0_Shanghay_-_btv1b532417324.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Du Yuesheng, portrait photograph, 1940s · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Du_Yuesheng2.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Portrait photograph of Chiang Kai-shek · Unknown author · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Tomb of Du Yuesheng.jpg · M940504 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Du_Yuesheng.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Opium smokers, Beijing, 1932 (photograph) · Unknown author · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_Smokers_-_Beijing_1932.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "No Opium Smoking.jpg · Lobsang R. Chan · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:No_Opium_Smoking.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Great Hall of the People and Tiananmen Square, Beijing (photo 2012) · Zheng Zhou · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Treaty of Nanking 1842, original: page with the Great Seal · 《中英江寧條約（南京條約）》，道光22年07月24日，910000108 號，國立故宮博物院 · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E6%A2%9D%E7%B4%84%E4%B8%AD%E8%8B%B1%E6%96%87%E5%8E%9F%E6%9C%AC_%E5%9C%8B%E7%92%BD%E7%94%A8%E5%8D%B0_Treaty_of_Nanking_TheGreatSeal.png"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "The Anglo-French fleet gathered in the bay of Hong Kong Wellcome V0037612.jpg · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:The_Anglo-French_fleet_gathered_in_the_bay_of_Hong_Kong_Wellcome_V0037612.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "File:David Cameron official.jpg · Unknown photographer · OGL v1.0",
       "url": "https://commons.wikimedia.org/wiki/File:David_Cameron_official.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "1921 cotton British remembrance poppy · Heatherannej · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:1921_British_Remembrance_Poppy.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Mohnfeld in Sachsen 2H1A1384WI.jpg · Kora27 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Mohnfeld_in_Sachsen_2H1A1384WI.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "The Wizard of Oz (1939)",
       "url": "https://www.youtube.com/watch?v=2TyG59nVZ84"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Common (corn) poppy, Papaver rhoeas, three stages of flowering (photo composite 2010) · Alvesgaspar · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Poster_papaver_3a.jpg"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Papaver somniferum (Opium poppy) · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/aeuhshsn"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Papaver somniferum (Opium poppy) · Wellcome Collection · CC BY 4.0",
       "url": "https://wellcomecollection.org/works/a7bgrgze"
     },
     {
-      "group": "Đỗ Nguyệt Sanh",
+      "group": "Trung Hoa",
       "text": "Papaver somniferum 5Dsr 1022-01.jpg · SAplants · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_5Dsr_1022-01.jpg"
     },
@@ -2983,77 +2983,77 @@
       "url": "https://wellcomecollection.org/works/s7kpwxmz"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Poppy fields, Helmand province, Afghanistan, US military photo · Cpl. Marco Mancha, 2nd Marine Division · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Afghanistan_-_Helmand_Province,_Poppy_Fields_6.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Indian workmen mixing and balling opium in a courtyard in Calcutta. Process print after a photograph by Bourne & Shepherd, c. 1900. · Wellcome Collection · Public Domain Mark",
       "url": "https://wellcomecollection.org/works/rd68s83a"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Kurt boeck indien nepal 184.jpg · Kurt Boeck · Public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Kurt_boeck_indien_nepal_184.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Afghan police guard as 18 tonnes of seized drugs are burned, Lashkar Gah, Feb 2009 (UK MOD) · POA(Phot) Dave Husbands · OGL v1.0",
       "url": "https://commons.wikimedia.org/wiki/File:Drugs_Burn_in_Lashkar_Gah_MOD_45150555.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "%E4%BB%BF%E8%A3%BD%E9%B4%89%E7%89%87%E7%85%99%E8%86%8F%E7%BD%90.jpg · 氏子 · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%BF%E8%A3%BD%E9%B4%89%E7%89%87%E7%85%99%E8%86%8F%E7%BD%90.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Doi Tung Royal Villa, residence of the Princess Mother, Chiang Rai · Ahoerstemeier · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Doi_Tung_royal_villa.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Portrait of Princess Mother Srinagarindra · เอ็ดมัน · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Portraits_of_Srinagarindra.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Mae Salong.jpg · Heiko Blau · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Mae_Salong.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Doi Tung Royal Villa (residence of Princess Srinagarindra), Chiang Rai, photo 2025 · This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author an · CC BY 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Doi_Tung_Royal_Villa_20250117.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Afghans cultivating poppy fields south of Shir Ghazi, April 2012 · Mark Stroud from Camp Hanson · CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Poppy_Cultivation_in_Afghanistan.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Opium poppies, Harwell June 2009.jpg · Redrose64 · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Opium_poppies,_Harwell_June_2009.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Warning sign at a Tasmanian opium poppy field · Peripitus · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Poppy_warning_sign_-_tasmania.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Field of Papaver somniferum, Tasmania · Peripitus · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_field_Tasmania.JPG"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Papaver somniferum field in France.jpg · Wolfgang Horlacher · CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_field_in_France.jpg"
     },
     {
-      "group": "Những cánh đồng",
+      "group": "Anh túc",
       "text": "Bennett's wallaby female and joey, Ben Lomond, Tasmania (photo 2023) · Charles J. Sharp · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Bennett%27s_wallaby_(Notamacropus_rufogriseus_rufogriseus)_female_and_joey_Ben_Lomond.jpg"
     },
@@ -3093,12 +3093,12 @@
       "url": "https://commons.wikimedia.org/wiki/File:PEbers_c41-bc.jpg"
     },
     {
-      "group": "Hai bờ",
+      "group": "Trở lại",
       "text": "File:HSBC Building, Shanghai 20250501-2.jpg · Suicasmo · CC0",
       "url": "https://commons.wikimedia.org/wiki/File:HSBC_Building,_Shanghai_20250501-2.jpg"
     },
     {
-      "group": "Hai bờ",
+      "group": "Trở lại",
       "text": "Sassoon House (Peace Hotel), the Bund, Shanghai, photo Dec 2017 · ScareCriterion12 · CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Sassoon_House,_The_Bund,_Dec_2017_(2).jpg"
     },
