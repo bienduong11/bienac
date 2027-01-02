@@ -185,7 +185,7 @@ function related(p, posts) {
 }
 // Ứng dụng tương tác liên quan tới từng video (slug video → slug ứng dụng). Hiện thành khối "Thử tận tay".
 const APP_NAMES = {"gas": "Hộp khí", "galton": "Bàn Galton", "su-song": "Trò chơi sự sống", "hai-khe": "Thí nghiệm hai khe", "ripple": "Bể sóng", "pho-anh-sang": "Phổ điện từ", "elements": "Bảng tuần hoàn", "phong-xa": "Phân rã phóng xạ", "orbits": "Quỹ đạo", "he-mat-troi": "Hệ Mặt Trời thu nhỏ", "thegioi": "Hành trình nhân loại", "dong-thoi-gian": "Dòng thời gian Đông Tây", "lich-vu-tru": "Lịch vũ trụ", "ngon-lua": "Ngọn lửa màu", "dan-chim": "Đàn chim", "turing": "Vân Turing", "canh-buom": "Hiệu ứng cánh bướm", "con-lac": "Con lắc kép", "mandelbrot": "Tập Mandelbrot", "tron-mau": "Trộn ánh sáng", "thang-vu-tru": "Thang vũ trụ", "light-speed": "Chờ ánh sáng"};
-const VIDEO_APPS = {"entropy": ["gas", "galton", "su-song"], "reality": ["hai-khe", "ripple", "pho-anh-sang"], "particles": ["elements", "phong-xa", "thang-vu-tru"], "forces": ["orbits", "he-mat-troi", "light-speed"], "humans": ["thegioi", "lich-vu-tru", "dong-thoi-gian"], "silk": ["dong-thoi-gian", "thegioi"], "elements": ["elements", "ngon-lua"], "atomic-bomb": ["phong-xa", "elements"], "atomic-power": ["phong-xa"], "emergence": ["dan-chim", "su-song", "turing"], "butterfly": ["canh-buom", "con-lac", "mandelbrot"], "color": ["tron-mau", "pho-anh-sang"], "blue-led": ["tron-mau", "pho-anh-sang"], "borax-flame": ["ngon-lua", "elements"], "haber": ["elements"], "lead": ["elements"], "borax": ["elements"], "sugar": ["gas", "elements"], "salt": ["elements", "dong-thoi-gian"], "msg": ["elements", "dong-thoi-gian"]};
+const VIDEO_APPS = {"entropy": ["gas", "galton", "su-song"], "reality": ["hai-khe", "ripple", "pho-anh-sang"], "particles": ["elements", "phong-xa", "thang-vu-tru"], "forces": ["orbits", "he-mat-troi", "light-speed"], "humans": ["thegioi", "lich-vu-tru", "dong-thoi-gian"], "silk": ["dong-thoi-gian", "thegioi"], "elements": ["elements", "ngon-lua"], "atomic-bomb": ["phong-xa", "elements"], "atomic-power": ["phong-xa"], "emergence": ["dan-chim", "su-song", "turing"], "butterfly": ["canh-buom", "con-lac", "mandelbrot"], "color": ["tron-mau", "pho-anh-sang"], "blue-led": ["tron-mau", "pho-anh-sang"], "borax-flame": ["ngon-lua", "elements"], "haber": ["elements"], "lead": ["elements"], "borax": ["elements"], "sugar": ["gas", "elements"], "salt": ["elements", "dong-thoi-gian"], "msg": ["elements", "dong-thoi-gian"], "opium": ["dong-thoi-gian", "thegioi"], "alkali": ["elements"]};
 function appsHtml(slug) {
   const list = VIDEO_APPS[slug];
   if (!list) return '';
@@ -202,7 +202,7 @@ function exploreHtml(p) {
   const n = DOVUI[p.video] || 0;
   const items = [];
   if (n) items.push(`<a href="/do-vui/#v=${esc(p.video)}"><b>Đố vui</b><span>${n} câu hỏi từ video này</span></a>`);
-  if (p.video && (MANG.video || {})[p.video]) items.push(`<a href="/mang-tri-thuc/#v=${esc(p.video)}"><b>Mạng tri thức</b><span>Video này nối với những chủ đề nào</span></a>`);
+  if (TITLES[p.video] && ((MANG.video || {})[p.video] || []).length) items.push(`<a href="/mang-tri-thuc/#v=${esc(p.video)}"><b>Mạng tri thức</b><span>Video này nối với những chủ đề nào</span></a>`);
   items.push(`<a href="/support/"><b>Ủng hộ Bienac</b><span>Giúp kênh làm thêm những video như thế này</span></a>`);
   return `<nav class="post-explore" aria-label="Khám phá thêm">${items.join('')}</nav>`;
 }
@@ -601,6 +601,10 @@ async function main() {
   // 8. Sitemap
   const urls = ['/', '/pendulum-wave/', '/orbits/', '/fourier/', '/mandelbrot/', '/ripple/', '/turing/', '/gas/', '/pi/', '/light-speed/', '/cipher/', '/glossary/', '/today/', '/community/', '/shop/', '/picks/', '/privacy/', '/elements', '/phenomena', '/thegioi/', '/thang-vu-tru/', '/dong-thoi-gian/', '/mang-tri-thuc/', '/chiet-tu/', '/bau-troi/', '/support/', '/moi-giay/', '/do-vui/', '/lich-vu-tru/', '/he-mat-troi/', '/hanh-tinh/', '/pho-anh-sang/', '/hai-khe/', '/phong-xa/', '/su-song/', '/dan-chim/', '/canh-buom/', '/galton/', '/am-lich/', '/kinh-dich/', '/he-dem/', '/ngon-lua/', '/tron-mau/', '/con-lac/', '/bat-dau/', '/bai-viet/', '/email/', ...posts.map((p) => p.url)];
   await writeFile(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+
+  // Nhắc việc khi thêm video mới (không làm dừng bản dựng): gắn khái niệm và ứng dụng.
+  const noMap = posts.filter((p) => p.kind === 'video' && TITLES[p.video] && !((MANG.video || {})[p.video] || []).length).map((p) => p.slug);
+  if (noMap.length) console.log(`Nhắc: chưa gắn khái niệm ở data/mang-tri-thuc.json: ${noMap.join(', ')}`);
 
   if (PROBLEMS.length) console.warn(`⚠ ${PROBLEMS.length} file dữ liệu bị bỏ qua (chạy với --strict để xem lỗi).`);
   console.log(`Đã dựng ${posts.filter((p) => p.kind === 'video').length} trang video, ${posts.filter((p) => p.kind === 'post').length} bài cũ, ${redirects.length} chuyển hướng.`);

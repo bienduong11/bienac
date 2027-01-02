@@ -1,8 +1,9 @@
 // Ánh xạ thời gian phi tuyến (log theo "số năm trước") để 3,3 triệu năm
 // tiền sử không nuốt trọn thanh trượt: t ∈ [0,1] → năm.
-const REF_YEAR = 2030;
-const MIN_AGO = 4;        // t = 1  → năm 2026
-const MAX_AGO = 3302030;  // t = 0  → năm -3.300.000
+const NOW = new Date().getFullYear();
+const MIN_AGO = 4;        // t = 1  → năm nay
+const REF_YEAR = NOW + MIN_AGO;
+const MAX_AGO = 3300000 + REF_YEAR;  // t = 0  → năm -3.300.000
 const LOG_MIN = Math.log(MIN_AGO);
 const LOG_MAX = Math.log(MAX_AGO);
 

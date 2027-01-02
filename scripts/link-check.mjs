@@ -47,6 +47,10 @@ async function status(u) {
   }
 }
 
+// Các trang này chặn máy GitHub (không kết nối được) nhưng người thật vẫn mở bình thường, đã mở thử 02/01/2027.
+// Không kết nối được thì chỉ ghi ra nhật ký, không báo chết; trả về 404/410 thì vẫn báo như thường.
+const CHAN_GITHUB = ['penelope.uchicago.edu', 'bionumbers.hms.harvard.edu', 'www.virtualshanghai.net'];
+
 const urls = [...where.keys()];
 const dead = [];
 let next = 0;
@@ -61,6 +65,11 @@ await Promise.all(Array.from({ length: 12 }, async () => {
 if (dead.some(([s]) => s === 0)) {
   await new Promise((r) => setTimeout(r, 90000));
   for (let i = dead.length - 1; i >= 0; i--) if (dead[i][0] === 0) { const s = await status(dead[i][1]); if (s !== 0 && s !== 404 && s !== 410) dead.splice(i, 1); else dead[i][0] = s; }
+}
+
+for (let i = dead.length - 1; i >= 0; i--) if (dead[i][0] === 0 && CHAN_GITHUB.includes(new URL(dead[i][1]).hostname)) {
+  console.log(`Bỏ qua (trang chặn máy GitHub, tự mở kiểm bằng tay): ${dead[i][1]}`);
+  dead.splice(i, 1);
 }
 
 const stamp = new Date().toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });

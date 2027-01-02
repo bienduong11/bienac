@@ -693,5 +693,5 @@ export const ERAS = [
   { label: 'Trung đại', year: 1100 },
   { label: 'Cận đại', year: 1800 },
   { label: 'Hiện đại', year: 1950 },
-  { label: 'Hôm nay', year: 2026 }
+  { label: 'Hôm nay', year: new Date().getFullYear() }
 ];

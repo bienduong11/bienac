@@ -125,6 +125,7 @@
     { id: 'eu', side: 'w', han: '歐', name: 'Châu Âu & Địa Trung Hải' },
     { id: 'ne', side: 'w', han: '近', name: 'Cận Đông' },
   ];
+  const NAY = new Date().getFullYear();   // năm nay, tự cập nhật
   const BANDS = [
     ['vn', -1000, -258, 'Văn Lang · văn hóa Đông Sơn'],
     ['vn', -257, -179, 'Âu Lạc'],
@@ -133,18 +134,18 @@
     ['vn', 1009, 1225, 'Lý'], ['vn', 1225, 1400, 'Trần'], ['vn', 1400, 1407, 'Hồ'],
     ['vn', 1407, 1427, 'Thuộc Minh', 1], ['vn', 1428, 1527, 'Lê sơ'], ['vn', 1527, 1592, 'Mạc'],
     ['vn', 1592, 1789, 'Lê trung hưng · Trịnh–Nguyễn'], ['vn', 1778, 1802, 'Tây Sơn', 1],
-    ['vn', 1802, 1945, 'Nguyễn'], ['vn', 1945, 2026, 'Hiện đại'],
+    ['vn', 1802, 1945, 'Nguyễn'], ['vn', 1945, NAY + 1, 'Hiện đại'],
     ['cn', -2070, -1600, 'Hạ (theo sử truyền)', 1], ['cn', -1600, -1046, 'Thương'], ['cn', -1046, -256, 'Chu'],
     ['cn', -221, -206, 'Tần'], ['cn', -206, 220, 'Hán'], ['cn', 220, 280, 'Tam Quốc'], ['cn', 266, 420, 'Tấn'],
     ['cn', 420, 589, 'Nam–Bắc triều'], ['cn', 581, 618, 'Tùy'], ['cn', 618, 907, 'Đường'], ['cn', 907, 960, 'Ngũ Đại'],
     ['cn', 960, 1279, 'Tống'], ['cn', 1271, 1368, 'Nguyên'], ['cn', 1368, 1644, 'Minh'], ['cn', 1644, 1912, 'Thanh'],
-    ['cn', 1912, 1949, 'Dân Quốc'], ['cn', 1949, 2026, 'Hiện đại'],
+    ['cn', 1912, 1949, 'Dân Quốc'], ['cn', 1949, NAY + 1, 'Hiện đại'],
     ['eu', -2686, -2181, 'Ai Cập · Cổ vương quốc'], ['eu', -2055, -1650, 'Ai Cập · Trung vương quốc'], ['eu', -1550, -1070, 'Ai Cập · Tân vương quốc'],
     ['eu', -800, -323, 'Hy Lạp cổ'], ['eu', -323, -31, 'Thời Hy Lạp hóa'], ['eu', -509, -27, 'Cộng hòa La Mã', 1],
-    ['eu', -27, 476, 'Đế quốc La Mã'], ['eu', 476, 1453, 'Trung cổ'], ['eu', 1453, 1789, 'Phục hưng · Cận đại'], ['eu', 1789, 2026, 'Hiện đại'],
+    ['eu', -27, 476, 'Đế quốc La Mã'], ['eu', 476, 1453, 'Trung cổ'], ['eu', 1453, 1789, 'Phục hưng · Cận đại'], ['eu', 1789, NAY + 1, 'Hiện đại'],
     ['ne', -3500, -2004, 'Sumer'], ['ne', -1894, -1595, 'Babylon cổ'], ['ne', -911, -609, 'Tân Assyria'],
     ['ne', -550, -330, 'Ba Tư Achaemenes'], ['ne', 224, 651, 'Ba Tư Sasan'], ['ne', 330, 1453, 'Byzantine', 1],
-    ['ne', 632, 1258, 'Các triều Hồi giáo'], ['ne', 1299, 1922, 'Ottoman'], ['ne', 1923, 2026, 'Hiện đại'],
+    ['ne', 632, 1258, 'Các triều Hồi giáo'], ['ne', 1299, 1922, 'Ottoman'], ['ne', 1923, NAY + 1, 'Hiện đại'],
   ];
   // [năm, phía, tiêu đề, ghi chú, khóa ghép cặp]
   const EV = [
@@ -365,7 +366,7 @@
   wrap.addEventListener('pointerup', (e) => {
     if (down && !down.moved) {
       const r = stage.getBoundingClientRect();
-      setCursor(Math.max(YMIN, Math.min(2026, yearAt(e.clientX - r.left))));
+      setCursor(Math.max(YMIN, Math.min(NAY, yearAt(e.clientX - r.left))));
     }
     down = null; wrap.classList.remove('drag');
   });
@@ -387,14 +388,14 @@
   $('zout').onclick = () => zoom(1 / 1.6);
   $('fit').onclick = () => { ppy = fitPpy(); layout(); wrap.scrollLeft = 0; };
   addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') setCursor(Math.min(2026, cursorYear + (e.shiftKey ? 100 : 10)));
+    if (e.key === 'ArrowRight') setCursor(Math.min(NAY, cursorYear + (e.shiftKey ? 100 : 10)));
     if (e.key === 'ArrowLeft') setCursor(Math.max(YMIN, cursorYear - (e.shiftKey ? 100 : 10)));
     if (e.key === '+' || e.key === '=') zoom(1.6);
     if (e.key === '-') zoom(1 / 1.6);
   });
 
   const h = parseInt(location.hash.slice(1), 10);
-  if (!isNaN(h)) cursorYear = Math.max(YMIN, Math.min(2026, h));
+  if (!isNaN(h)) cursorYear = Math.max(YMIN, Math.min(NAY, h));
   ppy = Math.max(fitPpy(), innerWidth < 720 ? 0.45 : 0.6);
   layout();
   wrap.scrollLeft = xOf(cursorYear) - wrap.clientWidth / 2;

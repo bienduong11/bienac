@@ -13,7 +13,7 @@ chạy trên **Cloudflare Pages** kèm vài Pages Functions và một cơ sở d
   - `scripts/fetch-videos.mjs`: lấy danh sách video của kênh (RSS) vào `data/videos.json`, `data/tat-ca-video.json`.
   - `scripts/build-posts.mjs`: dựng trang video `/v/<slug>/` từ `content/videos/*.json` (và bài cũ trong `posts/`),
     sinh `_redirects`, `sitemap.xml`, mục lục, mô tả YouTube. Chạy `--strict` để dừng khi dữ liệu sai.
-  - `scripts/dong-dau.mjs`: gắn `?v=<mã commit>` cho CSS/JS lúc dựng. **Không** commit các dấu `?v=` vào mã nguồn.
+  - `scripts/dong-dau.mjs`: gắn `?v=<mã băm nội dung>` cho CSS/JS lúc dựng. **Không** commit các dấu `?v=` vào mã nguồn.
 - `_headers`: bảo mật (HSTS, chặn nhúng trang, CSP cơ bản) và thời gian lưu đệm. Cloudflare để
   Browser Cache TTL = "Respect Existing Headers".
 
@@ -43,6 +43,7 @@ chạy trên **Cloudflare Pages** kèm vài Pages Functions và một cơ sở d
 | `kiem-tra.yml` | Mỗi lần đẩy code: dựng nghiêm ngặt, kiểm cú pháp Functions; lỗi thì mở issue |
 | `theo-doi.yml` | Ngay sau mỗi lần Cloudflare Pages dựng xong và theo lịch 30 phút (GitHub thực tế chỉ chạy 3–4 lần/ngày): kiểm mọi link trong mô tả YouTube, trang ủng hộ, tên miền; lỗi thì mở issue |
 | `support-check.yml` | Kiểm sâu trang `/support` mỗi ngày và sau mỗi lần sửa |
+| `link-check.yml` | Ngày 1 hằng tháng: kiểm mọi link tài liệu, tư liệu của các trang video; có link chết thì mở issue |
 
 ## Hiệu năng
 
@@ -66,4 +67,5 @@ chạy trên **Cloudflare Pages** kèm vài Pages Functions và một cơ sở d
     Duyệt đề xuất: `UPDATE topics SET status = 1 WHERE id = …`. Xem đề xuất chờ: `SELECT * FROM topics WHERE status = 0`.
   - `/api/subscribe`: bảng `subscribers` (email, ts, src). Chỉ lưu, chưa gửi thư tự động.
   - `/api/score`: bảng `scores` (điểm đố vui, không tên) để báo "bạn hơn X% người chơi".
+- Thêm video mới thì nhớ: `content/videos/<slug>.json`, khái niệm trong `data/mang-tri-thuc.json`, `VIDEO_APPS` trong `scripts/build-posts.mjs` (khối "Thử tận tay"), link sản phẩm trong `lib/shop-links.js` nếu có.
 - Thêm trang mới thì nhớ: ô trên `index.html`, danh sách `APPS` trong `functions/api/hit.js`, `js/tim-kiem.js`, sitemap trong `scripts/build-posts.mjs`, ảnh `assets/og/<slug>.jpg` (`node scripts/og-card.mjs`).
